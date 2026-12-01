@@ -1,714 +1,70 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Team | Kaplan Lab</title>
-  <meta name="description" content="Meet the Kaplan Lab team: Dr. Oktay I. Kaplan, Dr. Sebiha Cevik, and graduate students working on ciliopathies and rare diseases at Abdullah Gül University.">
-  <meta name="keywords" content="Oktay Kaplan, Sebiha Cevik, Kaplan Lab team, ciliopathy researchers, Abdullah Gül University">
-  <meta name="author" content="Oktay I. Kaplan">
-  <link rel="canonical" href="https://rarediseaselab.github.io/home/team.html">
-  <link rel="sitemap" type="application/xml" href="https://rarediseaselab.github.io/home/sitemap.xml">
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://rarediseaselab.github.io/home/team.html">
-  <meta property="og:title"       content="Team | Kaplan Lab">
-  <meta property="og:description" content="Meet the Kaplan Lab team: Dr. Oktay I. Kaplan, Dr. Sebiha Cevik, and graduate students working on ciliopathies and rare diseases at Abdullah Gül University.">
-  <meta property="og:image"       content="https://rarediseaselab.github.io/home/figure3.png">
-  <meta property="og:site_name"   content="Kaplan Lab">
-  <meta name="twitter:card"        content="summary_large_image">
-  <meta name="twitter:site"        content="@KaplanOLab">
-  <meta name="twitter:title"       content="Team | Kaplan Lab">
-  <meta name="twitter:description" content="Meet the Kaplan Lab team: Dr. Oktay I. Kaplan, Dr. Sebiha Cevik, and graduate students working on ciliopathies and rare diseases at Abdullah Gül University.">
-  <meta name="twitter:image"       content="https://rarediseaselab.github.io/home/figure3.png">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="elegans2.png">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EKT3SLJ516"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EKT3SLJ516');</script>
-  <script>
-  /* ── Mobile nav ───────────────────────────────────────────── */
-  function openNav() {
-    document.querySelector('.nav-links').classList.add('open');
-    document.querySelector('.nav-toggle').classList.add('open');
-    document.querySelector('.nav-toggle').setAttribute('aria-expanded','true');
-    const ov = document.getElementById('nav-overlay');
-    if (ov) ov.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeNav() {
-    document.querySelector('.nav-links').classList.remove('open');
-    document.querySelector('.nav-toggle').classList.remove('open');
-    document.querySelector('.nav-toggle').setAttribute('aria-expanded','false');
-    const ov = document.getElementById('nav-overlay');
-    if (ov) ov.classList.remove('open');
-    document.body.style.overflow = '';
-    document.querySelectorAll('.nav-drop.open').forEach(d => d.classList.remove('open'));
-  }
-  function toggleNav() {
-    document.querySelector('.nav-links').classList.contains('open') ? closeNav() : openNav();
-  }
-  function toggleDrop(btn) {
-    const drop = btn.closest('.nav-drop');
-    const isOpen = drop.classList.contains('open');
-    document.querySelectorAll('.nav-drop.open').forEach(d => d.classList.remove('open'));
-    if (!isOpen) drop.classList.add('open');
-    btn.setAttribute('aria-expanded', !isOpen);
-  }
-  document.addEventListener('DOMContentLoaded', () => {
-    const ov = document.getElementById('nav-overlay');
-    if (ov) ov.addEventListener('click', closeNav);
-    document.querySelectorAll('.nav-links a').forEach(a => {
-      a.addEventListener('click', () => { if (window.innerWidth <= 768) closeNav(); });
-    });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { closeNav(); if(typeof closeLb==='function') closeLb(); }
-    });
-    window.addEventListener('resize', () => {
-      if (window.innerWidth > 768) {
-        document.querySelector('.nav-links').classList.remove('open');
-        document.querySelector('.nav-toggle').classList.remove('open');
-        document.querySelector('.nav-toggle').setAttribute('aria-expanded','false');
-        const ov = document.getElementById('nav-overlay');
-        if (ov) ov.classList.remove('open');
-        document.body.style.overflow = '';
-      }
-    });
-    document.querySelectorAll('.nav-drop-btn').forEach(btn => {
-      btn.textContent = btn.textContent.replace(/\s*▾\s*$/, '').trim();
-      btn.setAttribute('aria-expanded', 'false');
-    });
-  });
-  </script>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Team | Kaplan Lab | Abdullah Gül University</title>
+  <meta name="description" content="Principal Investigators, researchers, students, and alumni of the Kaplan Lab at Abdullah Gül University." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Kaplan Lab</span>
+        <span class="brand-sub">Abdullah Gül University</span>
+      </a>
 
-<nav class="navbar">
-  <a class="nav-brand" href="index.html">Kaplan Lab</a>
-  <button class="nav-toggle" onclick="toggleNav()" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="toggleDrop(this)" aria-haspopup="true" aria-expanded="false">Research ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="research.html">Research Overview</a></li>
-        <li><a href="cilia-ciliopathies.html">Cilia &amp; Ciliopathies</a></li>
-        <li><a href="disease-modeling.html">Disease Modeling</a></li>
-        <li><a href="cilia-cilia-joining.html">Cilia-Cilia Joining</a></li>
-        <li><a href="bioinformatics.html">Bioinformatics</a></li>
-      </ul>
-    </li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="toggleDrop(this)" aria-haspopup="true" aria-expanded="false">Team ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="oktay.kaplan">Principal Investigator</a></li>
-        <li><a href="team.html" class="active">Current Members</a></li>
-        <li><a href="former-members.html">Former Members</a></li>
-        <li><a href="group-photos.html">Group Photos</a></li>
-        <li><a href="join.html">Join the Lab</a></li>
-      </ul>
-    </li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="news.html">News</a></li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="toggleDrop(this)" aria-haspopup="true" aria-expanded="false">Tools ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="ciliahub.html">CiliaHub</a></li>
-        <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
-        <li><a href="plotting.html">Plotting</a></li>
-        <li><a href="resources.html">All Resources</a></li>
-      </ul>
-    </li>
-    <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="join.html">Join</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
-<div id="nav-overlay" class="nav-overlay"></div>
-<div id="breadcrumbs"><a href="index.html">Home</a> › Current Members</div>
-
-<main>
-
-
-<div class="section-body" style="padding-top:32px;">
-  <p class="eyebrow">Team</p>
-  <h1>Current Members</h1>
-
-  <!-- PRINCIPAL INVESTIGATORS -->
-  <div class="team-section-title">Principal Investigators</div>
-  <div class="pi-row">
-
-    <!-- Oktay Kaplan -->
-    <div class="pi-acc-card" id="pi-oktay">
-      <button class="pi-acc-trigger" onclick="togglePi('pi-oktay')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="Oktay.png" alt="Oktay I. Kaplan"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Oktay I. Kaplan, Dr.</div>
-          <div class="pi-acc-title">Principal Investigator &middot; Assoc. Prof.</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()">
-            <a href="/cdn-cgi/l/email-protection#741b1f00150d5a1f150418151a341513015a1110015a0006">Email</a>
-            <a href="https://orcid.org/0000-0002-8733-0920" target="_blank">ORCID</a>
-            <a href="https://scholar.google.com/citations?user=YFzvQQUAAAAJ&hl=en" target="_blank">Scholar</a>
-            <a href="https://github.com/oktaykaplan" target="_blank">GitHub</a>
-            <a href="https://x.com/KaplanOLab" target="_blank">@KaplanOLab</a>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Research &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="research.html" class="dropdown-link">Overview</a>
+            <a href="research.html#cilia-ciliopathies" class="dropdown-link">Cilia &amp; Ciliopathies</a>
+            <a href="research.html#disease-modeling" class="dropdown-link">Disease Modeling</a>
+            <a href="research.html#cilia-joining" class="dropdown-link">Cilia-Cilia Joining</a>
+            <a href="research.html#bioinformatics" class="dropdown-link">Bioinformatics</a>
           </div>
         </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Associate Professor with 15+ years in molecular genetics, cilia biology, and rare disease. He leads the Rare Disease Laboratory, combining <em>C. elegans</em> genetics, CRISPR/Cas9, advanced imaging, and open bioinformatics to study ciliopathies and neurodevelopmental disorders.</p>
-        <div class="pi-section-label">Education &amp; Career</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2017&ndash;now</span><span class="pi-detail"><strong>Associate Professor &amp; PI</strong> &middot; Abdullah G&uuml;l University</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">Postdoc</span><span class="pi-detail"><strong>EMBO &amp; Helmholtz Fellow</strong> &middot; Max Delbr&uuml;ck Center, Berlin</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2007&ndash;2011</span><span class="pi-detail"><strong>PhD, Genetics</strong> &middot; University College Dublin</span></div>
-        </div>
-        <div class="method-pills" style="margin:10px 0 0">
-          <span class="method-pill">Ciliopathies</span>
-          <span class="method-pill">CRISPR/Cas9</span>
-          <span class="method-pill">Rare disease genomics</span>
-          <span class="method-pill">Bioinformatics tools</span>
-        </div>
-      </div>
-    </div>
-
-    <!-- Sebiha Cevik -->
-    <div class="pi-acc-card" id="pi-sebiha">
-      <button class="pi-acc-trigger" onclick="togglePi('pi-sebiha')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="sebihacevikaplan.png" alt="Sebiha Cevik"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Sebiha Cevik, Dr.</div>
-          <div class="pi-acc-title">Principal Investigator &middot; Asst. Prof.</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()">
-            <a href="/cdn-cgi/l/email-protection#d0a3b5b2b9b8b1feb3b5a6b9bb90b1b7a5feb5b4a5fea4a2">Email</a>
-            <a href="https://orcid.org/0000-0002-0935-1929" target="_blank">ORCID</a>
-            <a href="https://scholar.google.com/citations?user=_o6sKOUAAAAJ" target="_blank">Scholar</a>
-            <a href="https://www.scopus.com/authid/detail.uri?authorId=23471639400" target="_blank">Scopus</a>
+        <div class="nav-item"><a href="publications.html" class="nav-link">Publications</a></div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger active" aria-expanded="false">Team &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="team.html" class="dropdown-link">Current Members</a>
+            <a href="team.html#former-members" class="dropdown-link">Former Members</a>
+            <a href="team.html#group-photos" class="dropdown-link">Lab Photos</a>
+            <a href="join.html" class="dropdown-link">Join the Lab</a>
           </div>
         </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Ciliary biologist specialising in <em>C. elegans</em> cilia structure and membrane organisation. Pioneered work on Joubert syndrome protein ARL13B, IFT/BBSome regulation, cilia&ndash;cilia joining, and rare disease variant interpretation. Co-leads the Rare Disease Laboratory.</p>
-        <div class="pi-section-label">Education &amp; Career</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2018&ndash;now</span><span class="pi-detail"><strong>Assistant Professor</strong> &middot; Abdullah G&uuml;l University</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2011&ndash;2018</span><span class="pi-detail"><strong>Postdoc &rarr; Asst. Prof.</strong> &middot; Abdullah G&uuml;l University</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2006&ndash;2011</span><span class="pi-detail"><strong>PhD, Biomolecular Science</strong> &middot; University College Dublin</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2000&ndash;2005</span><span class="pi-detail"><strong>BSc, Molecular Biology</strong> &middot; Hali&ccedil; University</span></div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Resources &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="resources.html" class="dropdown-link">All Resources</a>
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliAI</a>
+            <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
+            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
+            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
+            <a href="plotting.html" class="dropdown-link">Plotting Tools</a>
+          </div>
         </div>
-        <div class="method-pills" style="margin:10px 0 0">
-          <span class="method-pill">Ciliary membrane biology</span>
-          <span class="method-pill">ARL13B &amp; Joubert syndrome</span>
-          <span class="method-pill">IFT &amp; BBSome</span>
-          <span class="method-pill">Cilia&ndash;cilia joining</span>
-        </div>
-      </div>
-    </div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      </nav>
 
-  </div><!-- /.pi-row PIs -->
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span id="menu-icon">&#9776;</span>
+      </button>
+    </div>
+  </header>
 
-  <!-- GRADUATE STUDENTS -->
-  <div class="team-section-title">Graduate Students</div>
-  <div class="pi-row">
-    <div class="pi-acc-card" id="gs-ferhan">
-      <button class="pi-acc-trigger" onclick="togglePi('gs-ferhan')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/f_yenisert.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Ferhan Yenisert</div>
-          <div class="pi-acc-title">PhD Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"><a href="https://orcid.org/0000-0002-1028-8197" target="_blank">ORCID</a></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Researcher working on ciliopathies and neurodevelopmental disorder modelling using <em>C. elegans</em>. Experienced in CRISPR, transgenesis, and bioinformatics analyses. Contributing to <strong>CiliaHub</strong>, a database integrating ciliary gene annotations and disease associations.</p>
-        <div class="method-pills">
-          <span class="method-pill">Ciliopathies</span>
-          <span class="method-pill">Neurodevelopmental disorders</span>
-          <span class="method-pill">CRISPR &amp; transgenesis</span>
-          <span class="method-pill">Bioinformatics</span>
-          <span class="method-pill">CiliaHub</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://orcid.org/0000-0002-1028-8197" target="_blank">ORCID</a>
-          <a href="https://scholar.google.com.tr/citations?hl=en&user=SpI1n5sAAAAJ" target="_blank">Scholar</a>
-          <a href="https://github.com/ferhanyenisert" target="_blank">GitHub</a>
-          <a href="https://www.linkedin.com/in/ferhan-yenisert-6b0431127/" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="gs-damla">
-      <button class="pi-acc-trigger" onclick="togglePi('gs-damla')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/d_pucak.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Damla Pu&ccedil;ak</div>
-          <div class="pi-acc-title">Graduate Student (MSc)</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p style="font-size:12px;color:var(--ink-3);margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--border);padding-top:10px">Kaplan Lab &middot; since January 2023</p>
-        <p>Investigating the kinesin motor protein <strong>OSM-3</strong> to dissect its role in anterograde intraflagellar transport and its contribution to cilia assembly and elongation. By generating targeted fluorescent labelling and analysing phenotypes, she examines how disruptions in OSM-3 affect ciliary architecture, protein localisation, and signalling capacity. In parallel, she studies <strong>SEC24B</strong>, a key component of the COPII machinery, to define how alterations in cargo selection and ER-to-Golgi trafficking impact intracellular organisation and neuronal development using a disease-related <em>C. elegans</em> model.</p>
-        <div class="pi-section-label">Education</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2024&ndash;now</span><span class="pi-detail"><strong>MSc, Bioengineering</strong> &middot; Abdullah G&uuml;l University (Kaplan Lab)</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2019&ndash;2024</span><span class="pi-detail"><strong>BSc, Molecular Biology and Genetics</strong> &middot; Abdullah G&uuml;l University</span></div>
-        </div>
-        <div class="method-pills">
-          <span class="method-pill">OSM-3 motor protein</span>
-          <span class="method-pill">SEC24B / COPII</span>
-          <span class="method-pill">IFT &amp; cilia assembly</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Neuronal development</span>
-          <span class="method-pill">Rare disease modelling</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="http://www.linkedin.com/in/damla-pucak" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="gs-sinem">
-      <button class="pi-acc-trigger" onclick="togglePi('gs-sinem')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/s_guzel.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Sinem G&uuml;zel</div>
-          <div class="pi-acc-title">Graduate Student (MSc)</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Investigating the molecular mechanisms underlying neuronal development and neurodegeneration using <em>C. elegans</em>, she focuses on the role of <strong>SGSM3</strong> (Small G Protein Signaling Modulator 3) in regulating intracellular trafficking and cellular organisation. By combining genetic approaches with fluorescence-based imaging, she analyses how alterations in SGSM3 affect protein localisation, vesicle dynamics, and neuronal morphology. Her work aims to uncover conserved mechanisms linking vesicle trafficking to neurodegenerative processes, providing insight into the molecular basis of related human disorders.</p>
-        <div class="pi-section-label">Education</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2024&ndash;now</span><span class="pi-detail"><strong>MSc, Bioengineering</strong> &middot; Abdullah G&uuml;l University (Kaplan Lab)</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2019&ndash;2024</span><span class="pi-detail"><strong>BSc, Molecular Biology and Genetics</strong> &middot; Necmettin Erbakan University</span></div>
-        </div>
-        <div class="method-pills">
-          <span class="method-pill">SGSM3</span>
-          <span class="method-pill">Intracellular trafficking</span>
-          <span class="method-pill">Neuronal morphology</span>
-          <span class="method-pill">Vesicle dynamics</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Neurodegeneration</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="/cdn-cgi/l/email-protection#43302a2d262e39263a2d2633243639262f03242e222a2f6d202c2e">Email</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="gs-elif">
-      <button class="pi-acc-trigger" onclick="togglePi('gs-elif')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/e_cakmak.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Elif &Ccedil;akmak</div>
-          <div class="pi-acc-title">Graduate Student (MSc)</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p style="font-size:12px;color:var(--ink-3);margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--border);padding-top:10px">Kaplan Lab &middot; since February 2024</p>
-        <p><strong>Research Focus:</strong> Investigating the role of <strong>CDKL1</strong> inhibition in modulating disease phenotypes associated with <strong>EFCAB7</strong> deficiency, with a focus on neuronal function and axonal integrity. The work aims to uncover underlying mechanisms and evaluate its potential for therapeutic development.</p>
-        <p style="font-size:13px;color:var(--ink-2)"><strong>Research interests:</strong> Neurobiology, molecular mechanisms of rare diseases, and therapeutic target discovery.</p>
-        <div class="pi-section-label">Education</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2026&ndash;now</span><span class="pi-detail"><strong>MSc, Bioengineering</strong> &middot; Abdullah G&uuml;l University (Kaplan Lab)</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2023&ndash;2026</span><span class="pi-detail"><strong>BSc, Molecular Biology and Genetics</strong> &middot; Abdullah G&uuml;l University</span></div>
-          <div class="pi-timeline-item"><span class="pi-year">2020&ndash;2023</span><span class="pi-detail"><strong>BSc, Molecular Biology and Genetics</strong> &middot; Biruni University</span></div>
-        </div>
-        <div class="method-pills">
-          <span class="method-pill">CDKL1 inhibition</span>
-          <span class="method-pill">EFCAB7 deficiency</span>
-          <span class="method-pill">Neuronal function</span>
-          <span class="method-pill">Axonal integrity</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Rare disease</span>
-          <span class="method-pill">Therapeutic targets</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-    <!-- UNDERGRADUATE STUDENTS -->
-  <div class="team-section-title">Undergraduate Students</div>
-  <div class="pi-row">
-    <div class="pi-acc-card" id="ug-irem">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-irem')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/i_oksuztepe.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">&Iacute;rem &Ouml;ks&uuml;ztepe</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Her research focuses on the <strong>OLA-1</strong> gene, investigating its role in cellular stress responses and intracellular homeostasis. She examines how loss of OLA-1 function reshapes cellular organisation and affects organismal physiology in <em>C. elegans</em>. In parallel, she investigates the kinesin motor protein <strong>OSM-3</strong> to understand directed protein transport within cilia, analysing how disruption of OSM-3 influences ciliary structural organisation, precise protein targeting, and signalling networks.</p>
-        <div class="method-pills">
-          <span class="method-pill">OLA-1 / stress response</span>
-          <span class="method-pill">OSM-3 / kinesin</span>
-          <span class="method-pill">Cilia</span>
-          <span class="method-pill">Intracellular homeostasis</span>
-          <span class="method-pill">Fluorescence imaging</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/irem-%C3%B6ks%C3%BCztepe-a4b842223/" target="_blank">LinkedIn</a>
-          <a href="/cdn-cgi/l/email-protection#fe978c9b9391958d8b848a9b8e9bcebe99939f9792d09d9193">Email</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-gulhanim">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-gulhanim')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/g_yilmaz.jpeg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">G&uuml;l Han&imacr;m Y&imacr;lmaz</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Senior undergraduate student in Molecular Biology and Genetics at Abdullah G&uuml;l University. Her research initially explored the relationship between mitochondria and cilia, aiming to understand how organelle interactions contribute to neuronal function. She is currently investigating the roles of <strong>TTLL11</strong> in microtubule polyglutamylation and <strong>NPHP2</strong> in transition zone organisation, with the goal of uncovering how these mechanisms cooperate to maintain ciliary structure and function. A broader aim of her work is to better understand the molecular basis of ciliopathies and their relevance to human genetics.</p>
-        <div class="pi-section-label">Education</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2021&ndash;now</span><span class="pi-detail"><strong>BSc, Molecular Biology and Genetics</strong> &middot; Abdullah G&uuml;l University (Kaplan Lab)</span></div>
-        </div>
-        <div class="method-pills">
-          <span class="method-pill">TTLL11 / polyglutamylation</span>
-          <span class="method-pill">NPHP2 / transition zone</span>
-          <span class="method-pill">Cilia&ndash;mitochondria</span>
-          <span class="method-pill">Ciliopathies</span>
-          <span class="method-pill">Human genetics</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">PCR &amp; primer design</span>
-        </div>
-        <p style="font-size:13px;color:var(--ink-2);margin-top:8px">Outside the lab, she is actively involved in social media content creation, producing reels and collaborating on digital content projects. She is also interested in creative design and visual storytelling.</p>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/g%C3%BCl-han%C4%B1m-y%C4%B1lmaz-689502229" target="_blank">LinkedIn</a>
-          <a href="https://www.instagram.com/molecularrosie" target="_blank">@molecularrosie</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-sena">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-sena')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/s_ozayJPG.JPG" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Sena &Ouml;zay</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Using <em>C. elegans</em> to study ciliary function and rare disease mechanisms, integrating computational analyses. Separately interested in circulating tumour cells and cancer genomics, with a focus on transcriptomic analysis.</p>
-        <div class="method-pills">
-          <span class="method-pill">Cilia biology</span>
-          <span class="method-pill">Rare disease</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Computational biology</span>
-          <span class="method-pill">Transcriptomics</span>
-          <span class="method-pill">Cancer genomics</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/sena-özay-672b5b22a/" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-melisa">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-melisa')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/m_dikova.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Melisa Dikova</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Investigating the roles of <strong>MANF</strong> and <strong>GLG-1</strong> in <em>C. elegans</em> to understand their functions in neuronal development and intracellular trafficking, with the aim of elucidating their contribution to neurodevelopmental defects and molecular mechanisms associated with rare diseases. She completed an internship at the Natural Bioactive Materials Laboratory at Ege University, gaining hands-on experience in biomaterials research and natural compound production.</p>
-        <div class="method-pills">
-          <span class="method-pill">MANF</span>
-          <span class="method-pill">GLG-1</span>
-          <span class="method-pill">Neuronal development</span>
-          <span class="method-pill">Intracellular trafficking</span>
-          <span class="method-pill">Rare disease</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Biomaterials</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/melisa-dikova-77750b35a/" target="_blank">LinkedIn</a>
-          <a href="/cdn-cgi/l/email-protection#85e1eceeeaf3e4e8e0e9ecf6e4c5e2e8e4ece9abe6eae8">Email</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-ece">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-ece')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/e_eryilmaz.jpeg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Ece Ery&imacr;lmaz</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Her TÜB&#x130;TAK project investigates the role of the <strong>RNF43</strong> gene in neuronal development, focusing on its <em>C. elegans</em> ortholog <strong>PLR-1</strong> and its involvement in neural development and intercellular signalling mechanisms. She completed an internship at Universit&agrave; degli Studi della Campania &ldquo;Luigi Vanvitelli&rdquo; in Italy, where she conducted research on neuropathic pain, gaining hands-on experience in an international laboratory environment. Enjoys travelling and exploring new countries.</p>
-        <div class="method-pills">
-          <span class="method-pill">RNF43 / PLR-1</span>
-          <span class="method-pill">Neuronal development</span>
-          <span class="method-pill">Intercellular signalling</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">TÜBİTAK project</span>
-          <span class="method-pill">International research</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/ece-eryilmaz-13535b351" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-tuana">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-tuana')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/t_demircan.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Tuana Demircan</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Her project investigates the role of the <strong>RNF43</strong> gene in neuronal development using <em>C. elegans</em>, with a particular focus on its ortholog <strong>PLR-1</strong> and its involvement in neural development and intercellular signalling mechanisms.</p>
-        <p style="font-size:13px;color:var(--ink-2)">Originally from Karadeniz Ere&gbreve;li, she developed a strong interest in science and innovation from an early age. She currently serves as <strong>Vice President of the AGU uniBiotech Club</strong>, where she has organised multiple international congresses with invited speakers and contributed to a bi-monthly journal, developing design and content creation skills. She also completed an <strong>Erasmus traineeship in Italy</strong>, gaining hands-on experience in neuropathic pain research in an international laboratory environment. Enjoys travelling and adapting to new cultures.</p>
-        <div class="method-pills">
-          <span class="method-pill">RNF43 / PLR-1</span>
-          <span class="method-pill">Neuronal development</span>
-          <span class="method-pill">Intercellular signalling</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">uniBiotech Club VP</span>
-          <span class="method-pill">Erasmus traineeship</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/tuanademircan67" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-cemre">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-cemre')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/c_gungor.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Cemre G&uuml;ng&ouml;r</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Her work focuses on the functional characterisation of the <strong>TMEM132B</strong> gene in <em>C. elegans</em>, investigating its role in nervous system development and function, behavioural phenotypes, and cellular stress responses. Using genetic crosses, behavioural analyses, and fluorescence microscopy, she aims to contribute to the understanding of molecular mechanisms underlying neurological and rare diseases. She has gained research experience in biochemistry, neuroscience, and cancer biology, and completed an internship at Universit&agrave; degli Studi della Campania Luigi Vanvitelli in Italy, where she participated in neurological research involving animal models.</p>
-        <div class="method-pills">
-          <span class="method-pill">TMEM132B</span>
-          <span class="method-pill">Neurological diseases</span>
-          <span class="method-pill">Behavioural analysis</span>
-          <span class="method-pill">Fluorescence microscopy</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Erasmus traineeship</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/cemre-g%C3%BCng%C3%B6r-222081200/" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-furkan">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-furkan')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/f_ozalp.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Furkan &Ouml;zalp</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p style="color:var(--ink-3);font-size:13px;font-style:italic">Bio coming soon.</p>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="ug-basak">
-      <button class="pi-acc-trigger" onclick="togglePi('ug-basak')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/bz_sonmez.jpg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Ba&scedil;ak Z&uuml;lal S&ouml;nmez</div>
-          <div class="pi-acc-title">Undergraduate Student</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>BSc student in Molecular Biology and Genetics with hands-on wet-lab experience. She has worked on the <strong>RAB35</strong> gene, a small GTPase involved in membrane trafficking and endocytic recycling pathways in <em>C. elegans</em>. Her laboratory experience includes PCR, cell lysis, agarose gel electrophoresis, and generating transgenic lines. Outside the lab, she is learning German and enjoys hiking.</p>
-        <div class="method-pills">
-          <span class="method-pill">RAB35 / small GTPase</span>
-          <span class="method-pill">Membrane trafficking</span>
-          <span class="method-pill">Endocytic recycling</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">PCR &amp; gel electrophoresis</span>
-          <span class="method-pill">Transgenic line generation</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/ba%C5%9Fak-z%C3%BClal-s%C3%B6nmez-143b9b2b8" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </div><!-- /.pi-row undergrads -->
-
-  <!-- BIOINFORMATICS -->
-  <div class="team-section-title">Bioinformatics Team</div>
-  <div class="pi-row">
-    <div class="pi-acc-card" id="bio-vahap">
-      <button class="pi-acc-trigger" onclick="togglePi('bio-vahap')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/v_%20kucukkomurcuJPG.JPG" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Vahap K&uuml;&ccedil;&uuml;kk&ouml;m&uuml;rc&uuml;</div>
-          <div class="pi-acc-title">Undergraduate Student &middot; Bioinformatics</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"><a href="https://github.com/VahaPython" target="_blank">GitHub</a> <a href="https://www.linkedin.com/in/vahapkucukkomurcu" target="_blank">LinkedIn</a></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p style="font-size:12px;color:var(--ink-3);margin-bottom:8px;padding-bottom:8px;border-bottom:1px solid var(--border);padding-top:10px">Kaplan Lab &middot; since 2025</p>
-        <p>Undergraduate Bioengineering student working at the intersection of biological sciences and computational tools. He is the lead developer of <strong>CiliaMiner</strong>, a comprehensive bioinformatics web platform specifically designed for <em>Caenorhabditis elegans</em> genomics, and is actively contributing to the development of <strong>CiliaHub</strong>, aiming to create a dynamic integrated ecosystem for cilia-related research data. His work focuses on enhancing data accessibility and visualisation to solve complex challenges in health sciences.</p>
-        <div class="pi-section-label">Education</div>
-        <div class="pi-timeline">
-          <div class="pi-timeline-item"><span class="pi-year">2021&ndash;now</span><span class="pi-detail"><strong>BSc, Bioengineering</strong> &middot; Abdullah G&uuml;l University (Kaplan Lab)</span></div>
-        </div>
-        <div class="method-pills">
-          <span class="method-pill">CiliaMiner</span>
-          <span class="method-pill">CiliaHub</span>
-          <span class="method-pill">Bioinformatics</span>
-          <span class="method-pill"><em>C. elegans</em></span>
-          <span class="method-pill">Bioengineering</span>
-          <span class="method-pill">Web development</span>
-          <span class="method-pill">GitHub</span>
-        </div>
-        <p style="font-size:13px;color:var(--ink-2);margin-top:8px">Background in integrating technology with life sciences, building software solutions for genomic data. Outside the lab, interested in startup management and bridging bioengineering with real-world health challenges.</p>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://github.com/VahaPython" target="_blank">GitHub</a>
-          <a href="https://www.linkedin.com/in/vahapkucukkomurcu" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="bio-ramiz">
-      <button class="pi-acc-trigger" onclick="togglePi('bio-ramiz')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/r_karadeniz.jpeg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Ramiz Karadeniz</div>
-          <div class="pi-acc-title">Bioinformatics</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"><a href="https://www.linkedin.com/in/ramizkaradeniz" target="_blank">LinkedIn</a> <a href="https://github.com/ramizkrdnz" target="_blank">GitHub</a></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p><strong>CiliaMiner</strong> is a bioinformatics project that analyses in which cells cilia-related genes are expressed and investigates which diseases may be linked to mutations in these genes. Gene&ndash;cell&ndash;disease relationships are systematically examined and presented via a user-friendly platform, with the aim of helping researchers and students better understand cilia biology and contributing to the discovery of potential disease mechanisms.</p>
-        <p style="font-size:13px;color:var(--ink-2)">In parallel, he is developing <strong>QRATEX</strong> — a QR-based, AI-powered customer feedback platform — and also pursues music-related projects.</p>
-        <div class="method-pills">
-          <span class="method-pill">CiliaMiner</span>
-          <span class="method-pill">Gene&ndash;cell&ndash;disease</span>
-          <span class="method-pill">Cilia biology</span>
-          <span class="method-pill">Bioinformatics</span>
-          <span class="method-pill">QRATEX / AI</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/ramizkaradeniz" target="_blank">LinkedIn</a>
-          <a href="https://github.com/ramizkrdnz" target="_blank">GitHub</a>
-        </div>
-      </div>
-    </div>
-    <div class="pi-acc-card" id="bio-dogan">
-      <button class="pi-acc-trigger" onclick="togglePi('bio-dogan')" aria-expanded="false">
-        <div class="pi-acc-photo-wrap"><img src="https://raw.githubusercontent.com/rarediseaselab/home/main/d_ozbek.jpeg" alt="" style="width:100%;height:100%;object-fit:cover;object-position:top center;display:block"></div>
-        <div class="pi-acc-summary">
-          <div class="pi-acc-name">Do&gbreve;ancan &Ouml;zbek</div>
-          <div class="pi-acc-title">Bioinformatics</div>
-          <div class="pi-acc-dept">Rare Disease Laboratory &middot; Abdullah G&uuml;l University</div>
-          <div class="pi-acc-links" onclick="event.stopPropagation()"><a href="https://www.linkedin.com/in/do%C4%9Fancan-%C3%B6zbek-816206387/" target="_blank">LinkedIn</a></div>
-        </div>
-        <span class="pi-acc-chevron">&#9660;</span>
-      </button>
-      <div class="pi-acc-body" hidden>
-        <p>Working on <strong>CiliaHub</strong> and <strong>CiliaAI</strong>, contributing to the development and maintenance of cilia-related research databases and AI-powered tools for the lab.</p>
-        <div class="method-pills">
-          <span class="method-pill">CiliaHub</span>
-          <span class="method-pill">CiliaAI</span>
-          <span class="method-pill">Bioinformatics</span>
-          <span class="method-pill">Database development</span>
-        </div>
-        <div class="pi-acc-links" style="margin-top:10px">
-          <a href="https://www.linkedin.com/in/do%C4%9Fancan-%C3%B6zbek-816206387/" target="_blank">LinkedIn</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-</div><!-- /.section-body -->
-</main>
-
-<script data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script><script>
-function togglePi(id) {
-  const card   = document.getElementById(id);
-  const body   = card.querySelector('.pi-acc-body');
-  const btn    = card.querySelector('.pi-acc-trigger');
-  const chev   = card.querySelector('.pi-acc-chevron');
-  const isOpen = !body.hidden;
-  if (isOpen) {
-    body.style.maxHeight = body.scrollHeight + 'px';
-    requestAnimationFrame(() => { body.style.maxHeight = '0'; body.style.opacity = '0'; });
-    setTimeout(() => { body.hidden = true; body.style.maxHeight = ''; body.style.opacity = ''; }, 300);
-    btn.setAttribute('aria-expanded','false'); card.classList.remove('open'); chev.style.transform = '';
-  } else {
-    body.hidden = false; body.style.maxHeight = '0'; body.style.opacity = '0';
-    requestAnimationFrame(() => { body.style.maxHeight = body.scrollHeight + 'px'; body.style.opacity = '1'; });
-    setTimeout(() => { body.style.maxHeight = 'none'; }, 300);
-    btn.setAttribute('aria-expanded','true'); card.classList.add('open'); chev.style.transform = 'rotate(180deg)';
-  }
-}
-</script>
-
-<!-- FOOTER -->
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-cols">
-      <div class="footer-col">
-        <div class="footer-col-title">Kaplan Lab</div>
-        <p>We study ciliopathies and rare genetic diseases using <em>C. elegans</em>, CRISPR/Cas9, and bioinformatics.<br><br>Faculty of Life and Natural Sciences<br>Abdullah Gül University<br>Kayseri, Türkiye</p>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Tools &amp; Databases</div>
-        <a href="ciliahub.html">CiliaHub / CiliaAI</a>
-        <a href="ciliaatlas.html">CiliaAtlas</a>
-        <a href="https://ciliogenics.com/" target="_blank">CilioGenics</a>
-        <a href="https://kaplanlab.shinyapps.io/ciliaminer/" target="_blank">CiliaMiner</a>
-        <a href="https://convart.org/" target="_blank">ConVarT</a>
-        <a href="https://github.com/thekaplanlab" target="_blank">GitHub</a>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Quick Links</div>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-heading">Navigation</p>
+      <div class="mobile-nav-links">
+        <a href="index.html">Home</a>
         <a href="research.html">Research</a>
         <a href="publications.html">Publications</a>
         <a href="team.html">Team</a>
@@ -716,16 +72,217 @@ function togglePi(id) {
         <a href="contact.html">Contact</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Kaplan Lab · Abdullah Gül University · Kayseri, Türkiye</span>
-      <div class="footer-social">
-        <a href="https://github.com/thekaplanlab" target="_blank"><img src="github-logo.png" alt="GitHub"></a>
-        <a href="https://www.instagram.com/kaplanlab/?hl=en" target="_blank"><img src="instagram-logo.png" alt="Instagram"></a>
-        <a href="https://www.linkedin.com/in/oktay-i-kaplan-74b16856/" target="_blank"><img src="linkedin-logo.png" alt="LinkedIn"></a>
-        <a href="https://x.com/KaplanOLab" target="_blank">&#120143; @KaplanOLab</a>
+    <div class="mobile-nav-group" style="border-bottom: none;">
+      <p class="mobile-nav-heading">Resources</p>
+      <div class="mobile-nav-links">
+        <a href="resources.html">All Resources</a>
+        <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a>
+        <a href="ciliaatlas.html">CiliaAtlas</a>
+        <a href="plotting.html">Plotting Tools</a>
       </div>
     </div>
   </div>
-</footer>
+
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="page-header-label">People</p>
+        <h1 class="page-header-title">Our Team</h1>
+        <p class="page-header-lead">
+          An interdisciplinary group of geneticists, cell biologists, and bioinformaticians at Abdullah Gül University.
+        </p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <p class="section-label">Leadership</p>
+        <h2 class="section-heading">Principal Investigators</h2>
+
+        <div class="two-col-grid">
+          <article class="member-card pi-card">
+            <div class="member-photo-wrap">
+              <img src="Oktay.png" alt="Assoc. Prof. Dr. Oktay İsmail Kaplan" />
+            </div>
+            <div class="member-card-body">
+              <h3 class="member-name">Assoc. Prof. Dr. Oktay İsmail Kaplan</h3>
+              <p class="member-role">Principal Investigator · Bioengineering</p>
+              <p class="member-bio">
+                PhD in Genetics (University College Dublin, 2011); EMBO &amp; Helmholtz Postdoctoral Fellow at BIMSB, Max Delbrück Center (2012–2017). Established the Rare Disease Laboratory at AGU in 2017.
+              </p>
+              <div class="member-links">
+                <a href="mailto:oktay.kaplan@agu.edu.tr" class="platform-link">Email &rarr;</a>
+                <a href="https://orcid.org/0000-0002-8733-0920" target="_blank" rel="noopener noreferrer" class="platform-link">ORCID &rarr;</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="member-card pi-card">
+            <div class="member-photo-wrap">
+              <img src="sebihacevikaplan.png" alt="Asst. Prof. Dr. Sebiha Çevik" />
+            </div>
+            <div class="member-card-body">
+              <h3 class="member-name">Asst. Prof. Dr. Sebiha Çevik</h3>
+              <p class="member-role">Co-Principal Investigator · Molecular Biology &amp; Genetics</p>
+              <p class="member-bio">
+                Co-Principal Investigator directing functional genomics, <em>C. elegans</em> CRISPR/Cas9 disease modeling, and ciliary trafficking investigations.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <p class="section-label">Lab Members</p>
+        <h2 class="section-heading">Researchers &amp; Students</h2>
+
+        <div class="three-col-grid">
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="f_yenisert.jpg" alt="Ferhan Yenisert" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Ferhan Yenisert</h3>
+              <p class="member-role">PhD Candidate</p>
+              <p class="member-bio">Functional characterization of ciliary and rare disease genes and CiliaHub curation.</p>
+            </div>
+          </article>
+
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="d_pucak.jpg" alt="Damla Puçak" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Damla Puçak</h3>
+              <p class="member-role">Lab Member</p>
+              <p class="member-bio">Rare disease functional modeling and fluorescence microscopy.</p>
+            </div>
+          </article>
+
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="g_yilmaz.jpeg" alt="Gül Hanım Yılmaz" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Gül Hanım Yılmaz</h3>
+              <p class="member-role">Lab Member</p>
+              <p class="member-bio"><em>C. elegans</em> genetics and ciliary phenotyping.</p>
+            </div>
+          </article>
+
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="s_ozayJPG.JPG" alt="Sena Özay" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Sena Özay</h3>
+              <p class="member-role">Lab Member</p>
+              <p class="member-bio">Molecular genetics and ciliopathy research.</p>
+            </div>
+          </article>
+
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="i_oksuztepe.jpg" alt="İrem Öksüztepe" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">İrem Öksüztepe</h3>
+              <p class="member-role">Lab Member</p>
+              <p class="member-bio">Functional genetics and rare disease biology.</p>
+            </div>
+          </article>
+
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="e_cakmak.jpg" alt="Elif Çakmak" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Elif Çakmak</h3>
+              <p class="member-role">Lab Member</p>
+              <p class="member-bio">Bioinformatics and ciliary gene curation.</p>
+            </div>
+          </article>
+
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="c_gungor.jpg" alt="Cemre Güngör" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Cemre Güngör</h3>
+              <p class="member-role">Lab Member</p>
+              <p class="member-bio"><em>C. elegans</em> microscopy and variant analysis.</p>
+            </div>
+          </article>
+
+          <article class="member-card">
+            <h3 class="member-name">Hanife Kantarcı</h3>
+            <p class="member-role">Undergraduate Researcher</p>
+            <p class="member-bio"><em>C. elegans</em> sensory cilia morphogenesis and juxtaposed cilia-cilia elongation studies.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="former-members">
+      <div class="container">
+        <p class="section-label">Alumni</p>
+        <h2 class="section-heading">Former Members</h2>
+        <div class="three-col-grid">
+          <article class="member-card member-card-photo">
+            <div class="member-photo-wrap"><img src="Guzel_F.jpeg" alt="Fatma Güzel" /></div>
+            <div class="member-card-body">
+              <h3 class="member-name">Fatma Güzel</h3>
+              <p class="member-role">MSc Alumna (2026)</p>
+              <p class="member-bio">Completed Master's thesis in the Rare Disease Laboratory at Abdullah Gül University.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt" id="group-photos">
+      <div class="container">
+        <p class="section-label">Lab Life</p>
+        <h2 class="section-heading">Group Photos</h2>
+        <div class="group-photo-frame">
+          <img src="Kaplan_lab1.JPG" alt="Kaplan Lab Group Photo at Abdullah Gül University" />
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">Kaplan Lab</h2>
+          <p style="margin: 0 0 8px 0;">
+            Rare Disease Laboratory, Department of Bioengineering<br />
+            Faculty of Life and Natural Sciences, Abdullah Gül University<br />
+            Kayseri, Türkiye
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="resources.html">All Resources</a></li>
+            <li><a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a></li>
+            <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
+            <li><a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a></li>
+            <li><a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a></li>
+            <li><a href="plotting.html">Plotting Tools</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="join.html">Join the Lab</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kaplan Lab · Abdullah Gül University</span>
+        <div class="footer-social">
+          <a href="https://x.com/KaplanOLab" target="_blank" rel="noopener noreferrer">X / @KaplanOLab</a>
+          <a href="https://orcid.org/0000-0002-8733-0920" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a href="https://github.com/thekaplanlab" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

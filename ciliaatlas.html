@@ -1,730 +1,247 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CiliaAtlas: Cell Type Ciliation Database | Kaplan Lab</title>
-  <meta name="description" content="CiliaAtlas classifies 359 human cell types across 13 organ systems by ciliation status, with PubMed evidence. Part of the Multidimensional Ciliary Atlas (MCA). Kaplan Lab, Abdullah Gül University.">
-  <meta name="author" content="Kaplan Lab">
-  <link rel="canonical" href="https://rarediseaselab.github.io/home/ciliaatlas.html">
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://rarediseaselab.github.io/home/ciliaatlas.html">
-  <meta property="og:title"       content="CiliaAtlas: Cell Type Ciliation Database | Kaplan Lab">
-  <meta property="og:description" content="359 human cell types classified by ciliation status across 13 organ systems, with PubMed evidence.">
-  <meta property="og:image"       content="https://rarediseaselab.github.io/home/cilia_res1.jpg">
-  <meta name="twitter:card"       content="summary_large_image">
-  <meta name="twitter:site"       content="@KaplanOLab">
-  <meta name="twitter:title"      content="CiliaAtlas: Cell Type Ciliation Database | Kaplan Lab">
-  <meta name="twitter:description" content="359 human cell types classified by ciliation status, with PubMed-linked evidence.">
-  <meta name="twitter:image"      content="https://rarediseaselab.github.io/home/cilia_res1.jpg">
-
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="elegans2.png">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-Q04XGETQBE"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-Q04XGETQBE');</script>
-
-  <style>
-    /* ── CiliaAtlas-specific styles ───────────────────────────── */
-    .ca-header {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 48px 32px 32px;
-      text-align: center;
-    }
-    .ca-header h1 {
-      font-size: 28px;
-      font-weight: 700;
-      color: #111;
-      margin-bottom: 12px;
-    }
-    .ca-header p {
-      font-size: 16px;
-      color: #444;
-      max-width: 680px;
-      margin: 0 auto 20px;
-      line-height: 1.6;
-    }
-
-    /* Stats row */
-    .ca-stats {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 1px;
-      background: #e2e2e2;
-      border: 1px solid #e2e2e2;
-      border-radius: 6px;
-      overflow: hidden;
-      max-width: 960px;
-      margin: 0 auto 32px;
-    }
-    .ca-stat {
-      background: #fff;
-      padding: 16px;
-      text-align: center;
-    }
-    .ca-stat-num  { font-size: 26px; font-weight: 700; color: #1f3c88; line-height: 1; margin-bottom: 4px; }
-    .ca-stat-num.green  { color: #1a7a42; }
-    .ca-stat-num.grey   { color: #777; }
-    .ca-stat-num.amber  { color: #8a5c00; }
-    .ca-stat-lbl  { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; color: #888; }
-
-    /* Controls */
-    .ca-controls {
-      max-width: 960px;
-      margin: 0 auto 16px;
-      padding: 0 32px;
-    }
-    .ca-search-input {
-      width: 100%;
-      padding: 10px 14px;
-      border: 1px solid #e2e2e2;
-      border-radius: 4px;
-      font-size: 15px;
-      font-family: inherit;
-      color: #111;
-      margin-bottom: 10px;
-      outline: none;
-    }
-    .ca-search-input:focus { border-color: #1f3c88; }
-    .ca-filters {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
-    .ca-filters select {
-      flex: 1;
-      min-width: 180px;
-      padding: 9px 12px;
-      border: 1px solid #e2e2e2;
-      border-radius: 4px;
-      font-size: 14px;
-      font-family: inherit;
-      color: #111;
-      background: #fff;
-      outline: none;
-    }
-    .ca-filters select:focus { border-color: #1f3c88; }
-    .ca-btn-row {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 10px;
-    }
-    .ca-btn {
-      padding: 9px 18px;
-      border: 1px solid #e2e2e2;
-      border-radius: 4px;
-      font-size: 14px;
-      font-family: inherit;
-      font-weight: 500;
-      color: #111;
-      background: #fff;
-      cursor: pointer;
-      transition: background .12s, color .12s, border-color .12s;
-    }
-    .ca-btn:hover { background: #1f3c88; color: #fff; border-color: #1f3c88; }
-    .ca-counter {
-      font-size: 13px;
-      color: #888;
-      margin-bottom: 10px;
-    }
-
-    /* Table wrapper */
-    .ca-table-wrap {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 0 32px 48px;
-    }
-    .ca-table-scroll {
-      border: 1px solid #e2e2e2;
-      border-radius: 6px;
-      overflow: hidden;
-      overflow-x: auto;
-      max-height: 600px;
-      overflow-y: auto;
-    }
-    #ca-table {
-      width: 100%;
-      border-collapse: collapse;
-      font-size: 13px;
-    }
-    #ca-table thead th {
-      background: #f8f8f6;
-      text-align: left;
-      font-size: 11px;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: .06em;
-      color: #555;
-      padding: 10px 13px;
-      border-bottom: 1px solid #e2e2e2;
-      position: sticky;
-      top: 0;
-      white-space: nowrap;
-      z-index: 1;
-    }
-    #ca-table tbody td {
-      padding: 9px 13px;
-      border-bottom: 1px solid #f2f2f2;
-      vertical-align: middle;
-      color: #444;
-    }
-    #ca-table tbody tr:last-child td { border-bottom: none; }
-    #ca-table tbody tr:hover td { background: #f8f8f6; }
-    .ca-cell-name { font-weight: 600; color: #1f3c88; font-size: 13px; }
-    .ca-badge {
-      display: inline-block;
-      font-size: 11px;
-      font-weight: 700;
-      padding: 2px 9px;
-      border-radius: 100px;
-      white-space: nowrap;
-    }
-    .ca-mono {
-      font-family: 'Courier New', monospace;
-      font-size: 11.5px;
-      color: #555;
-    }
-    .ca-pmid a {
-      font-family: 'Courier New', monospace;
-      font-size: 11px;
-      color: #1f3c88;
-      white-space: nowrap;
-      margin-right: 3px;
-    }
-
-    /* Citation */
-    .ca-citation {
-      max-width: 960px;
-      margin: 0 auto;
-      padding: 0 32px 40px;
-    }
-    .ca-citation-box {
-      background: #f8f8f6;
-      border-left: 3px solid #1f3c88;
-      padding: 14px 18px;
-      font-size: 14px;
-      border-radius: 0 4px 4px 0;
-      color: #444;
-    }
-
-    /* How-to collapsible */
-    .ca-howto {
-      max-width: 960px;
-      margin: 0 auto 20px;
-      padding: 0 32px;
-    }
-    .ca-howto details {
-      background: #f8f8f6;
-      border: 1px solid #e2e2e2;
-      border-radius: 4px;
-      padding: 13px 16px;
-    }
-    .ca-howto summary {
-      font-weight: 600;
-      font-size: 15px;
-      cursor: pointer;
-    }
-    .ca-howto ul {
-      margin-top: 10px;
-      font-size: 14px;
-      line-height: 1.8;
-      color: #444;
-    }
-
-    /* ── NEW: sort indicators ─────────────────────────────────── */
-    .ca-sortable { cursor: pointer; user-select: none; }
-    .ca-sortable:hover { color: #1f3c88; }
-    .ca-sort-icon { margin-left: 4px; font-size: 10px; color: #bbb; }
-    .ca-sort-icon.asc::after  { content: '▲'; color: #1f3c88; }
-    .ca-sort-icon.desc::after { content: '▼'; color: #1f3c88; }
-    .ca-sort-icon:not(.asc):not(.desc)::after { content: '⇅'; }
-
-    /* ── NEW: cilia function tag ──────────────────────────────── */
-    .ca-func-tag {
-      display: inline-block;
-      font-size: 11px;
-      padding: 2px 8px;
-      border-radius: 100px;
-      background: #eef2ff;
-      color: #1f3c88;
-      white-space: nowrap;
-      max-width: 170px;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      vertical-align: middle;
-    }
-    .ca-func-none  { background: #f5f5f5; color: #aaa; }
-    .ca-func-empty { color: #ccc; background: transparent; }
-
-    /* ── NEW: per-row cite button ─────────────────────────────── */
-    .ca-cite-btn {
-      background: none;
-      border: 1px solid #ddd;
-      border-radius: 4px;
-      color: #999;
-      cursor: pointer;
-      font-size: 11px;
-      padding: 2px 7px;
-      font-family: inherit;
-      transition: background .12s, color .12s, border-color .12s;
-      white-space: nowrap;
-    }
-    .ca-cite-btn:hover  { background: #1f3c88; color: #fff; border-color: #1f3c88; }
-    .ca-cite-btn.copied { background: #1a7a42; color: #fff; border-color: #1a7a42; }
-
-    @media (max-width: 640px) {
-      .ca-stats { grid-template-columns: repeat(2, 1fr); }
-      .ca-filters select { min-width: 140px; }
-    }
-  </style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CiliaAtlas | Kaplan Lab | Abdullah Gül University</title>
+  <meta name="description" content="CiliaAtlas: tissue-resolved ciliary gene expression, ciliopathy associations, and open-access datasets from the Kaplan Lab." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
 </head>
-
 <body>
-<!-- ══════════ NAVBAR ══════════════════════════════════════════════════════ -->
-<nav class="navbar">
-  <a class="nav-brand" href="index.html">Kaplan Lab</a>
-  <button class="nav-toggle" id="ca-nav-toggle" onclick="caToggleNav()" aria-label="Open menu" aria-expanded="false">
-    <span></span><span></span><span></span>
-  </button>
-  <ul class="nav-links">
-    <li><a href="index.html">Home</a></li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="caToggleDrop(this)" aria-haspopup="true" aria-expanded="false">Research ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="index.html">Research Overview</a></li>
-        <li><a href="index.html">Cilia &amp; Ciliopathies</a></li>
-        <li><a href="index.html">Disease Modeling</a></li>
-        <li><a href="index.html">Cilia-Cilia Joining</a></li>
-        <li><a href="index.html">Bioinformatics</a></li>
-      </ul>
-    </li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="caToggleDrop(this)" aria-haspopup="true" aria-expanded="false">Team ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="index.html">Current Members</a></li>
-        <li><a href="index.html">Former Members</a></li>
-        <li><a href="index.html">Group Photos</a></li>
-        <li><a href="index.html">Join the Lab</a></li>
-      </ul>
-    </li>
-    <li><a href="index.html">Publications</a></li>
-    <li><a href="index.html">News</a></li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="caToggleDrop(this)" aria-haspopup="true" aria-expanded="false">Tools ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="index.html">CiliaHub</a></li>
-        <li><a href="ciliaatlas.html" class="active">CiliaAtlas</a></li>
-        <li><a href="index.html">All Resources</a></li>
-      </ul>
-    </li>
-    <li><a href="index.html">Gallery</a></li>
-    <li><a href="index.html">Contact</a></li>
-  </ul>
-</nav>
-<div id="ca-nav-overlay" class="nav-overlay"></div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Kaplan Lab</span>
+        <span class="brand-sub">Abdullah Gül University</span>
+      </a>
 
-<div id="breadcrumbs"><a href="index.html">Home</a> › CiliaAtlas</div>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Research &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="research.html" class="dropdown-link">Overview</a>
+            <a href="research.html#cilia-ciliopathies" class="dropdown-link">Cilia &amp; Ciliopathies</a>
+            <a href="research.html#disease-modeling" class="dropdown-link">Disease Modeling</a>
+            <a href="research.html#cilia-joining" class="dropdown-link">Cilia-Cilia Joining</a>
+            <a href="research.html#bioinformatics" class="dropdown-link">Bioinformatics</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="publications.html" class="nav-link">Publications</a></div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Team &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="team.html" class="dropdown-link">Current Members</a>
+            <a href="team.html#former-members" class="dropdown-link">Former Members</a>
+            <a href="team.html#group-photos" class="dropdown-link">Lab Photos</a>
+            <a href="join.html" class="dropdown-link">Join the Lab</a>
+          </div>
+        </div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger active" aria-expanded="false">Resources &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="resources.html" class="dropdown-link">All Resources</a>
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliAI</a>
+            <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
+            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
+            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
+            <a href="plotting.html" class="dropdown-link">Plotting Tools</a>
+          </div>
+        </div>
+        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      </nav>
 
-<!-- ══════════ HEADER ═════════════════════════════════════════════════════ -->
-<div class="ca-header">
-  <p class="eyebrow">Tools &amp; Databases</p>
-  <h1>CiliaAtlas: Cell Type Ciliation Database</h1>
-  <p>
-    <strong>CiliaAtlas</strong> is a curated atlas classifying 359 human cell types across 13 organ
-    systems and 83 organs by ciliation status. Each entry documents whether a cell type bears motile,
-    primary, nodal, modified, or no cilia, with axonemal structure, cilia function, confidence level,
-    and PubMed-linked evidence. Part of the <strong>Multidimensional Ciliary Atlas (MCA)</strong> project.
-  </p>
-</div>
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span id="menu-icon">&#9776;</span>
+      </button>
+    </div>
+  </header>
 
-<!-- ══════════ STATS ROW ══════════════════════════════════════════════════ -->
-<div class="ca-stats">
-  <div class="ca-stat"><div class="ca-stat-num">359</div><div class="ca-stat-lbl">Cell Types</div></div>
-  <div class="ca-stat"><div class="ca-stat-num green">88</div><div class="ca-stat-lbl">Ciliated</div></div>
-  <div class="ca-stat"><div class="ca-stat-num grey">83</div><div class="ca-stat-lbl">Non-Ciliated</div></div>
-  <div class="ca-stat"><div class="ca-stat-num amber">65</div><div class="ca-stat-lbl">Context-Dependent</div></div>
-  <div class="ca-stat"><div class="ca-stat-num">13</div><div class="ca-stat-lbl">Organ Systems</div></div>
-  <div class="ca-stat"><div class="ca-stat-num">83</div><div class="ca-stat-lbl">Organs</div></div>
-  <div class="ca-stat"><div class="ca-stat-num" style="color:#1f3c88;">292</div><div class="ca-stat-lbl">With PubMed Refs</div></div>
-  <div class="ca-stat"><div class="ca-stat-num" style="color:#8a1515;">123</div><div class="ca-stat-lbl">Under Review</div></div>
-</div>
-
-<!-- ══════════ HOW TO USE ═════════════════════════════════════════════════ -->
-<div class="ca-howto">
-  <details>
-    <summary>How to Use CiliaAtlas</summary>
-    <ul>
-      <li><strong>Search:</strong> Enter any cell type name, organ, or organ system — results update instantly.</li>
-      <li><strong>Filter:</strong> Use the dropdowns to narrow by organ system, ciliation status, cilia type, confidence level, or cilia function.</li>
-      <li><strong>Sort:</strong> Click any column header to sort ascending; click again to reverse.</li>
-      <li><strong>Cite:</strong> Click the 📋 button on any row to copy a formatted citation for that entry to your clipboard.</li>
-      <li><strong>Reset:</strong> Click <em>Reset All</em> to clear all filters and reload the full atlas.</li>
-      <li><strong>PubMed links:</strong> Each PMID in the last column is a direct link to the PubMed record.</li>
-      <li><strong>Download:</strong> Export the full atlas or your current filtered view as a CSV file.</li>
-      <li><strong>Ciliation statuses:</strong> Primary = single non-motile 9+0; Motile = multiple 9+2; Nodal = transient motile; Context-Dependent = varies by developmental stage or culture condition.</li>
-    </ul>
-  </details>
-</div>
-
-<!-- ══════════ CONTROLS ═══════════════════════════════════════════════════ -->
-<div class="ca-controls">
-  <input type="text" id="ca-search" class="ca-search-input"
-    placeholder="Search by cell type, organ, or organ system…"
-    aria-label="Search CiliaAtlas" autocomplete="off" oninput="caRender()">
-  <div class="ca-filters">
-    <select id="ca-filter-system" onchange="caRender()">
-      <option value="">All Organ Systems</option>
-      <option>Cardiovascular System</option>
-      <option>Digestive System</option>
-      <option>Embryonic/Transitional</option>
-      <option>Endocrine System</option>
-      <option>Integumentary System</option>
-      <option>Lymphatic/Immune System</option>
-      <option>Musculoskeletal System</option>
-      <option>Nervous System</option>
-      <option>Reproductive System (Female)</option>
-      <option>Reproductive System (Male)</option>
-      <option>Respiratory System</option>
-      <option>Sense Organs</option>
-      <option>Urinary System</option>
-    </select>
-    <select id="ca-filter-status" onchange="caRender()">
-      <option value="">All Ciliation Statuses</option>
-      <option>Ciliated – Primary</option>
-      <option>Ciliated – Motile</option>
-      <option>Ciliated – Nodal</option>
-      <option>Ciliated – Modified</option>
-      <option>Context-Dependent</option>
-      <option>Non-Ciliated</option>
-      <option>Unclassified – Review Needed</option>
-    </select>
-    <select id="ca-filter-type" onchange="caRender()">
-      <option value="">All Cilia Types</option>
-      <option>Primary (9+0)</option>
-      <option>Primary (9+0) – conditional</option>
-      <option>Motile (9+2)</option>
-      <option>Motile – Flagellum (9+2)</option>
-      <option>Nodal (9+0 motile)</option>
-      <option>Modified/Specialised</option>
-      <option>Unknown</option>
-    </select>
-    <select id="ca-filter-confidence" onchange="caRender()">
-      <option value="">All Confidence Levels</option>
-      <option>High</option>
-      <option>Medium</option>
-      <option>Low</option>
-      <option>No data</option>
-    </select>
-    <select id="ca-filter-function" onchange="caRender()">
-      <option value="">All Cilia Functions</option>
-      <option>General Signalling</option>
-      <option>General Signalling / Fluid Response</option>
-      <option>General Signalling / Mechanosensing</option>
-      <option>Sensory Signalling</option>
-      <option>Fluid Movement</option>
-      <option>Fluid Movement / Sperm Transport</option>
-      <option>Flow Sensing / Lymphatic Patterning</option>
-      <option>Regenerative Signalling</option>
-      <option>Developmental Signalling</option>
-      <option>None</option>
-    </select>
-  </div>
-  <div class="ca-btn-row">
-    <button class="ca-btn" onclick="caReset()">Reset All</button>
-    <button class="ca-btn" onclick="caExport()">Download Data</button>
-    <button class="ca-btn" onclick="caExportFiltered()">Export Filtered</button>
-  </div>
-  <div id="ca-counter" class="ca-counter"></div>
-</div>
-
-<!-- ══════════ TABLE ══════════════════════════════════════════════════════ -->
-<div class="ca-table-wrap">
-  <div class="ca-table-scroll">
-    <div id="ca-loading" style="text-align:center;padding:32px;font-size:15px;color:#888;">Loading data…</div>
-    <table id="ca-table" style="display:none;">
-      <thead>
-        <tr>
-          <th class="ca-sortable" onclick="caSort('organ_system')" style="width:14%">Organ System <span class="ca-sort-icon" id="sort-organ_system"></span></th>
-          <th class="ca-sortable" onclick="caSort('organ')" style="width:11%">Organ <span class="ca-sort-icon" id="sort-organ"></span></th>
-          <th class="ca-sortable" onclick="caSort('cell_type')" style="width:16%">Cell Type <span class="ca-sort-icon" id="sort-cell_type"></span></th>
-          <th class="ca-sortable" onclick="caSort('ciliation_status')" style="width:14%">Ciliation Status <span class="ca-sort-icon" id="sort-ciliation_status"></span></th>
-          <th class="ca-sortable" onclick="caSort('cilia_type')" style="width:11%">Cilia Type <span class="ca-sort-icon" id="sort-cilia_type"></span></th>
-          <th class="ca-sortable" onclick="caSort('cilia_function')" style="width:14%">Cilia Function <span class="ca-sort-icon" id="sort-cilia_function"></span></th>
-          <th class="ca-sortable" onclick="caSort('confidence')" style="width:7%">Confidence <span class="ca-sort-icon" id="sort-confidence"></span></th>
-          <th style="width:16%">PubMed IDs</th>
-          <th style="width:3%"></th>
-        </tr>
-      </thead>
-      <tbody id="ca-tbody"></tbody>
-    </table>
-  </div>
-</div>
-
-<!-- ══════════ CITATION ═══════════════════════════════════════════════════ -->
-<div class="ca-citation">
-  <div class="ca-citation-box">
-    <strong>Suggested citation:</strong> Kaplan Lab.
-    <em>CiliaAtlas: Cell Type Ciliation Database — curated classification of human cell types by ciliation status.</em>
-    2025. Available at:
-    <a href="https://rarediseaselab.github.io/home/ciliaatlas.html" target="_blank">rarediseaselab.github.io/home/ciliaatlas.html</a>
-  </div>
-  <p style="text-align:center;margin-top:20px;">
-    <a href="mailto:oktay.kaplan@agu.edu.tr?subject=CiliaAtlas Feedback" class="btn btn-primary">Submit Feedback</a>
-  </p>
-</div>
-
-<!-- ══════════ FOOTER ════════════════════════════════════════════════════ -->
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-cols">
-      <div class="footer-col">
-        <div class="footer-col-title">Kaplan Lab</div>
-        <p>We study ciliopathies and rare genetic diseases using <em>C. elegans</em>, CRISPR/Cas9, and bioinformatics.<br><br>Faculty of Life and Natural Sciences<br>Abdullah Gül University<br>Kayseri, Türkiye</p>
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-heading">Navigation</p>
+      <div class="mobile-nav-links">
+        <a href="index.html">Home</a>
+        <a href="research.html">Research</a>
+        <a href="publications.html">Publications</a>
+        <a href="team.html">Team</a>
+        <a href="join.html">Join the Lab</a>
+        <a href="contact.html">Contact</a>
       </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Tools &amp; Databases</div>
-        <a href="index.html">CiliaHub</a>
+    </div>
+    <div class="mobile-nav-group" style="border-bottom: none;">
+      <p class="mobile-nav-heading">Resources</p>
+      <div class="mobile-nav-links">
+        <a href="resources.html">All Resources</a>
+        <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a>
         <a href="ciliaatlas.html">CiliaAtlas</a>
-        <a href="https://ciliogenics.com/?page=Home" target="_blank">CilioGenics</a>
-        <a href="https://kaplanlab.shinyapps.io/ciliaminer/" target="_blank">CiliaMiner</a>
-        <a href="https://github.com/thekaplanlab" target="_blank">GitHub</a>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Quick Links</div>
-        <a href="index.html">Research</a>
-        <a href="index.html">Publications</a>
-        <a href="index.html">Team</a>
-        <a href="index.html">Join the Lab</a>
-        <a href="index.html">Contact</a>
-      </div>
-    </div>
-    <div class="footer-bottom">
-      <span>© 2025 Kaplan Lab · Abdullah Gül University · Kayseri, Türkiye</span>
-      <div class="footer-social">
-        <a href="https://github.com/thekaplanlab" target="_blank"><img src="github-logo.png" alt="GitHub"></a>
-        <a href="https://www.instagram.com/kaplanlab/?hl=en" target="_blank"><img src="instagram-logo.png" alt="Instagram"></a>
-        <a href="https://www.linkedin.com/in/oktay-i-kaplan-74b16856/" target="_blank"><img src="linkedin-logo.png" alt="LinkedIn"></a>
-        <a href="https://x.com/KaplanOLab" target="_blank">𝕏 @KaplanOLab</a>
+        <a href="plotting.html">Plotting Tools</a>
       </div>
     </div>
   </div>
-</footer>
 
-<!-- ══════════ SCRIPTS ════════════════════════════════════════════════════ -->
-<script>
-const CA_STATUS_STYLE = {
-  'Ciliated \u2013 Primary':           'background:#d4e8f7;color:#0f4a7a;',
-  'Ciliated \u2013 Motile':            'background:#d4f0e4;color:#145e32;',
-  'Ciliated \u2013 Nodal':             'background:#ebe0f7;color:#5e2a8e;',
-  'Ciliated \u2013 Modified':          'background:#fde8d0;color:#7a3800;',
-  'Context-Dependent':                 'background:#fdf0d0;color:#8a5c00;',
-  'Non-Ciliated':                      'background:#ebebeb;color:#555;',
-  'Unclassified \u2013 Review Needed': 'background:#fde4e4;color:#8a1515;'
-};
-const CA_CONF_STYLE = {
-  'High':    'color:#1a7a42;font-weight:700;',
-  'Medium':  'color:#8a5c00;font-weight:700;',
-  'Low':     'color:#8a1515;font-weight:700;',
-  'No data': 'color:#aaa;'
-};
+  <main>
+    <section class="page-header">
+      <div class="container">
+        <p class="page-header-label">Open Resource</p>
+        <h1 class="page-header-title">CiliaAtlas</h1>
+        <p class="page-header-lead">
+          Tissue-resolved ciliary gene expression, subcellular localization, and ciliopathy phenotype mapping developed by the Kaplan Lab.
+        </p>
+      </div>
+    </section>
 
-let CA_DATA = [], caFiltered = [];
-let sortCol = null, sortDir = 1;
+    <section class="section">
+      <div class="container">
+        <div class="mission-block" style="text-align: left; max-width: 100%;">
+          <p class="section-label">Overview</p>
+          <h2 class="section-heading">Mapping the Human Ciliome Across Tissues and Disease</h2>
+          <p class="mission-text">
+            CiliaAtlas brings together single-cell transcriptomics, spatial proteomics, and curated ciliopathy-gene associations to help clinicians and researchers prioritize candidate disease genes. All core ciliary gene catalogs and interactive queries are integrated directly with our flagship portal, CiliaHub.
+          </p>
+          <div class="mission-links" style="justify-content: flex-start;">
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="btn-minimal btn-minimal-solid">Open CiliaHub</a>
+            <a href="https://ciliahub.org/phenotype.html" target="_blank" rel="noopener noreferrer" class="btn-minimal">Ciliopathy Phenotypes</a>
+            <a href="https://github.com/thekaplanlab" target="_blank" rel="noopener noreferrer" class="btn-minimal">GitHub Datasets</a>
+          </div>
+        </div>
 
-fetch('mca_data.json')
-  .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
-  .then(data => {
-    CA_DATA = data; caFiltered = data;
-    document.getElementById('ca-loading').style.display = 'none';
-    document.getElementById('ca-table').style.display   = 'table';
-    caRender();
-  })
-  .catch(e => {
-    document.getElementById('ca-loading').textContent =
-      'Error loading data (' + e.message + '). Ensure mca_data.json is in the repository root.';
-  });
+        <div class="focus-grid">
+          <div class="focus-item">
+            <h3>Subcellular Localization</h3>
+            <p>
+              Explore curated ciliary compartments including the axoneme, basal body, transition zone, ciliary membrane, and centrosome across validated human ciliary genes.
+            </p>
+          </div>
+          <div class="focus-item">
+            <h3>Single-Cell &amp; Tissue Expression</h3>
+            <p>
+              Compare expression profiles across ciliated and non-ciliated human tissues to identify tissue-specific ciliopathy mechanisms in kidney, retina, brain, and airway epithelia.
+            </p>
+          </div>
+          <div class="focus-item">
+            <h3>Model Organism Orthologs</h3>
+            <p>
+              Cross-reference human ciliary genes with <em>C. elegans</em>, mouse, and zebrafish orthologs to design targeted functional validation experiments.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
 
-/* ── Sort ───────────────────────────────────────────────────────────────── */
-function caSort(col) {
-  if (sortCol === col) { sortDir *= -1; }
-  else { sortCol = col; sortDir = 1; }
-  document.querySelectorAll('.ca-sort-icon').forEach(el => el.className = 'ca-sort-icon');
-  const icon = document.getElementById('sort-' + col);
-  if (icon) icon.className = 'ca-sort-icon ' + (sortDir === 1 ? 'asc' : 'desc');
-  caRender();
-}
+    <section class="section section-alt">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <p class="section-label">Connected Platforms</p>
+            <h2 class="section-heading" style="margin-bottom: 0;">Kaplan Lab Bioinformatics Ecosystem</h2>
+          </div>
+        </div>
 
-/* ── Render ─────────────────────────────────────────────────────────────── */
-function caRender() {
-  const search = (document.getElementById('ca-search').value || '').toLowerCase().trim();
-  const sys    = document.getElementById('ca-filter-system').value;
-  const status = document.getElementById('ca-filter-status').value;
-  const type   = document.getElementById('ca-filter-type').value;
-  const conf   = document.getElementById('ca-filter-confidence').value;
-  const func   = document.getElementById('ca-filter-function').value;
+        <div class="platforms-grid">
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">CiliaHub &amp; CiliAI</h3>
+                <span class="platform-meta">Bioinformatics 2026</span>
+              </div>
+              <p class="platform-desc">
+                Curated catalog of over 2,500 ciliary genes with deterministic CiliAI natural-language querying, functional screen scores, and static JSON endpoints.
+              </p>
+            </div>
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="platform-link">ciliahub.org &rarr;</a>
+          </article>
 
-  caFiltered = CA_DATA.filter(r => {
-    if (sys    && r.organ_system     !== sys)    return false;
-    if (status && r.ciliation_status !== status) return false;
-    if (type   && r.cilia_type       !== type)   return false;
-    if (conf   && r.confidence       !== conf)   return false;
-    if (func   && (r.cilia_function || '').trim() !== func) return false;
-    if (search) {
-      const hay = (r.organ_system+' '+r.organ+' '+r.cell_type+' '+r.ciliation_status+' '+
-                   r.cilia_type+' '+(r.cilia_function||'')).toLowerCase();
-      if (!hay.includes(search)) return false;
-    }
-    return true;
-  });
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">CiliaMiner</h3>
+                <span class="platform-meta">Ciliopathy Curation</span>
+              </div>
+              <p class="platform-desc">
+                Structured ciliopathy-gene and clinical phenotype database supporting differential diagnosis and rare disease cohort prioritization.
+              </p>
+            </div>
+            <a href="https://github.com/thekaplanlab/CiliaMiner" target="_blank" rel="noopener noreferrer" class="platform-link">GitHub / CiliaMiner &rarr;</a>
+          </article>
 
-  if (sortCol) {
-    caFiltered = [...caFiltered].sort((a, b) => {
-      const av = (a[sortCol] || '').toLowerCase();
-      const bv = (b[sortCol] || '').toLowerCase();
-      return av < bv ? -sortDir : av > bv ? sortDir : 0;
-    });
-  }
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">CilioGenics</h3>
+                <span class="platform-meta">NAR 2024</span>
+              </div>
+              <p class="platform-desc">
+                Multi-modal prediction of novel ciliary genes integrating co-expression, protein interactions, phylogeny, and single-cell RNA-seq.
+              </p>
+            </div>
+            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="platform-link">ciliogenics.com &rarr;</a>
+          </article>
 
-  document.getElementById('ca-counter').textContent =
-    'Showing ' + caFiltered.length + ' of ' + CA_DATA.length + ' cell types';
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">ConVarT</h3>
+                <span class="platform-meta">NAR 2022</span>
+              </div>
+              <p class="platform-desc">
+                Orthologous variant search engine matching human missense variants to equivalent positions in <em>C. elegans</em>, mouse, and zebrafish.
+              </p>
+            </div>
+            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="platform-link">convart.org &rarr;</a>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
 
-  const display = caFiltered.slice(0, 500);
-  document.getElementById('ca-tbody').innerHTML = display.map(r => {
-    const sStyle = CA_STATUS_STYLE[r.ciliation_status] || 'background:#f0f0f0;color:#555;';
-    const cStyle = CA_CONF_STYLE[r.confidence] || '';
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">Kaplan Lab</h2>
+          <p style="margin: 0 0 8px 0;">
+            Rare Disease Laboratory, Department of Bioengineering<br />
+            Faculty of Life and Natural Sciences, Abdullah Gül University<br />
+            Kayseri, Türkiye
+          </p>
+        </div>
+        <div>
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="resources.html">All Resources</a></li>
+            <li><a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a></li>
+            <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
+            <li><a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a></li>
+            <li><a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a></li>
+            <li><a href="plotting.html">Plotting Tools</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="join.html">Join the Lab</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kaplan Lab · Abdullah Gül University</span>
+        <div class="footer-social">
+          <a href="https://x.com/KaplanOLab" target="_blank" rel="noopener noreferrer">X / @KaplanOLab</a>
+          <a href="https://orcid.org/0000-0002-8733-0920" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a href="https://github.com/thekaplanlab" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
 
-    let pmidHtml = '';
-    if (r.pmid_references) {
-      pmidHtml = r.pmid_references.split(';').map(p => p.trim()).filter(Boolean)
-        .map(id => '<a href="https://pubmed.ncbi.nlm.nih.gov/'+id+'/" target="_blank">'+caEsc(id)+'</a>')
-        .join(' ');
-    }
-
-    const fn = (r.cilia_function || '').trim();
-    let funcHtml;
-    if (!fn)           funcHtml = '<span style="color:#ccc;">\u2014</span>';
-    else if (fn==='None') funcHtml = '<span class="ca-func-tag ca-func-none">None</span>';
-    else               funcHtml = '<span class="ca-func-tag" title="'+caEsc(fn)+'">'+caEsc(fn)+'</span>';
-
-    const cite = caEsc(JSON.stringify({
-      cell:r.cell_type, organ:r.organ, system:r.organ_system,
-      status:r.ciliation_status, pmids:r.pmid_references||''
-    }));
-
-    return '<tr>'+
-      '<td style="font-size:13px;">'+caEsc(r.organ_system)+'</td>'+
-      '<td style="font-size:13px;">'+caEsc(r.organ)+'</td>'+
-      '<td class="ca-cell-name">'+caEsc(r.cell_type)+'</td>'+
-      '<td><span class="ca-badge" style="'+sStyle+'">'+caEsc(r.ciliation_status)+'</span></td>'+
-      '<td class="ca-mono">'+caEsc(r.cilia_type||'\u2014')+'</td>'+
-      '<td>'+funcHtml+'</td>'+
-      '<td style="font-size:12px;'+cStyle+'">'+caEsc(r.confidence)+'</td>'+
-      '<td class="ca-pmid">'+(pmidHtml||'<span style="color:#ccc;">\u2014</span>')+'</td>'+
-      '<td><button class="ca-cite-btn" data-cite="'+cite+'" onclick="caCite(this)" title="Copy citation">\uD83D\uDCCB</button></td>'+
-      '</tr>';
-  }).join('');
-
-  if (caFiltered.length > 500) {
-    document.getElementById('ca-tbody').innerHTML +=
-      '<tr><td colspan="9" style="text-align:center;font-size:12px;color:#aaa;padding:12px;">'+
-      'Showing first 500 results \u2014 refine your search to see more.</td></tr>';
-  }
-}
-
-/* ── Per-row citation copy ──────────────────────────────────────────────── */
-function caCite(btn) {
-  let d; try { d = JSON.parse(btn.getAttribute('data-cite')); } catch(e) { return; }
-  const pmids = d.pmids ? d.pmids.split(';').map(p=>p.trim()).filter(Boolean) : [];
-  const text =
-    d.cell+' ('+d.organ+', '+d.system+'). Ciliation status: '+d.status+'.'+
-    (pmids.length ? ' PMID: '+pmids.join(', ')+'.' : '')+
-    ' Source: CiliaAtlas v1.0, Kaplan Lab. https://rarediseaselab.github.io/home/ciliaatlas.html';
-  const done = () => {
-    btn.textContent = '\u2713 Copied'; btn.classList.add('copied');
-    setTimeout(() => { btn.textContent = '\uD83D\uDCCB'; btn.classList.remove('copied'); }, 2000);
-  };
-  if (navigator.clipboard) { navigator.clipboard.writeText(text).then(done).catch(fallback); }
-  else fallback();
-  function fallback() {
-    const ta = document.createElement('textarea');
-    ta.value = text; ta.style.cssText = 'position:fixed;opacity:0';
-    document.body.appendChild(ta); ta.select(); document.execCommand('copy');
-    document.body.removeChild(ta); done();
-  }
-}
-
-/* ── Reset ──────────────────────────────────────────────────────────────── */
-function caReset() {
-  ['ca-search','ca-filter-system','ca-filter-status','ca-filter-type','ca-filter-confidence','ca-filter-function']
-    .forEach(id => { const el=document.getElementById(id); if(el) el.value=''; });
-  sortCol = null; sortDir = 1;
-  document.querySelectorAll('.ca-sort-icon').forEach(el => el.className = 'ca-sort-icon');
-  caRender();
-}
-
-/* ── Export ─────────────────────────────────────────────────────────────── */
-function caExport()         { caDownload(CA_DATA,    'ciliaatlas_full.csv'); }
-function caExportFiltered() { caDownload(caFiltered, 'ciliaatlas_filtered.csv'); }
-function caDownload(data, filename) {
-  const hdr  = ['Organ System','Organ','Cell Type','Ciliation Status','Cilia Type',
-                 'Number of Cilia','Cilia Function','Confidence','PMID References'];
-  const rows = data.map(r =>
-    [r.organ_system,r.organ,r.cell_type,r.ciliation_status,r.cilia_type,
-     r.number_of_cilia,r.cilia_function,r.confidence,r.pmid_references]
-    .map(v => '"'+String(v||'').replace(/"/g,'""')+'"').join(',')
-  );
-  const a = document.createElement('a');
-  a.href = URL.createObjectURL(new Blob([[hdr.join(','),...rows].join('\n')],{type:'text/csv'}));
-  a.download = filename; a.click();
-}
-
-function caEsc(s) {
-  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
-}
-
-/* ── Mobile nav ─────────────────────────────────────────────────────────── */
-function caOpenNav() {
-  document.querySelector('.nav-links').classList.add('open');
-  document.getElementById('ca-nav-toggle').classList.add('open');
-  document.getElementById('ca-nav-toggle').setAttribute('aria-expanded','true');
-  const ov = document.getElementById('ca-nav-overlay');
-  if (ov) ov.classList.add('open');
-  document.body.style.overflow = 'hidden';
-}
-function caCloseNav() {
-  document.querySelector('.nav-links').classList.remove('open');
-  document.getElementById('ca-nav-toggle').classList.remove('open');
-  document.getElementById('ca-nav-toggle').setAttribute('aria-expanded','false');
-  const ov = document.getElementById('ca-nav-overlay');
-  if (ov) ov.classList.remove('open');
-  document.body.style.overflow = '';
-  document.querySelectorAll('.nav-drop.open').forEach(d => d.classList.remove('open'));
-}
-function caToggleNav() {
-  document.querySelector('.nav-links').classList.contains('open') ? caCloseNav() : caOpenNav();
-}
-function caToggleDrop(btn) {
-  const drop = btn.closest('.nav-drop');
-  const isOpen = drop.classList.contains('open');
-  document.querySelectorAll('.nav-drop.open').forEach(d => d.classList.remove('open'));
-  if (!isOpen) drop.classList.add('open');
-  btn.setAttribute('aria-expanded', !isOpen);
-}
-document.addEventListener('DOMContentLoaded', () => {
-  const ov = document.getElementById('ca-nav-overlay');
-  if (ov) ov.addEventListener('click', caCloseNav);
-  document.querySelectorAll('.nav-links a').forEach(a => {
-    a.addEventListener('click', () => { if (window.innerWidth <= 768) caCloseNav(); });
-  });
-  document.addEventListener('keydown', e => { if (e.key === 'Escape') caCloseNav(); });
-  window.addEventListener('resize', () => { if (window.innerWidth > 768) caCloseNav(); });
-  document.querySelectorAll('.nav-drop-btn').forEach(btn => {
-    btn.textContent = btn.textContent.replace(/\s*▾\s*$/, '').trim();
-    btn.setAttribute('aria-expanded', 'false');
-  });
-});
-</script>
+  <script src="script.js"></script>
 </body>
 </html>

@@ -476,6 +476,16 @@ img {
   text-decoration: underline;
 }
 
+.resource-thumb {
+  width: 100%;
+  height: 160px;
+  object-fit: contain;
+  background: var(--bg-offwhite);
+  border: 1px solid var(--border-light);
+  margin-bottom: 18px;
+  padding: 10px;
+}
+
 /* Publications & Filters */
 .section-top-bar {
   display: flex;
@@ -632,11 +642,66 @@ img {
   margin-bottom: 0;
 }
 
-/* Team Cards */
+.topic-figure {
+  margin-top: 20px;
+  border: 1px solid var(--border-light);
+  background: var(--bg-offwhite);
+  padding: 12px;
+}
+
+.topic-figure img {
+  width: 100%;
+  height: auto;
+  max-height: 360px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+/* Team Cards & Portraits */
 .member-card {
   border: 1px solid var(--border-light);
   padding: 24px 26px;
   background: var(--bg-white);
+}
+
+.member-card-photo {
+  display: flex;
+  flex-direction: column;
+  padding: 0;
+  overflow: hidden;
+}
+
+.member-photo-wrap {
+  width: 100%;
+  aspect-ratio: 4 / 4;
+  background: var(--bg-offwhite);
+  overflow: hidden;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.member-photo-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+}
+
+.member-card-body {
+  padding: 20px 22px 24px;
+}
+
+.pi-card {
+  display: grid;
+  grid-template-columns: 180px 1fr;
+  padding: 0;
+  overflow: hidden;
+}
+
+.pi-card .member-photo-wrap {
+  height: 100%;
+  aspect-ratio: auto;
+  border-bottom: none;
+  border-right: 1px solid var(--border-light);
 }
 
 .member-name {
@@ -668,6 +733,18 @@ img {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
+}
+
+.group-photo-frame {
+  border: 1px solid var(--border-light);
+  background: var(--bg-white);
+  padding: 12px;
+}
+
+.group-photo-frame img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
 }
 
 /* Contact List */
@@ -799,6 +876,18 @@ img {
   .info-list li {
     grid-template-columns: 1fr;
     gap: 6px;
+  }
+}
+
+@media (max-width: 720px) {
+  .pi-card {
+    grid-template-columns: 1fr;
+  }
+
+  .pi-card .member-photo-wrap {
+    aspect-ratio: 4 / 3;
+    border-right: none;
+    border-bottom: 1px solid var(--border-light);
   }
 }
 

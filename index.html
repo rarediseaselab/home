@@ -5,679 +5,12 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kaplan Lab | Rare Disease &amp; Cilia Biology | Abdullah Gül University</title>
   <meta name="description" content="The Kaplan Lab at Abdullah Gül University investigates how cilia dysfunction drives human rare genetic diseases using C. elegans genetics, CRISPR/Cas9, and open bioinformatics." />
-  <meta property="og:title" content="Kaplan Lab | Rare Disease &amp; Cilia Biology" />
-  <meta property="og:description" content="At the interface of cilia biology, functional genetics, and rare human disease." />
-  <meta property="og:type" content="website" />
-  <meta property="og:url" content="https://rarediseaselab.github.io/home/index.html" />
-
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
-
-  <style>
-    :root {
-      --bg-white: #ffffff;
-      --bg-offwhite: #fafafa;
-      --bg-black: #000000;
-      --text-primary: #111111;
-      --text-secondary: #4a4a4a;
-      --text-muted: #767676;
-      --border-light: #e5e5e5;
-      --border-dark: #262626;
-      --accent: #0f4c5c;
-      --accent-hover: #0a3540;
-
-      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
-
-      --container-max: 1120px;
-      --nav-height: 76px;
-    }
-
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
-
-    html {
-      scroll-behavior: smooth;
-      -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
-    }
-
-    body {
-      margin: 0;
-      font-family: var(--font-sans);
-      font-size: 15px;
-      line-height: 1.75;
-      color: var(--text-primary);
-      background-color: var(--bg-white);
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    img {
-      display: block;
-      max-width: 100%;
-    }
-
-    .container {
-      width: 100%;
-      max-width: var(--container-max);
-      margin: 0 auto;
-      padding: 0 28px;
-    }
-
-    /* Header / Minimal Academic Navbar */
-    .site-header {
-      position: sticky;
-      top: 0;
-      z-index: 1000;
-      height: var(--nav-height);
-      background: rgba(255, 255, 255, 0.96);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .nav-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 100%;
-    }
-
-    .brand {
-      display: flex;
-      flex-direction: column;
-      line-height: 1.15;
-    }
-
-    .brand-title {
-      font-family: var(--font-sans);
-      font-size: 1.15rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: var(--text-primary);
-    }
-
-    .brand-sub {
-      font-size: 0.72rem;
-      font-weight: 400;
-      letter-spacing: 0.04em;
-      color: var(--text-muted);
-      margin-top: 2px;
-    }
-
-    .desktop-nav {
-      display: flex;
-      align-items: center;
-      gap: 28px;
-    }
-
-    .nav-item {
-      position: relative;
-    }
-
-    .nav-link,
-    .nav-trigger {
-      background: none;
-      border: none;
-      padding: 8px 0;
-      font-family: var(--font-sans);
-      font-size: 0.85rem;
-      font-weight: 500;
-      letter-spacing: 0.04em;
-      text-transform: uppercase;
-      color: var(--text-secondary);
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-      transition: color 0.15s ease;
-    }
-
-    .nav-link:hover,
-    .nav-trigger:hover,
-    .nav-link.active {
-      color: var(--text-primary);
-    }
-
-    .nav-link.active {
-      border-bottom: 1.5px solid var(--text-primary);
-    }
-
-    .dropdown-menu {
-      position: absolute;
-      top: calc(100% + 6px);
-      left: -12px;
-      min-width: 200px;
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      padding: 8px 0;
-      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
-      opacity: 0;
-      visibility: hidden;
-      transform: translateY(4px);
-      transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
-      z-index: 100;
-    }
-
-    .nav-item:hover > .dropdown-menu,
-    .nav-item:focus-within > .dropdown-menu,
-    .nav-item.open > .dropdown-menu {
-      opacity: 1;
-      visibility: visible;
-      transform: translateY(0);
-    }
-
-    .dropdown-link {
-      display: block;
-      padding: 8px 18px;
-      font-size: 0.84rem;
-      color: var(--text-secondary);
-      transition: background-color 0.15s ease, color 0.15s ease;
-    }
-
-    .dropdown-link:hover {
-      background-color: var(--bg-offwhite);
-      color: var(--text-primary);
-    }
-
-    .mobile-menu-btn {
-      display: none;
-      background: none;
-      border: 1px solid var(--border-light);
-      width: 40px;
-      height: 40px;
-      align-items: center;
-      justify-content: center;
-      cursor: pointer;
-      color: var(--text-primary);
-    }
-
-    .mobile-drawer {
-      display: none;
-      position: fixed;
-      inset: var(--nav-height) 0 0 0;
-      background: var(--bg-white);
-      z-index: 999;
-      padding: 28px;
-      overflow-y: auto;
-      border-top: 1px solid var(--border-light);
-    }
-
-    .mobile-drawer.open {
-      display: block;
-    }
-
-    .mobile-nav-group {
-      padding: 14px 0;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .mobile-nav-heading {
-      font-size: 0.72rem;
-      font-weight: 600;
-      text-transform: uppercase;
-      letter-spacing: 0.1em;
-      color: var(--text-muted);
-      margin: 0 0 8px 0;
-    }
-
-    .mobile-nav-links {
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-
-    .mobile-nav-links a {
-      font-size: 0.94rem;
-      color: var(--text-primary);
-      padding: 4px 0;
-    }
-
-    /* Hero Banner: Pure Black Microscopy Showcase */
-    .hero-banner {
-      background-color: var(--bg-black);
-      color: #ffffff;
-      padding: 64px 0 56px;
-      text-align: center;
-    }
-
-    .hero-title {
-      font-family: var(--font-sans);
-      font-size: clamp(2rem, 4vw, 3.1rem);
-      font-weight: 300;
-      letter-spacing: 0.22em;
-      text-transform: uppercase;
-      margin: 0 0 14px 0;
-      color: #ffffff;
-    }
-
-    .hero-tagline {
-      font-family: var(--font-serif);
-      font-size: clamp(1.05rem, 1.8vw, 1.35rem);
-      font-style: italic;
-      font-weight: 400;
-      color: #d4d4d4;
-      margin: 0 auto 38px;
-      max-width: 680px;
-    }
-
-    .hero-image-wrap {
-      max-width: 1060px;
-      margin: 0 auto;
-      background: #000000;
-    }
-
-    .hero-image-wrap img {
-      width: 100%;
-      height: auto;
-      margin: 0 auto;
-      display: block;
-      object-fit: contain;
-    }
-
-    .hero-caption {
-      margin: 22px auto 0;
-      max-width: 780px;
-      font-size: 0.82rem;
-      color: #9a9a9a;
-      letter-spacing: 0.02em;
-      line-height: 1.6;
-    }
-
-    /* Editorial Mission Section */
-    .section {
-      padding: 84px 0;
-    }
-
-    .section-alt {
-      background-color: var(--bg-offwhite);
-      border-top: 1px solid var(--border-light);
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .mission-block {
-      max-width: 800px;
-      margin: 0 auto;
-      text-align: center;
-    }
-
-    .section-label {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.16em;
-      text-transform: uppercase;
-      color: var(--accent);
-      margin: 0 0 14px 0;
-    }
-
-    .section-heading {
-      font-family: var(--font-serif);
-      font-size: clamp(1.65rem, 2.5vw, 2.15rem);
-      font-weight: 500;
-      line-height: 1.3;
-      color: var(--text-primary);
-      margin: 0 0 24px 0;
-    }
-
-    .mission-text {
-      font-size: 1.02rem;
-      line-height: 1.85;
-      color: var(--text-secondary);
-      margin: 0 0 20px 0;
-      text-align: left;
-    }
-
-    .mission-links {
-      margin-top: 32px;
-      display: flex;
-      justify-content: center;
-      gap: 16px;
-      flex-wrap: wrap;
-    }
-
-    .btn-minimal {
-      display: inline-block;
-      padding: 10px 24px;
-      font-size: 0.82rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      border: 1px solid var(--text-primary);
-      color: var(--text-primary);
-      background: transparent;
-      transition: background-color 0.18s ease, color 0.18s ease;
-    }
-
-    .btn-minimal:hover {
-      background-color: var(--text-primary);
-      color: #ffffff;
-    }
-
-    .btn-minimal-solid {
-      background-color: var(--text-primary);
-      color: #ffffff;
-    }
-
-    .btn-minimal-solid:hover {
-      background-color: var(--accent);
-      border-color: var(--accent);
-    }
-
-    /* Research Focus Grid */
-    .focus-grid {
-      display: grid;
-      grid-template-columns: repeat(3, minmax(0, 1fr));
-      gap: 40px;
-      margin-top: 48px;
-      padding-top: 48px;
-      border-top: 1px solid var(--border-light);
-    }
-
-    .focus-item h3 {
-      font-family: var(--font-serif);
-      font-size: 1.18rem;
-      font-weight: 600;
-      margin: 0 0 10px 0;
-      color: var(--text-primary);
-    }
-
-    .focus-item p {
-      font-size: 0.92rem;
-      color: var(--text-secondary);
-      margin: 0;
-      line-height: 1.7;
-    }
-
-    /* Publications Section */
-    .section-top-bar {
-      display: flex;
-      align-items: flex-end;
-      justify-content: space-between;
-      gap: 20px;
-      flex-wrap: wrap;
-      margin-bottom: 36px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--border-light);
-    }
-
-    .filter-tabs {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-    }
-
-    .filter-btn {
-      background: none;
-      border: none;
-      padding: 4px 0;
-      font-family: var(--font-sans);
-      font-size: 0.82rem;
-      font-weight: 500;
-      letter-spacing: 0.05em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-      cursor: pointer;
-      border-bottom: 1.5px solid transparent;
-      transition: color 0.15s ease, border-color 0.15s ease;
-    }
-
-    .filter-btn:hover {
-      color: var(--text-primary);
-    }
-
-    .filter-btn.active {
-      color: var(--text-primary);
-      border-bottom-color: var(--text-primary);
-    }
-
-    .pub-list {
-      display: flex;
-      flex-direction: column;
-    }
-
-    .pub-entry {
-      padding: 24px 0;
-      border-bottom: 1px solid var(--border-light);
-      display: grid;
-      grid-template-columns: 72px 1fr auto;
-      gap: 24px;
-      align-items: baseline;
-    }
-
-    .pub-entry.hidden {
-      display: none;
-    }
-
-    .pub-year {
-      font-size: 0.88rem;
-      font-weight: 600;
-      color: var(--text-muted);
-      font-variant-numeric: tabular-nums;
-    }
-
-    .pub-title {
-      font-family: var(--font-serif);
-      font-size: 1.12rem;
-      font-weight: 500;
-      line-height: 1.45;
-      color: var(--text-primary);
-      margin: 0 0 6px 0;
-    }
-
-    .pub-title a:hover {
-      color: var(--accent);
-      text-decoration: underline;
-      text-underline-offset: 3px;
-    }
-
-    .pub-authors {
-      font-size: 0.86rem;
-      color: var(--text-secondary);
-      margin: 0 0 4px 0;
-    }
-
-    .pub-journal {
-      font-size: 0.84rem;
-      font-style: italic;
-      color: var(--text-muted);
-      margin: 0;
-    }
-
-    .pub-link {
-      font-size: 0.78rem;
-      font-weight: 500;
-      letter-spacing: 0.08em;
-      text-transform: uppercase;
-      color: var(--accent);
-      white-space: nowrap;
-    }
-
-    .pub-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Open Bioinformatics Platforms */
-    .platforms-grid {
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      gap: 28px;
-    }
-
-    .platform-card {
-      background: var(--bg-white);
-      border: 1px solid var(--border-light);
-      padding: 28px 30px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      transition: border-color 0.2s ease;
-    }
-
-    .platform-card:hover {
-      border-color: var(--text-primary);
-    }
-
-    .platform-header {
-      display: flex;
-      align-items: baseline;
-      justify-content: space-between;
-      gap: 12px;
-      margin-bottom: 10px;
-    }
-
-    .platform-name {
-      font-family: var(--font-serif);
-      font-size: 1.25rem;
-      font-weight: 600;
-      margin: 0;
-      color: var(--text-primary);
-    }
-
-    .platform-meta {
-      font-size: 0.74rem;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--text-muted);
-    }
-
-    .platform-desc {
-      font-size: 0.9rem;
-      color: var(--text-secondary);
-      margin: 0 0 20px 0;
-      line-height: 1.65;
-    }
-
-    .platform-link {
-      font-size: 0.8rem;
-      font-weight: 500;
-      letter-spacing: 0.06em;
-      text-transform: uppercase;
-      color: var(--accent);
-    }
-
-    .platform-link:hover {
-      text-decoration: underline;
-    }
-
-    /* Footer */
-    .site-footer {
-      background: var(--bg-black);
-      color: #a3a3a3;
-      padding: 56px 0 32px;
-      font-size: 0.85rem;
-    }
-
-    .footer-grid {
-      display: grid;
-      grid-template-columns: 1.5fr 1fr 1fr;
-      gap: 40px;
-      padding-bottom: 36px;
-      border-bottom: 1px solid var(--border-dark);
-    }
-
-    .footer-title {
-      font-size: 0.95rem;
-      font-weight: 600;
-      letter-spacing: 0.14em;
-      text-transform: uppercase;
-      color: #ffffff;
-      margin: 0 0 12px 0;
-    }
-
-    .footer-heading {
-      font-size: 0.74rem;
-      font-weight: 600;
-      letter-spacing: 0.12em;
-      text-transform: uppercase;
-      color: #ffffff;
-      margin: 0 0 14px 0;
-    }
-
-    .footer-links {
-      list-style: none;
-      margin: 0;
-      padding: 0;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .footer-links a {
-      color: #a3a3a3;
-      transition: color 0.15s ease;
-    }
-
-    .footer-links a:hover {
-      color: #ffffff;
-    }
-
-    .footer-bottom {
-      padding-top: 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 16px;
-      font-size: 0.8rem;
-      color: #737373;
-    }
-
-    .footer-social {
-      display: flex;
-      gap: 20px;
-    }
-
-    .footer-social a {
-      color: #a3a3a3;
-    }
-
-    .footer-social a:hover {
-      color: #ffffff;
-    }
-
-    /* Responsive */
-    @media (max-width: 900px) {
-      .desktop-nav {
-        display: none;
-      }
-
-      .mobile-menu-btn {
-        display: inline-flex;
-      }
-
-      .focus-grid,
-      .platforms-grid,
-      .footer-grid {
-        grid-template-columns: 1fr;
-        gap: 28px;
-      }
-
-      .pub-entry {
-        grid-template-columns: 1fr;
-        gap: 8px;
-      }
-    }
-
-    @media (max-width: 540px) {
-      .hero-banner {
-        padding: 44px 0 40px;
-      }
-
-      .section {
-        padding: 60px 0;
-      }
-    }
-  </style>
+  <link rel="stylesheet" href="style.css" />
 </head>
 <body>
-  <!-- Header -->
   <header class="site-header">
     <div class="container nav-inner">
       <a href="index.html" class="brand">
@@ -718,7 +51,8 @@
         <div class="nav-item">
           <button type="button" class="nav-trigger" aria-expanded="false">Resources &#9662;</button>
           <div class="dropdown-menu">
-            <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliaAI</a>
+            <a href="resources.html" class="dropdown-link">All Resources</a>
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliAI</a>
             <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
             <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
             <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
@@ -737,7 +71,6 @@
     </div>
   </header>
 
-  <!-- Mobile Drawer -->
   <div class="mobile-drawer" id="mobile-drawer">
     <div class="mobile-nav-group">
       <p class="mobile-nav-heading">Navigation</p>
@@ -753,7 +86,8 @@
     <div class="mobile-nav-group" style="border-bottom: none;">
       <p class="mobile-nav-heading">Resources</p>
       <div class="mobile-nav-links">
-        <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer">CiliaHub / CiliaAI</a>
+        <a href="resources.html">All Resources</a>
+        <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a>
         <a href="ciliaatlas.html">CiliaAtlas</a>
         <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a>
         <a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a>
@@ -763,32 +97,23 @@
   </div>
 
   <main>
-    <!-- Hero Microscopy Banner using your actual figure3.jpg -->
     <section class="hero-banner">
       <div class="container">
         <h1 class="hero-title">Kaplan Lab</h1>
         <p class="hero-tagline">At the interface of cilia biology, functional genetics, and rare human disease.</p>
         <div class="hero-image-wrap">
-          <img
-            id="hero-cilia-img"
-            src="figure3.jpg"
-            alt="Fluorescence microscopy of C. elegans sensory cilia subtypes: AWB cilia, AWC cilia, PHA/PHB cilia, AWA cilia, and juxtaposed PHA/PHB cilia"
-          />
+          <img src="figure3.png" alt="Kaplan Lab" />
         </div>
-        <p class="hero-caption">
-          Fluorescence microscopy of <em>Caenorhabditis elegans</em> sensory cilia diversity: AWB (red), AWC (blue), PHA/PHB (green), AWA (white), and juxtaposed PHA/PHB cilia (yellow).
-        </p>
       </div>
     </section>
 
-    <!-- Research Statement -->
     <section class="section">
       <div class="container">
         <div class="mission-block">
           <p class="section-label">Rare Disease Laboratory · Kayseri, Türkiye</p>
           <h2 class="section-heading">Decoding how cilia dysfunction drives human genetic disease</h2>
           <p class="mission-text">
-            Primary cilia are microtubule-based sensory organelles that coordinate key developmental and physiological signalling pathways. Defects in ciliary assembly, intraflagellar transport (IFT), or signalling cause ciliopathies—a heterogeneous group of rare genetic disorders affecting approximately 1 in 1,000 individuals worldwide.
+            Primary cilia are microtubule-based sensory organelles that coordinate key developmental and physiological signalling pathways. Defects in ciliary assembly, intraflagellar transport (IFT), or signalling cause ciliopathies, a heterogeneous group of rare genetic disorders affecting approximately 1 in 1,000 individuals worldwide.
           </p>
           <p class="mission-text">
             In the Kaplan Lab at Abdullah Gül University, we combine <em>C. elegans</em> genetics, CRISPR/Cas9 genome editing, confocal microscopy, and open-access bioinformatics to identify novel disease genes, functionally validate patient variants of uncertain significance (VUS), and elucidate the molecular mechanisms underlying ciliopathies and rare neurodevelopmental disorders.
@@ -796,7 +121,7 @@
 
           <div class="mission-links">
             <a href="research.html" class="btn-minimal btn-minimal-solid">Our Research</a>
-            <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer" class="btn-minimal">CiliaHub Portal</a>
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="btn-minimal">CiliaHub Portal</a>
             <a href="publications.html" class="btn-minimal">Publications</a>
           </div>
         </div>
@@ -817,14 +142,13 @@
           <div class="focus-item">
             <h3>Open Bioinformatics</h3>
             <p>
-              Developing curated ciliary databases and cross-species variant tools—including CiliaHub, CilioGenics, ConVarT, and CiliaMiner—for the global research community.
+              Developing curated ciliary databases and cross-species variant tools, including CiliaHub, CilioGenics, ConVarT, and CiliaMiner, for the global research community.
             </p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Selected Publications -->
     <section class="section section-alt" id="publications">
       <div class="container">
         <div class="section-top-bar">
@@ -842,6 +166,20 @@
         </div>
 
         <div class="pub-list">
+          <article class="pub-entry" data-category="bioinformatics">
+            <div class="pub-year">2026</div>
+            <div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1093/bioinformatics/btag836" target="_blank" rel="noopener noreferrer">
+                  CiliaHub: an integrated platform and curated catalog of the human ciliome
+                </a>
+              </h3>
+              <p class="pub-authors">Cevik S, Kaplan OI et al.</p>
+              <p class="pub-journal">Bioinformatics</p>
+            </div>
+            <a href="https://doi.org/10.1093/bioinformatics/btag836" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
+          </article>
+
           <article class="pub-entry" data-category="genetics">
             <div class="pub-year">2026</div>
             <div>
@@ -883,20 +221,6 @@
             </div>
             <a href="https://doi.org/10.1016/j.isci.2025.111791" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
           </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2024</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" rel="noopener noreferrer">
-                  CilioGenics: an integrated method and database for predicting novel ciliary genes
-                </a>
-              </h3>
-              <p class="pub-authors">Pir MS, Begar E, Yenisert F, &hellip; Cevik S, Kaplan OI.</p>
-              <p class="pub-journal">Nucleic Acids Research</p>
-            </div>
-            <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-          </article>
         </div>
 
         <div style="margin-top: 32px;">
@@ -905,7 +229,6 @@
       </div>
     </section>
 
-    <!-- Open Bioinformatics Platforms -->
     <section class="section" id="platforms">
       <div class="container">
         <div class="section-top-bar">
@@ -920,14 +243,14 @@
           <article class="platform-card">
             <div>
               <div class="platform-header">
-                <h3 class="platform-name">CiliaHub &amp; CiliaAI</h3>
-                <span class="platform-meta">Ciliome Portal</span>
+                <h3 class="platform-name">CiliaHub &amp; CiliAI</h3>
+                <span class="platform-meta">Bioinformatics 2026</span>
               </div>
               <p class="platform-desc">
                 Expert-curated catalog of gold-standard human ciliary genes integrating functional screens, expression atlases, and deterministic AI querying.
               </p>
             </div>
-            <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer" class="platform-link">theciliahub.github.io &rarr;</a>
+            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="platform-link">ciliahub.org &rarr;</a>
           </article>
 
           <article class="platform-card">
@@ -963,7 +286,7 @@
                 <span class="platform-meta">Disease &amp; Expression</span>
               </div>
               <p class="platform-desc">
-                Curated ciliopathy–gene associations, clinical classifications, and tissue expression resources for prioritizing rare disease candidates.
+                Curated ciliopathy-gene associations, clinical classifications, and tissue expression resources for prioritizing rare disease candidates.
               </p>
             </div>
             <div style="display: flex; gap: 20px;">
@@ -976,7 +299,6 @@
     </section>
   </main>
 
-  <!-- Footer -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-grid">
@@ -992,7 +314,8 @@
         <div>
           <h3 class="footer-heading">Resources</h3>
           <ul class="footer-links">
-            <li><a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer">CiliaHub / CiliaAI</a></li>
+            <li><a href="resources.html">All Resources</a></li>
+            <li><a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a></li>
             <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
             <li><a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a></li>
             <li><a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a></li>
@@ -1023,90 +346,6 @@
     </div>
   </footer>
 
-  <script>
-    (function () {
-      "use strict";
-
-      // Automatic fallback path check for figure3.jpg (root -> images/ -> assets/)
-      const heroImg = document.getElementById("hero-cilia-img");
-      if (heroImg) {
-        const fallbackPaths = ["images/figure3.jpg", "assets/figure3.jpg", "img/figure3.jpg"];
-        let attempt = 0;
-        heroImg.addEventListener("error", function () {
-          if (attempt < fallbackPaths.length) {
-            heroImg.src = fallbackPaths[attempt];
-            attempt += 1;
-          }
-        });
-      }
-
-      // Mobile drawer
-      const mobileBtn = document.getElementById("mobile-menu-btn");
-      const mobileDrawer = document.getElementById("mobile-drawer");
-      const menuIcon = document.getElementById("menu-icon");
-
-      if (mobileBtn && mobileDrawer) {
-        mobileBtn.addEventListener("click", function () {
-          const isOpen = mobileDrawer.classList.toggle("open");
-          mobileBtn.setAttribute("aria-expanded", String(isOpen));
-          menuIcon.innerHTML = isOpen ? "&#10005;" : "&#9776;";
-          document.body.style.overflow = isOpen ? "hidden" : "";
-        });
-
-        mobileDrawer.querySelectorAll("a").forEach(function (link) {
-          link.addEventListener("click", function () {
-            mobileDrawer.classList.remove("open");
-            mobileBtn.setAttribute("aria-expanded", "false");
-            menuIcon.innerHTML = "&#9776;";
-            document.body.style.overflow = "";
-          });
-        });
-      }
-
-      // Desktop dropdown click support
-      const navItems = document.querySelectorAll(".nav-item");
-      navItems.forEach(function (item) {
-        const trigger = item.querySelector(".nav-trigger");
-        if (!trigger) return;
-        trigger.addEventListener("click", function (e) {
-          e.stopPropagation();
-          const isOpen = item.classList.contains("open");
-          navItems.forEach(function (other) {
-            other.classList.remove("open");
-          });
-          if (!isOpen) item.classList.add("open");
-        });
-      });
-
-      document.addEventListener("click", function () {
-        navItems.forEach(function (item) {
-          item.classList.remove("open");
-        });
-      });
-
-      // Publication filter
-      const filterButtons = document.querySelectorAll(".filter-btn");
-      const pubEntries = document.querySelectorAll(".pub-entry");
-
-      filterButtons.forEach(function (btn) {
-        btn.addEventListener("click", function () {
-          const selected = btn.getAttribute("data-filter");
-          filterButtons.forEach(function (b) {
-            b.classList.remove("active");
-          });
-          btn.classList.add("active");
-
-          pubEntries.forEach(function (entry) {
-            const cat = entry.getAttribute("data-category");
-            if (selected === "all" || cat === selected) {
-              entry.classList.remove("hidden");
-            } else {
-              entry.classList.add("hidden");
-            }
-          });
-        });
-      });
-    })();
-  </script>
+  <script src="script.js"></script>
 </body>
 </html>
