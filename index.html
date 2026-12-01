@@ -1,579 +1,748 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Kaplan Lab | Ciliopathy & Cilia Research | Abdullah Gül University</title>
-  <meta name="description" content="The Kaplan Lab studies ciliopathies and rare genetic diseases using C. elegans, CRISPR/Cas9, and bioinformatics tools including CiliaHub, CiliaAtlas, and CilioGenics.">
-  <meta name="keywords" content="Kaplan Lab, ciliopathy, cilia, rare disease, Oktay Kaplan, Abdullah Gül University, CiliaHub, CiliaAtlas">
-  <meta name="author" content="Oktay I. Kaplan">
-  <link rel="canonical" href="https://rarediseaselab.github.io/home/index.html">
-  <link rel="sitemap" type="application/xml" href="https://rarediseaselab.github.io/home/sitemap.xml">
-  <meta property="og:type"        content="website">
-  <meta property="og:url"         content="https://rarediseaselab.github.io/home/index.html">
-  <meta property="og:title"       content="Kaplan Lab | Ciliopathy & Cilia Research | Abdullah Gül University">
-  <meta property="og:description" content="The Kaplan Lab studies ciliopathies and rare genetic diseases using C. elegans, CRISPR/Cas9, and bioinformatics tools including CiliaHub, CiliaAtlas, and CilioGenics.">
-  <meta property="og:image"       content="https://rarediseaselab.github.io/home/figure3.png">
-  <meta property="og:site_name"   content="Kaplan Lab">
-  <meta name="twitter:card"        content="summary_large_image">
-  <meta name="twitter:site"        content="@KaplanOLab">
-  <meta name="twitter:title"       content="Kaplan Lab | Ciliopathy & Cilia Research | Abdullah Gül University">
-  <meta name="twitter:description" content="The Kaplan Lab studies ciliopathies and rare genetic diseases using C. elegans, CRISPR/Cas9, and bioinformatics tools including CiliaHub, CiliaAtlas, and CilioGenics.">
-  <meta name="twitter:image"       content="https://rarediseaselab.github.io/home/figure3.png">
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"ResearchOrganization","name":"Kaplan Lab","alternateName":["Kaplan Cilia Lab","Rare Disease Lab","Cilia Lab AGU","Oktay Kaplan Lab"],"url":"https://rarediseaselab.github.io/home/","description":"Research group led by Oktay I. Kaplan studying ciliopathies and rare genetic diseases using C. elegans, CRISPR/Cas9, and bioinformatics. Developers of CiliaHub, CiliaAtlas, CilioGenics, CiliaMiner, CiliaAI, and ConVarT.","parentOrganization":{"@type":"CollegeOrUniversity","name":"Abdullah Gül University","address":{"@type":"PostalAddress","addressLocality":"Kayseri","addressCountry":"TR"}},"founder":{"@type":"Person","name":"Oktay I. Kaplan","alternateName":"Oktay Kaplan","jobTitle":"Principal Investigator","knowsAbout":["ciliopathy","cilia","C. elegans","CRISPR/Cas9","WDR31","ELMOD","CILK1","rare disease","intraflagellar transport","Joubert syndrome","Bardet-Biedl syndrome","bioinformatics"],"sameAs":["https://orcid.org/0000-0002-8733-0920","https://github.com/oktaykaplan","https://x.com/KaplanOLab"]},"knowsAbout":["ciliopathy","cilia","ciliary genes","Joubert syndrome","Bardet-Biedl syndrome","C. elegans","CRISPR","CRISPR/Cas9","rare disease","intraflagellar transport","IFT","WDR31","ELMOD","CILK1","CiliaHub","CiliaAtlas","CilioGenics","CiliaMiner","ConVarT","cilia cell atlas"],"sameAs":["https://github.com/thekaplanlab","https://github.com/rarediseaselab","https://x.com/KaplanOLab","https://theciliahub.github.io/","https://ciliogenics.com/","https://kaplanlab.shinyapps.io/ciliaminer/","https://convart.org/"]}
-  </script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Oktay I. Kaplan","alternateName":"Oktay Kaplan","url":"https://rarediseaselab.github.io/home/","jobTitle":"Principal Investigator","affiliation":{"@type":"CollegeOrUniversity","name":"Abdullah Gül University","addressLocality":"Kayseri","addressCountry":"TR"},"knowsAbout":["cilia","ciliopathy","C. elegans","CRISPR/Cas9","Cas9","WDR31","ELMOD","CILK1","intraflagellar transport","Joubert syndrome","Bardet-Biedl syndrome","rare disease","bioinformatics","CiliaHub","CilioGenics","CiliaMiner","CiliaAtlas","ConVarT"],"sameAs":["https://orcid.org/0000-0002-8733-0920","https://github.com/oktaykaplan","https://x.com/KaplanOLab","https://www.linkedin.com/in/oktay-i-kaplan-74b16856/","https://scholar.google.com/citations?user=YFzvQQUAAAAJ&hl=en","https://www.scopus.com/authid/detail.uri?authorId=36898842200"]}
-  </script>
-  <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Sebiha Cevik","alternateName":["Sebiha Cevik-Kaplan","Sebiha Çevik Kaplan"],"url":"https://rarediseaselab.github.io/home/","jobTitle":"Principal Investigator","affiliation":{"@type":"CollegeOrUniversity","name":"Abdullah Gül University","addressLocality":"Kayseri","addressCountry":"TR"},"knowsAbout":["cilia","ciliopathy","C. elegans","ARL13B","Joubert syndrome","BBSome","IFT","ciliary membrane","rare disease","bioinformatics","CiliaMiner"],"sameAs":["https://orcid.org/0000-0002-0935-1929","https://scholar.google.com/citations?user=_o6sKOUAAAAJ","https://www.scopus.com/authid/detail.uri?authorId=23471639400","https://avesis.agu.edu.tr/sebiha.cevik"]}
-  </script>
-  <link rel="stylesheet" href="styles.css">
-  <link rel="icon" type="image/png" href="elegans2.png">
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-EKT3SLJ516"></script>
-  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-EKT3SLJ516');</script>
-  <script>
-  /* ── Mobile nav ───────────────────────────────────────────── */
-  function openNav() {
-    document.querySelector('.nav-links').classList.add('open');
-    document.querySelector('.nav-toggle').classList.add('open');
-    document.querySelector('.nav-toggle').setAttribute('aria-expanded','true');
-    const ov = document.getElementById('nav-overlay');
-    if (ov) ov.classList.add('open');
-    document.body.style.overflow = 'hidden';
-  }
-  function closeNav() {
-    document.querySelector('.nav-links').classList.remove('open');
-    document.querySelector('.nav-toggle').classList.remove('open');
-    document.querySelector('.nav-toggle').setAttribute('aria-expanded','false');
-    const ov = document.getElementById('nav-overlay');
-    if (ov) ov.classList.remove('open');
-    document.body.style.overflow = '';
-    document.querySelectorAll('.nav-drop.open').forEach(d => d.classList.remove('open'));
-  }
-  function toggleNav() {
-    document.querySelector('.nav-links').classList.contains('open') ? closeNav() : openNav();
-  }
-  function toggleDrop(btn) {
-    const drop = btn.closest('.nav-drop');
-    const isOpen = drop.classList.contains('open');
-    document.querySelectorAll('.nav-drop.open').forEach(d => d.classList.remove('open'));
-    if (!isOpen) drop.classList.add('open');
-    btn.setAttribute('aria-expanded', !isOpen);
-  }
-  document.addEventListener('DOMContentLoaded', () => {
-    const ov = document.getElementById('nav-overlay');
-    if (ov) ov.addEventListener('click', closeNav);
-    document.querySelectorAll('.nav-links a').forEach(a => {
-      a.addEventListener('click', () => { if (window.innerWidth <= 768) closeNav(); });
-    });
-    document.addEventListener('keydown', e => {
-      if (e.key === 'Escape') { closeNav(); if(typeof closeLb==='function') closeLb(); }
-    });
-    window.addEventListener('resize', () => {
-      if (window.innerWidth > 768) {
-        document.querySelector('.nav-links').classList.remove('open');
-        document.querySelector('.nav-toggle').classList.remove('open');
-        document.querySelector('.nav-toggle').setAttribute('aria-expanded','false');
-        const ov = document.getElementById('nav-overlay');
-        if (ov) ov.classList.remove('open');
-        document.body.style.overflow = '';
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Kaplan Lab | Rare Disease &amp; Cilia Biology | Abdullah Gül University</title>
+  <meta name="description" content="The Kaplan Lab at Abdullah Gül University investigates how cilia dysfunction drives human rare genetic diseases using C. elegans genetics, CRISPR/Cas9, and open bioinformatics." />
+  <meta property="og:title" content="Kaplan Lab | Rare Disease &amp; Cilia Biology" />
+  <meta property="og:description" content="At the interface of cilia biology, functional genetics, and rare human disease." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://rarediseaselab.github.io/home/index.html" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg-white: #ffffff;
+      --bg-offwhite: #fafafa;
+      --bg-black: #000000;
+      --text-primary: #111111;
+      --text-secondary: #4a4a4a;
+      --text-muted: #767676;
+      --border-light: #e5e5e5;
+      --border-dark: #262626;
+      --accent: #0f4c5c;
+      --accent-hover: #0a3540;
+
+      --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
+
+      --container-max: 1120px;
+      --nav-height: 76px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      margin: 0;
+      font-family: var(--font-sans);
+      font-size: 15px;
+      line-height: 1.75;
+      color: var(--text-primary);
+      background-color: var(--bg-white);
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    img {
+      display: block;
+      max-width: 100%;
+    }
+
+    .container {
+      width: 100%;
+      max-width: var(--container-max);
+      margin: 0 auto;
+      padding: 0 28px;
+    }
+
+    /* Header / Minimal Academic Navbar */
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      height: var(--nav-height);
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+    }
+
+    .brand {
+      display: flex;
+      flex-direction: column;
+      line-height: 1.15;
+    }
+
+    .brand-title {
+      font-family: var(--font-sans);
+      font-size: 1.15rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: var(--text-primary);
+    }
+
+    .brand-sub {
+      font-size: 0.72rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      color: var(--text-muted);
+      margin-top: 2px;
+    }
+
+    .desktop-nav {
+      display: flex;
+      align-items: center;
+      gap: 28px;
+    }
+
+    .nav-item {
+      position: relative;
+    }
+
+    .nav-link,
+    .nav-trigger {
+      background: none;
+      border: none;
+      padding: 8px 0;
+      font-family: var(--font-sans);
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--text-secondary);
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      transition: color 0.15s ease;
+    }
+
+    .nav-link:hover,
+    .nav-trigger:hover,
+    .nav-link.active {
+      color: var(--text-primary);
+    }
+
+    .nav-link.active {
+      border-bottom: 1.5px solid var(--text-primary);
+    }
+
+    .dropdown-menu {
+      position: absolute;
+      top: calc(100% + 6px);
+      left: -12px;
+      min-width: 200px;
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      padding: 8px 0;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.06);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(4px);
+      transition: opacity 0.16s ease, transform 0.16s ease, visibility 0.16s ease;
+      z-index: 100;
+    }
+
+    .nav-item:hover > .dropdown-menu,
+    .nav-item:focus-within > .dropdown-menu,
+    .nav-item.open > .dropdown-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .dropdown-link {
+      display: block;
+      padding: 8px 18px;
+      font-size: 0.84rem;
+      color: var(--text-secondary);
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .dropdown-link:hover {
+      background-color: var(--bg-offwhite);
+      color: var(--text-primary);
+    }
+
+    .mobile-menu-btn {
+      display: none;
+      background: none;
+      border: 1px solid var(--border-light);
+      width: 40px;
+      height: 40px;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      color: var(--text-primary);
+    }
+
+    .mobile-drawer {
+      display: none;
+      position: fixed;
+      inset: var(--nav-height) 0 0 0;
+      background: var(--bg-white);
+      z-index: 999;
+      padding: 28px;
+      overflow-y: auto;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .mobile-drawer.open {
+      display: block;
+    }
+
+    .mobile-nav-group {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .mobile-nav-heading {
+      font-size: 0.72rem;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--text-muted);
+      margin: 0 0 8px 0;
+    }
+
+    .mobile-nav-links {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .mobile-nav-links a {
+      font-size: 0.94rem;
+      color: var(--text-primary);
+      padding: 4px 0;
+    }
+
+    /* Hero Banner: Pure Black Microscopy Showcase */
+    .hero-banner {
+      background-color: var(--bg-black);
+      color: #ffffff;
+      padding: 64px 0 56px;
+      text-align: center;
+    }
+
+    .hero-title {
+      font-family: var(--font-sans);
+      font-size: clamp(2rem, 4vw, 3.1rem);
+      font-weight: 300;
+      letter-spacing: 0.22em;
+      text-transform: uppercase;
+      margin: 0 0 14px 0;
+      color: #ffffff;
+    }
+
+    .hero-tagline {
+      font-family: var(--font-serif);
+      font-size: clamp(1.05rem, 1.8vw, 1.35rem);
+      font-style: italic;
+      font-weight: 400;
+      color: #d4d4d4;
+      margin: 0 auto 38px;
+      max-width: 680px;
+    }
+
+    .hero-image-wrap {
+      max-width: 1060px;
+      margin: 0 auto;
+      background: #000000;
+    }
+
+    .hero-image-wrap img {
+      width: 100%;
+      height: auto;
+      margin: 0 auto;
+      display: block;
+      object-fit: contain;
+    }
+
+    .hero-caption {
+      margin: 22px auto 0;
+      max-width: 780px;
+      font-size: 0.82rem;
+      color: #9a9a9a;
+      letter-spacing: 0.02em;
+      line-height: 1.6;
+    }
+
+    /* Editorial Mission Section */
+    .section {
+      padding: 84px 0;
+    }
+
+    .section-alt {
+      background-color: var(--bg-offwhite);
+      border-top: 1px solid var(--border-light);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .mission-block {
+      max-width: 800px;
+      margin: 0 auto;
+      text-align: center;
+    }
+
+    .section-label {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin: 0 0 14px 0;
+    }
+
+    .section-heading {
+      font-family: var(--font-serif);
+      font-size: clamp(1.65rem, 2.5vw, 2.15rem);
+      font-weight: 500;
+      line-height: 1.3;
+      color: var(--text-primary);
+      margin: 0 0 24px 0;
+    }
+
+    .mission-text {
+      font-size: 1.02rem;
+      line-height: 1.85;
+      color: var(--text-secondary);
+      margin: 0 0 20px 0;
+      text-align: left;
+    }
+
+    .mission-links {
+      margin-top: 32px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+
+    .btn-minimal {
+      display: inline-block;
+      padding: 10px 24px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      border: 1px solid var(--text-primary);
+      color: var(--text-primary);
+      background: transparent;
+      transition: background-color 0.18s ease, color 0.18s ease;
+    }
+
+    .btn-minimal:hover {
+      background-color: var(--text-primary);
+      color: #ffffff;
+    }
+
+    .btn-minimal-solid {
+      background-color: var(--text-primary);
+      color: #ffffff;
+    }
+
+    .btn-minimal-solid:hover {
+      background-color: var(--accent);
+      border-color: var(--accent);
+    }
+
+    /* Research Focus Grid */
+    .focus-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 40px;
+      margin-top: 48px;
+      padding-top: 48px;
+      border-top: 1px solid var(--border-light);
+    }
+
+    .focus-item h3 {
+      font-family: var(--font-serif);
+      font-size: 1.18rem;
+      font-weight: 600;
+      margin: 0 0 10px 0;
+      color: var(--text-primary);
+    }
+
+    .focus-item p {
+      font-size: 0.92rem;
+      color: var(--text-secondary);
+      margin: 0;
+      line-height: 1.7;
+    }
+
+    /* Publications Section */
+    .section-top-bar {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-bottom: 36px;
+      padding-bottom: 18px;
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .filter-tabs {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+    }
+
+    .filter-btn {
+      background: none;
+      border: none;
+      padding: 4px 0;
+      font-family: var(--font-sans);
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+      cursor: pointer;
+      border-bottom: 1.5px solid transparent;
+      transition: color 0.15s ease, border-color 0.15s ease;
+    }
+
+    .filter-btn:hover {
+      color: var(--text-primary);
+    }
+
+    .filter-btn.active {
+      color: var(--text-primary);
+      border-bottom-color: var(--text-primary);
+    }
+
+    .pub-list {
+      display: flex;
+      flex-direction: column;
+    }
+
+    .pub-entry {
+      padding: 24px 0;
+      border-bottom: 1px solid var(--border-light);
+      display: grid;
+      grid-template-columns: 72px 1fr auto;
+      gap: 24px;
+      align-items: baseline;
+    }
+
+    .pub-entry.hidden {
+      display: none;
+    }
+
+    .pub-year {
+      font-size: 0.88rem;
+      font-weight: 600;
+      color: var(--text-muted);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .pub-title {
+      font-family: var(--font-serif);
+      font-size: 1.12rem;
+      font-weight: 500;
+      line-height: 1.45;
+      color: var(--text-primary);
+      margin: 0 0 6px 0;
+    }
+
+    .pub-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+
+    .pub-authors {
+      font-size: 0.86rem;
+      color: var(--text-secondary);
+      margin: 0 0 4px 0;
+    }
+
+    .pub-journal {
+      font-size: 0.84rem;
+      font-style: italic;
+      color: var(--text-muted);
+      margin: 0;
+    }
+
+    .pub-link {
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      white-space: nowrap;
+    }
+
+    .pub-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Open Bioinformatics Platforms */
+    .platforms-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 28px;
+    }
+
+    .platform-card {
+      background: var(--bg-white);
+      border: 1px solid var(--border-light);
+      padding: 28px 30px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      transition: border-color 0.2s ease;
+    }
+
+    .platform-card:hover {
+      border-color: var(--text-primary);
+    }
+
+    .platform-header {
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 10px;
+    }
+
+    .platform-name {
+      font-family: var(--font-serif);
+      font-size: 1.25rem;
+      font-weight: 600;
+      margin: 0;
+      color: var(--text-primary);
+    }
+
+    .platform-meta {
+      font-size: 0.74rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--text-muted);
+    }
+
+    .platform-desc {
+      font-size: 0.9rem;
+      color: var(--text-secondary);
+      margin: 0 0 20px 0;
+      line-height: 1.65;
+    }
+
+    .platform-link {
+      font-size: 0.8rem;
+      font-weight: 500;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--accent);
+    }
+
+    .platform-link:hover {
+      text-decoration: underline;
+    }
+
+    /* Footer */
+    .site-footer {
+      background: var(--bg-black);
+      color: #a3a3a3;
+      padding: 56px 0 32px;
+      font-size: 0.85rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr 1fr;
+      gap: 40px;
+      padding-bottom: 36px;
+      border-bottom: 1px solid var(--border-dark);
+    }
+
+    .footer-title {
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin: 0 0 12px 0;
+    }
+
+    .footer-heading {
+      font-size: 0.74rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: #ffffff;
+      margin: 0 0 14px 0;
+    }
+
+    .footer-links {
+      list-style: none;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .footer-links a {
+      color: #a3a3a3;
+      transition: color 0.15s ease;
+    }
+
+    .footer-links a:hover {
+      color: #ffffff;
+    }
+
+    .footer-bottom {
+      padding-top: 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 16px;
+      font-size: 0.8rem;
+      color: #737373;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 20px;
+    }
+
+    .footer-social a {
+      color: #a3a3a3;
+    }
+
+    .footer-social a:hover {
+      color: #ffffff;
+    }
+
+    /* Responsive */
+    @media (max-width: 900px) {
+      .desktop-nav {
+        display: none;
       }
-    });
-    document.querySelectorAll('.nav-drop-btn').forEach(btn => {
-      btn.textContent = btn.textContent.replace(/\s*▾\s*$/, '').trim();
-      btn.setAttribute('aria-expanded', 'false');
-    });
-  });
-  </script>
+
+      .mobile-menu-btn {
+        display: inline-flex;
+      }
+
+      .focus-grid,
+      .platforms-grid,
+      .footer-grid {
+        grid-template-columns: 1fr;
+        gap: 28px;
+      }
+
+      .pub-entry {
+        grid-template-columns: 1fr;
+        gap: 8px;
+      }
+    }
+
+    @media (max-width: 540px) {
+      .hero-banner {
+        padding: 44px 0 40px;
+      }
+
+      .section {
+        padding: 60px 0;
+      }
+    }
+  </style>
 </head>
 <body>
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <span class="brand-title">Kaplan Lab</span>
+        <span class="brand-sub">Abdullah Gül University</span>
+      </a>
 
-<nav class="navbar">
-  <a class="nav-brand" href="index.html">Kaplan Lab</a>
-  <button class="nav-toggle" onclick="toggleNav()" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
-  <ul class="nav-links">
-    <li><a href="index.html" class="active">Home</a></li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="toggleDrop(this)" aria-haspopup="true" aria-expanded="false">Research ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="research.html">Research Overview</a></li>
-        <li><a href="cilia-ciliopathies.html">Cilia &amp; Ciliopathies</a></li>
-        <li><a href="disease-modeling.html">Disease Modeling</a></li>
-        <li><a href="cilia-cilia-joining.html">Cilia-Cilia Joining</a></li>
-        <li><a href="bioinformatics.html">Bioinformatics</a></li>
-      </ul>
-    </li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="toggleDrop(this)" aria-haspopup="true" aria-expanded="false">Team ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="team.html">Current Members</a></li>
-        <li><a href="former-members.html">Former Members</a></li>
-        <li><a href="group-photos.html">Group Photos</a></li>
-        <li><a href="join.html">Join the Lab</a></li>
-      </ul>
-    </li>
-    <li><a href="publications.html">Publications</a></li>
-    <li><a href="news.html">News</a></li>
-    <li class="nav-drop">
-      <button class="nav-drop-btn" onclick="toggleDrop(this)" aria-haspopup="true" aria-expanded="false">Tools ▾</button>
-      <ul class="nav-drop-menu">
-        <li><a href="ciliahub.html">CiliaHub</a></li>
-        <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
-        <li><a href="plotting.html">Plotting</a></li>
-        <li><a href="resources.html">All Resources</a></li>
-      </ul>
-    </li>
-    <li><a href="gallery.html">Gallery</a></li>
-    <li><a href="join.html">Join</a></li>
-    <li><a href="contact.html">Contact</a></li>
-  </ul>
-</nav>
-<div id="nav-overlay" class="nav-overlay"></div>
-<div id="breadcrumbs"></div>
-
-<main>
-
-<!-- ── TITLE BAR ──────────────────────────────────────────────── -->
-<div class="home-title-bar">
-  <h1>Welcome to the Kaplan Lab!</h1>
-  <p class="home-tagline-under">We decode how cilia dysfunction drives human disease &mdash; using genetics, systems biology, and functional models.</p>
-</div>
-
-<!-- ── HERO IMAGE ──────────────────────────────────────────────── -->
-<img src="figure3.png" alt="Cilia types in C. elegans" class="home-hero-img">
-<div class="home-hero-caption">Cover image depicts cilia types in <em>C. elegans</em>.</div>
-
-<!-- ── INTRO BOX ───────────────────────────────────────────────── -->
-<div class="home-hero-below">
-  <div class="home-intro-box">
-    <div class="home-intro-left">
-      <p>The Kaplan Lab studies the molecular basis of ciliopathies and rare genetic diseases.</p>
-    </div>
-    <div class="home-intro-divider"></div>
-    <div class="home-intro-right">
-      <p>We combine <em>C. elegans</em> genetics, CRISPR/Cas9, patient variant analysis, and open bioinformatics to connect gene mutations to cellular dysfunction and ultimately to patient phenotypes.</p>
-    </div>
-  </div>
-  <div style="display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin-top:28px;">
-    <a href="research.html" class="btn btn-primary">Our Research</a>
-    <a href="ciliahub.html" class="btn btn-outline">CiliaHub</a>
-    <a href="ciliaatlas.html" class="btn btn-ghost">CiliaAtlas</a>
-  </div>
-</div>
-
-<!-- ── WHY IT MATTERS ──────────────────────────────────────────── -->
-<div class="home-why-wrap">
-  <div class="home-why-inner">
-    <p class="home-why-eyebrow">Why it matters</p>
-    <h2 class="home-why-title">Rare diseases. Real impact.</h2>
-    <div class="home-why-grid">
-      <div class="home-why-card">
-        <div class="home-why-icon">&#x1f9ec;</div>
-        <h3>From gene to patient</h3>
-        <p>Ciliopathies affect an estimated 1 in 1,000 individuals, causing kidney disease, blindness, neurological disorders, and skeletal abnormalities. We identify causative mutations and model their effects from the molecular level up.</p>
-      </div>
-      <div class="home-why-card">
-        <div class="home-why-icon">&#x1f52c;</div>
-        <h3>Functional validation</h3>
-        <p>Variants of uncertain significance are a major clinical bottleneck. Our <em>C. elegans</em> platform and bioinformatics tools allow rapid, scalable functional testing to distinguish disease-causing from benign variants.</p>
-      </div>
-      <div class="home-why-card">
-        <div class="home-why-icon">&#x1f4ca;</div>
-        <h3>Open science tools</h3>
-        <p>We build and freely share CiliaHub, CiliaAtlas, CilioGenics, and CiliaMiner &mdash; databases and predictive tools used by researchers worldwide to accelerate ciliopathy and rare disease research.</p>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ── RESEARCH PIPELINE ────────────────────────────────────────── -->
-<div class="home-pipeline-wrap">
-  <div class="home-pipeline-inner">
-    <p class="home-why-eyebrow">Research pipeline</p>
-    <h2 class="home-why-title">From mutation to mechanism</h2>
-    <div class="home-pipeline">
-      <div class="home-pipe-step">
-        <div class="home-pipe-icon">&#x1f9ec;</div>
-        <div class="home-pipe-label">Variant / Gene</div>
-        <div class="home-pipe-sub">Patient WES &middot; CilioGenics prediction</div>
-      </div>
-      <div class="home-pipe-arrow">&#x2192;</div>
-      <div class="home-pipe-step">
-        <div class="home-pipe-icon">&#x270f;&#xfe0f;</div>
-        <div class="home-pipe-label">CRISPR Model</div>
-        <div class="home-pipe-sub"><em>C. elegans</em> knock-in &middot; AID depletion</div>
-      </div>
-      <div class="home-pipe-arrow">&#x2192;</div>
-      <div class="home-pipe-step">
-        <div class="home-pipe-icon">&#x1f52c;</div>
-        <div class="home-pipe-label">Cellular Phenotype</div>
-        <div class="home-pipe-sub">IFT &middot; cilia structure &middot; signalling</div>
-      </div>
-      <div class="home-pipe-arrow">&#x2192;</div>
-      <div class="home-pipe-step">
-        <div class="home-pipe-icon">&#x1f9e0;</div>
-        <div class="home-pipe-label">Organism</div>
-        <div class="home-pipe-sub">Developmental defects &middot; behaviour</div>
-      </div>
-      <div class="home-pipe-arrow">&#x2192;</div>
-      <div class="home-pipe-step">
-        <div class="home-pipe-icon">&#x1f3e5;</div>
-        <div class="home-pipe-label">Disease Insight</div>
-        <div class="home-pipe-sub">Diagnosis &middot; translational targets</div>
-      </div>
-    </div>
-  </div>
-</div>
-
-<!-- ── THREE TILES ──────────────────────────────────────────────── -->
-<div class="home-tiles">
-  <div class="home-tile" onclick="location.href='research.html'" style="cursor:pointer;">
-    <img src="cilia_res1.jpg" alt="Research"><span class="tile-label">Current Research</span>
-  </div>
-  <div class="home-tile" onclick="location.href='publications.html'" style="cursor:pointer;">
-    <img src="research3.jpeg" alt="Publications"><span class="tile-label">Publications</span>
-  </div>
-  <div class="home-tile" onclick="location.href='contact.html'" style="cursor:pointer;">
-    <img src="research2.jpg" alt="Contact"><span class="tile-label">Contact Us</span>
-  </div>
-</div>
-
-<!-- ── FEATURED TOOLS ────────────────────────────────────────────── -->
-<style>
-.feat-section { max-width: var(--wrap); margin: 0 auto; padding: 48px 32px 0; }
-.feat-title { font-size: 13px; font-weight: 700; text-transform: uppercase; letter-spacing: .08em; color: var(--ink-3); margin-bottom: 20px; }
-.tool-cards { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 48px; }
-.tool-card { border: 1px solid var(--border); border-radius: 8px; overflow: hidden; background: var(--white); transition: box-shadow .2s, border-color .2s; text-decoration: none; color: inherit; display: block; }
-.tool-card:hover { box-shadow: 0 6px 24px rgba(31,60,136,.12); border-color: #b8c8f0; text-decoration: none; }
-.tool-canvas { height: 160px; position: relative; overflow: hidden; background: #ffffff; border-bottom: 1px solid var(--border); }
-.tool-canvas canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.tool-card-body { padding: 18px 20px 20px; }
-.tool-card-name { font-size: 20px; font-weight: 700; color: var(--ink); margin-bottom: 4px; }
-.tool-card-sub  { font-size: 12px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--accent); margin-bottom: 10px; }
-.tool-card-desc { font-size: 14px; color: var(--ink-2); line-height: 1.6; margin-bottom: 14px; }
-.tool-card-meta { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
-.tool-journal-badge { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 100px; background: #e6f4ea; color: #137333; }
-.tool-updating-badge { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 100px; background: #fff3e0; color: #a05000; animation: pulse-badge 2s ease-in-out infinite; }
-@keyframes pulse-badge { 0%,100%{opacity:1} 50%{opacity:.6} }
-.tool-card-link { font-size: 13px; font-weight: 600; color: var(--accent); margin-left: auto; }
-.feat-pubs { display: grid; grid-template-columns: repeat(3,1fr); gap: 16px; margin-bottom: 48px; }
-.feat-pub-card { border: 1px solid var(--border); border-radius: 8px; padding: 18px; background: var(--white); display: flex; flex-direction: column; transition: box-shadow .15s, border-color .15s; text-decoration: none; color: inherit; }
-.feat-pub-card:hover { box-shadow: 0 4px 16px rgba(31,60,136,.09); border-color: #b8c8f0; text-decoration: none; }
-.feat-pub-year { font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; color: var(--ink-3); margin-bottom: 6px; }
-.feat-pub-title { font-size: 14px; font-weight: 600; color: var(--ink); line-height: 1.45; margin-bottom: 8px; flex: 1; }
-.feat-pub-authors { font-size: 12px; color: var(--ink-3); margin-bottom: 10px; }
-.feat-pub-bottom { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; margin-top: auto; }
-.feat-pub-badge { font-size: 11px; font-weight: 700; padding: 2px 9px; border-radius: 100px; }
-.feat-pub-badge.nar { background: #e6f4ea; color: #137333; }
-.feat-pub-badge.iscience { background: #e8f5e9; color: #2e7d32; }
-.feat-pub-badge.ejhg { background: #fde8e8; color: #8a1515; }
-.feat-pub-doi { font-size: 12px; color: var(--accent); margin-left: auto; font-weight: 600; }
-@media(max-width:768px){ .tool-cards{grid-template-columns:1fr} .feat-pubs{grid-template-columns:1fr} .feat-section{padding:32px 18px 0} }
-</style>
-
-<div class="feat-section">
-  <div class="feat-title">Featured Tools</div>
-  <div class="tool-cards">
-    <a href="https://convart.org/" target="_blank" class="tool-card">
-      <div class="tool-canvas"><canvas id="convart-canvas"></canvas></div>
-      <div class="tool-card-body">
-        <div class="tool-card-name">ConVarT</div>
-        <div class="tool-card-sub">Orthologous Variant Search Engine</div>
-        <div class="tool-card-desc">Match any human missense variant to equivalent positions in <em>C. elegans</em>, zebrafish, mouse and other model organisms &mdash; instantly finding existing functional evidence for variants of uncertain significance.</div>
-        <div class="tool-card-meta">
-          <span class="tool-journal-badge">NAR 2022</span>
-          <span class="tool-updating-badge">&#x21bb; Updating now</span>
-          <span class="tool-card-link">convart.org &rarr;</span>
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <div class="nav-item">
+          <a href="index.html" class="nav-link active">Home</a>
         </div>
-      </div>
-    </a>
-    <a href="https://ciliogenics.com/" target="_blank" class="tool-card">
-      <div class="tool-canvas"><canvas id="ciliogenics-canvas"></canvas></div>
-      <div class="tool-card-body">
-        <div class="tool-card-name">CilioGenics</div>
-        <div class="tool-card-sub">Ciliary Gene Prediction Database</div>
-        <div class="tool-card-desc">Predicts novel ciliary genes by integrating five independent approaches: co-expression networks, protein&ndash;protein interactions, evolutionary signatures, genomic proximity, and single-cell RNA-seq.</div>
-        <div class="tool-card-meta">
-          <span class="tool-journal-badge">NAR 2024</span>
-          <span class="tool-card-link">ciliogenics.com &rarr;</span>
+
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Research &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="research.html" class="dropdown-link">Overview</a>
+            <a href="research.html#cilia-ciliopathies" class="dropdown-link">Cilia &amp; Ciliopathies</a>
+            <a href="research.html#disease-modeling" class="dropdown-link">Disease Modeling</a>
+            <a href="research.html#cilia-joining" class="dropdown-link">Cilia-Cilia Joining</a>
+            <a href="research.html#bioinformatics" class="dropdown-link">Bioinformatics</a>
+          </div>
         </div>
-      </div>
-    </a>
-  </div>
 
-  <div class="feat-title">Featured Publications</div>
-  <div class="feat-pubs">
-    <a href="https://www.sciencedirect.com/science/article/pii/S0002929726001114" target="_blank" class="feat-pub-card">
-      <div class="feat-pub-year">2026</div>
-      <div class="feat-pub-title">Bi-allelic variants in OLA1 cause a neurodevelopmental disorder with joint hypermobility <em>&mdash; first study linking OLA1 to NDD</em></div>
-      <div class="feat-pub-authors">Alabdi L&#x2020;, Sezer A&#x2020;, Alzahrani F&#x2020;, Cevik S, &hellip; <strong>Kaplan OI</strong>&#x2731;, Alkuraya FS&#x2731;</div>
-      <div class="feat-pub-bottom">
-        <span class="feat-pub-badge ajhg" style="background:#e8eaf6;color:#283593">Am J Hum Genet</span>
-        <span class="feat-pub-doi">doi &rarr;</span>
-      </div>
-    </a>
+        <div class="nav-item">
+          <a href="publications.html" class="nav-link">Publications</a>
+        </div>
 
-    <a href="https://doi.org/10.1038/s41431-025-01902-0" target="_blank" class="feat-pub-card">
-      <div class="feat-pub-year">2025</div>
-      <div class="feat-pub-title">A homozygous frameshift variant in the CILK1 gene causes cranioectodermal dysplasia in a consanguineous family</div>
-      <div class="feat-pub-authors">Sezer A, Oner SS, &hellip; Cevik S, Kaplan OI</div>
-      <div class="feat-pub-bottom"><span class="feat-pub-badge ejhg">Eur J Hum Genet</span><span class="feat-pub-doi">doi &rarr;</span></div>
-    </a>
-    <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" class="feat-pub-card">
-      <div class="feat-pub-year">2024</div>
-      <div class="feat-pub-title">CilioGenics: an integrated method and database for predicting novel ciliary genes</div>
-      <div class="feat-pub-authors">Pir MS, Begar E, Yenisert F, &hellip; Cevik S, Kaplan OI</div>
-      <div class="feat-pub-bottom"><span class="feat-pub-badge nar">Nucleic Acids Res</span><span class="feat-pub-doi">doi &rarr;</span></div>
-    </a>
-    <a href="https://doi.org/10.1016/j.isci.2025.111791" target="_blank" class="feat-pub-card">
-      <div class="feat-pub-year">2025</div>
-      <div class="feat-pub-title">ARL13B regulates juxtaposed cilia-cilia elongation in BBSome dependent manner in <em>C. elegans</em></div>
-      <div class="feat-pub-authors">Turan MG, Kantarci H, Cevik S, Kaplan OI</div>
-      <div class="feat-pub-bottom"><span class="feat-pub-badge iscience">iScience</span><span class="feat-pub-doi">doi &rarr;</span></div>
-    </a>
-  </div>
-</div>
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Team &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="team.html" class="dropdown-link">Current Members</a>
+            <a href="team.html#former-members" class="dropdown-link">Former Members</a>
+            <a href="team.html#group-photos" class="dropdown-link">Lab Photos</a>
+            <a href="join.html" class="dropdown-link">Join the Lab</a>
+          </div>
+        </div>
 
-<script>
-  /* ── ConVarT animation: human → worm variant matching ─── */
-  (function(){
-    const c = document.getElementById('convart-canvas');
-    if (!c) return;
-    const ctx = c.getContext('2d');
-    let W, H, anim;
+        <div class="nav-item">
+          <button type="button" class="nav-trigger" aria-expanded="false">Resources &#9662;</button>
+          <div class="dropdown-menu">
+            <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliaAI</a>
+            <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
+            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
+            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
+            <a href="plotting.html" class="dropdown-link">Plotting Tools</a>
+          </div>
+        </div>
 
-    function resize() {
-      W = c.width  = c.offsetWidth;
-      H = c.height = c.offsetHeight;
-    }
-    resize();
-    window.addEventListener('resize', resize);
+        <div class="nav-item">
+          <a href="contact.html" class="nav-link">Contact</a>
+        </div>
+      </nav>
 
-    /* Two columns of sequence letters, animated match lines between them */
-    const humanSeq  = ['V','A','R','G','T','K','L','P','E','S'];
-    const wormSeq   = ['V','A','R','G','T','K','L','P','E','S'];
-    const matches   = [0,1,2,3,4,5,6,7,8,9];
-    const highlight = [2,5,7]; /* variants of interest */
-    let beams = [];
+      <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
+        <span id="menu-icon">&#9776;</span>
+      </button>
+    </div>
+  </header>
 
-    setInterval(() => {
-      const i = highlight[Math.floor(Math.random()*highlight.length)];
-      beams.push({ i, prog: 0 });
-      if (beams.length > 4) beams.shift();
-    }, 900);
-
-    function draw() {
-      /* white background */
-      ctx.fillStyle = '#ffffff';
-      ctx.fillRect(0,0,W,H);
-
-      const lx  = Math.round(W * 0.22);
-      const rx  = Math.round(W * 0.78);
-      const rows = humanSeq.length;
-      const rowH = H / (rows + 1);
-
-      /* column headers */
-      ctx.font = 'bold 10px monospace';
-      ctx.fillStyle = '#888';
-      ctx.textAlign = 'center';
-      ctx.fillText('HUMAN', lx, 14);
-      ctx.fillText('C. ELEGANS', rx, 14);
-
-      for (let i = 0; i < rows; i++) {
-        const y    = rowH * (i + 1);
-        const isHL = highlight.includes(i);
-
-        /* left residue circle */
-        ctx.beginPath();
-        ctx.arc(lx, y, 14, 0, Math.PI*2);
-        ctx.fillStyle = isHL ? '#1f3c88' : '#f0f0f0';
-        ctx.fill();
-        if (isHL) { ctx.strokeStyle = '#1f3c88'; ctx.lineWidth = 1.5; ctx.stroke(); }
-        ctx.font = isHL ? 'bold 13px monospace' : '12px monospace';
-        ctx.fillStyle = isHL ? '#fff' : '#888';
-        ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-        ctx.fillText(humanSeq[i], lx, y);
-
-        /* right residue circle */
-        ctx.beginPath();
-        ctx.arc(rx, y, 14, 0, Math.PI*2);
-        ctx.fillStyle = isHL ? '#e8799a' : '#f0f0f0';
-        ctx.fill();
-        ctx.font = isHL ? 'bold 13px monospace' : '12px monospace';
-        ctx.fillStyle = isHL ? '#fff' : '#888';
-        ctx.fillText(wormSeq[matches[i]], rx, y);
-
-        /* static connector */
-        if (!isHL) {
-          ctx.beginPath();
-          ctx.moveTo(lx+15, y); ctx.lineTo(rx-15, y);
-          ctx.strokeStyle = '#e0e0e0';
-          ctx.lineWidth = 1; ctx.stroke();
-        }
-      }
-
-      /* animated match beams */
-      beams.forEach(b => {
-        b.prog = Math.min(b.prog + 0.028, 1);
-        const y    = rowH * (b.i + 1);
-        const xEnd = lx + 15 + (rx - lx - 30) * b.prog;
-        const alpha = b.prog < 0.5 ? b.prog*2 : (1 - b.prog)*2;
-        ctx.beginPath();
-        ctx.moveTo(lx+15, y); ctx.lineTo(xEnd, y);
-        ctx.strokeStyle = `rgba(31,60,136,${alpha * 0.7})`;
-        ctx.lineWidth = 2; ctx.stroke();
-        /* moving dot */
-        ctx.beginPath();
-        ctx.arc(xEnd, y, 4, 0, Math.PI*2);
-        ctx.fillStyle = `rgba(232,121,154,${alpha})`;
-        ctx.fill();
-      });
-
-      requestAnimationFrame(draw);
-    }
-    draw();
-  })();
-
-  /* ── CilioGenics animation: 5 streams converging ─────── */
-  (function(){
-    const c = document.getElementById('ciliogenics-canvas');
-    if (!c) return;
-    const ctx = c.getContext('2d');
-    let W, H;
-
-    function resize() {
-      W = c.width  = c.offsetWidth;
-      H = c.height = c.offsetHeight;
-    }
-    resize();
-    window.addEventListener('resize', resize);
-
-    const labels  = ['Co-expression','PPI','Evolution','Genomic','scRNA-seq'];
-    const colours = ['#4a90b8','#e8799a','#5cb85c','#f0ad4e','#9b59b6'];
-    let particles = [];
-
-    /* source positions: 5 points on the left, converging to centre-right */
-    function srcY(i) { return H * (i+1) / (labels.length+1); }
-    const dstX = () => W * 0.72;
-    const dstY = () => H * 0.5;
-
-    /* spawn particles from each stream */
-    setInterval(() => {
-      const i = Math.floor(Math.random() * labels.length);
-      particles.push({ i, prog: 0, speed: 0.012 + Math.random()*0.010 });
-      if (particles.length > 30) particles.shift();
-    }, 120);
-
-    function draw() {
-      /* white background */
-      ctx.fillStyle = '#ffffff';
-      ctx.fillRect(0,0,W,H);
-
-      const sx = W * 0.04;
-
-      /* draw static stream lines */
-      labels.forEach((lbl, i) => {
-        const y = srcY(i);
-        ctx.beginPath();
-        ctx.moveTo(sx + 70, y);
-        ctx.bezierCurveTo(W*0.45, y, W*0.55, dstY(), dstX() - 16, dstY());
-        ctx.strokeStyle = colours[i] + '30';
-        ctx.lineWidth = 1.5; ctx.stroke();
-
-        /* label */
-        ctx.font = '10px sans-serif';
-        ctx.fillStyle = colours[i];
-        ctx.textAlign = 'left';
-        ctx.textBaseline = 'middle';
-        ctx.fillText(lbl, sx + 2, y);
-
-        /* source dot */
-        ctx.beginPath();
-        ctx.arc(sx + 68, y, 5, 0, Math.PI*2);
-        ctx.fillStyle = colours[i] + 'aa';
-        ctx.fill();
-      });
-
-      /* destination node */
-      ctx.beginPath();
-      ctx.arc(dstX(), dstY(), 20, 0, Math.PI*2);
-      ctx.fillStyle = '#1f3c88';
-      ctx.fill();
-      ctx.beginPath();
-      ctx.arc(dstX(), dstY(), 20, 0, Math.PI*2);
-      ctx.strokeStyle = '#4a70cc';
-      ctx.lineWidth = 2; ctx.stroke();
-      ctx.font = 'bold 9px sans-serif';
-      ctx.fillStyle = '#fff';
-      ctx.textAlign = 'center';
-      ctx.textBaseline = 'middle';
-      ctx.fillText('CILIA', dstX(), dstY()-5);
-      ctx.fillText('GENES', dstX(), dstY()+6);
-
-      /* particles */
-      particles.forEach(p => {
-        p.prog = Math.min(p.prog + p.speed, 1);
-        const y  = srcY(p.i);
-        const t  = p.prog, t1 = 1-t;
-        const p0x = sx+68, p0y = y;
-        const p1x = W*0.45, p1y = y;
-        const p2x = W*0.55, p2y = dstY();
-        const p3x = dstX()-16, p3y = dstY();
-        const px = t1**3*p0x + 3*t1**2*t*p1x + 3*t1*t**2*p2x + t**3*p3x;
-        const py = t1**3*p0y + 3*t1**2*t*p1y + 3*t1*t**2*p2y + t**3*p3y;
-        const alpha = p.prog < 0.1 ? p.prog*10 : p.prog > 0.85 ? (1-p.prog)/0.15 : 1;
-        ctx.beginPath();
-        ctx.arc(px, py, 3, 0, Math.PI*2);
-        ctx.fillStyle = colours[p.i] + Math.round(alpha*255).toString(16).padStart(2,'0');
-        ctx.fill();
-      });
-
-      /* arriving glow */
-      const arriving = particles.filter(p => p.prog > 0.92);
-      if (arriving.length) {
-        ctx.beginPath();
-        ctx.arc(dstX(), dstY(), 24, 0, Math.PI*2);
-        ctx.strokeStyle = `rgba(74,112,204,${Math.min(arriving.length*0.25,0.7)})`;
-        ctx.lineWidth = 3; ctx.stroke();
-      }
-
-      /* right label — dark for white bg */
-      ctx.font = 'bold 11px sans-serif';
-      ctx.fillStyle = '#444';
-      ctx.textAlign = 'left';
-      ctx.textBaseline = 'middle';
-      ctx.fillText('Novel', dstX()+28, dstY()-7);
-      ctx.fillText('candidates', dstX()+28, dstY()+7);
-
-      requestAnimationFrame(draw);
-    }
-    draw();
-  })();
-  </script>
-
-</main>
-
-<!-- FOOTER -->
-<footer class="site-footer">
-  <div class="footer-inner">
-    <div class="footer-cols">
-      <div class="footer-col">
-        <div class="footer-col-title">Kaplan Lab</div>
-        <p>We study ciliopathies and rare genetic diseases using <em>C. elegans</em>, CRISPR/Cas9, and bioinformatics.<br><br>Faculty of Life and Natural Sciences<br>Abdullah Gül University<br>Kayseri, Türkiye</p>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Tools &amp; Databases</div>
-        <a href="ciliahub.html">CiliaHub / CiliaAI</a>
-        <a href="ciliaatlas.html">CiliaAtlas</a>
-        <a href="https://ciliogenics.com/" target="_blank">CilioGenics</a>
-        <a href="https://kaplanlab.shinyapps.io/ciliaminer/" target="_blank">CiliaMiner</a>
-        <a href="https://convart.org/" target="_blank">ConVarT</a>
-        <a href="https://github.com/thekaplanlab" target="_blank">GitHub</a>
-      </div>
-      <div class="footer-col">
-        <div class="footer-col-title">Quick Links</div>
+  <!-- Mobile Drawer -->
+  <div class="mobile-drawer" id="mobile-drawer">
+    <div class="mobile-nav-group">
+      <p class="mobile-nav-heading">Navigation</p>
+      <div class="mobile-nav-links">
+        <a href="index.html">Home</a>
         <a href="research.html">Research</a>
         <a href="publications.html">Publications</a>
         <a href="team.html">Team</a>
@@ -581,18 +750,363 @@
         <a href="contact.html">Contact</a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <span>© 2026 Kaplan Lab · Abdullah Gül University · Kayseri, Türkiye</span>
-      <div class="footer-social">
-        <a href="https://github.com/thekaplanlab" target="_blank"><img src="github-logo.png" alt="GitHub"></a>
-        <a href="https://www.instagram.com/kaplanlab/?hl=en" target="_blank"><img src="instagram-logo.png" alt="Instagram"></a>
-        <a href="https://www.linkedin.com/in/oktay-i-kaplan-74b16856/" target="_blank"><img src="linkedin-logo.png" alt="LinkedIn"></a>
-        <a href="https://x.com/KaplanOLab" target="_blank">𝕏 @KaplanOLab</a>
+    <div class="mobile-nav-group" style="border-bottom: none;">
+      <p class="mobile-nav-heading">Resources</p>
+      <div class="mobile-nav-links">
+        <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer">CiliaHub / CiliaAI</a>
+        <a href="ciliaatlas.html">CiliaAtlas</a>
+        <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a>
+        <a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a>
+        <a href="plotting.html">Plotting Tools</a>
       </div>
     </div>
   </div>
-</footer>
 
+  <main>
+    <!-- Hero Microscopy Banner using your actual figure3.jpg -->
+    <section class="hero-banner">
+      <div class="container">
+        <h1 class="hero-title">Kaplan Lab</h1>
+        <p class="hero-tagline">At the interface of cilia biology, functional genetics, and rare human disease.</p>
+        <div class="hero-image-wrap">
+          <img
+            id="hero-cilia-img"
+            src="figure3.jpg"
+            alt="Fluorescence microscopy of C. elegans sensory cilia subtypes: AWB cilia, AWC cilia, PHA/PHB cilia, AWA cilia, and juxtaposed PHA/PHB cilia"
+          />
+        </div>
+        <p class="hero-caption">
+          Fluorescence microscopy of <em>Caenorhabditis elegans</em> sensory cilia diversity: AWB (red), AWC (blue), PHA/PHB (green), AWA (white), and juxtaposed PHA/PHB cilia (yellow).
+        </p>
+      </div>
+    </section>
 
+    <!-- Research Statement -->
+    <section class="section">
+      <div class="container">
+        <div class="mission-block">
+          <p class="section-label">Rare Disease Laboratory · Kayseri, Türkiye</p>
+          <h2 class="section-heading">Decoding how cilia dysfunction drives human genetic disease</h2>
+          <p class="mission-text">
+            Primary cilia are microtubule-based sensory organelles that coordinate key developmental and physiological signalling pathways. Defects in ciliary assembly, intraflagellar transport (IFT), or signalling cause ciliopathies—a heterogeneous group of rare genetic disorders affecting approximately 1 in 1,000 individuals worldwide.
+          </p>
+          <p class="mission-text">
+            In the Kaplan Lab at Abdullah Gül University, we combine <em>C. elegans</em> genetics, CRISPR/Cas9 genome editing, confocal microscopy, and open-access bioinformatics to identify novel disease genes, functionally validate patient variants of uncertain significance (VUS), and elucidate the molecular mechanisms underlying ciliopathies and rare neurodevelopmental disorders.
+          </p>
+
+          <div class="mission-links">
+            <a href="research.html" class="btn-minimal btn-minimal-solid">Our Research</a>
+            <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer" class="btn-minimal">CiliaHub Portal</a>
+            <a href="publications.html" class="btn-minimal">Publications</a>
+          </div>
+        </div>
+
+        <div class="focus-grid">
+          <div class="focus-item">
+            <h3>Cilia &amp; Intraflagellar Transport</h3>
+            <p>
+              Investigating how IFT complexes, the BBSome, and ciliary membrane proteins build and maintain structurally diverse sensory cilia in vivo.
+            </p>
+          </div>
+          <div class="focus-item">
+            <h3>Functional Variant Modeling</h3>
+            <p>
+              Translating clinical exome findings into <em>C. elegans</em> CRISPR knock-in and auxin-inducible degron (AID) models to establish variant pathogenicity.
+            </p>
+          </div>
+          <div class="focus-item">
+            <h3>Open Bioinformatics</h3>
+            <p>
+              Developing curated ciliary databases and cross-species variant tools—including CiliaHub, CilioGenics, ConVarT, and CiliaMiner—for the global research community.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Selected Publications -->
+    <section class="section section-alt" id="publications">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <p class="section-label">Selected Output</p>
+            <h2 class="section-heading" style="margin-bottom: 0;">Recent Publications</h2>
+          </div>
+
+          <div class="filter-tabs" role="group" aria-label="Filter publications">
+            <button type="button" class="filter-btn active" data-filter="all">All</button>
+            <button type="button" class="filter-btn" data-filter="genetics">Human Genetics</button>
+            <button type="button" class="filter-btn" data-filter="cilia">Cilia Biology</button>
+            <button type="button" class="filter-btn" data-filter="bioinformatics">Bioinformatics</button>
+          </div>
+        </div>
+
+        <div class="pub-list">
+          <article class="pub-entry" data-category="genetics">
+            <div class="pub-year">2026</div>
+            <div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1016/j.ajhg.2026.03.001" target="_blank" rel="noopener noreferrer">
+                  OLA1 is mutated in an autosomal recessive hypermobility-neurodevelopmental disorder
+                </a>
+              </h3>
+              <p class="pub-authors">Alabdi L&dagger;, Sezer A&dagger;, Alzahrani F&dagger;, Cevik S, &hellip; Kaplan OI&#10033;, Alkuraya FS&#10033;</p>
+              <p class="pub-journal">The American Journal of Human Genetics</p>
+            </div>
+            <a href="https://doi.org/10.1016/j.ajhg.2026.03.001" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
+          </article>
+
+          <article class="pub-entry" data-category="genetics">
+            <div class="pub-year">2025</div>
+            <div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1038/s41431-025-01902-0" target="_blank" rel="noopener noreferrer">
+                  A homozygous frameshift variant in the <em>CILK1</em> gene causes cranioectodermal dysplasia
+                </a>
+              </h3>
+              <p class="pub-authors">Sezer A, Oner SS, &hellip; Cevik S, Kaplan OI.</p>
+              <p class="pub-journal">European Journal of Human Genetics</p>
+            </div>
+            <a href="https://doi.org/10.1038/s41431-025-01902-0" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
+          </article>
+
+          <article class="pub-entry" data-category="cilia">
+            <div class="pub-year">2025</div>
+            <div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1016/j.isci.2025.111791" target="_blank" rel="noopener noreferrer">
+                  ARL13B regulates juxtaposed cilia-cilia elongation in BBSome dependent manner in <em>Caenorhabditis elegans</em>
+                </a>
+              </h3>
+              <p class="pub-authors">Turan MG, Kantarci H, Cevik S, Kaplan OI.</p>
+              <p class="pub-journal">iScience</p>
+            </div>
+            <a href="https://doi.org/10.1016/j.isci.2025.111791" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
+          </article>
+
+          <article class="pub-entry" data-category="bioinformatics">
+            <div class="pub-year">2024</div>
+            <div>
+              <h3 class="pub-title">
+                <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" rel="noopener noreferrer">
+                  CilioGenics: an integrated method and database for predicting novel ciliary genes
+                </a>
+              </h3>
+              <p class="pub-authors">Pir MS, Begar E, Yenisert F, &hellip; Cevik S, Kaplan OI.</p>
+              <p class="pub-journal">Nucleic Acids Research</p>
+            </div>
+            <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
+          </article>
+        </div>
+
+        <div style="margin-top: 32px;">
+          <a href="publications.html" class="btn-minimal">View All Publications</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Open Bioinformatics Platforms -->
+    <section class="section" id="platforms">
+      <div class="container">
+        <div class="section-top-bar">
+          <div>
+            <p class="section-label">Open Science</p>
+            <h2 class="section-heading" style="margin-bottom: 0;">Databases &amp; Computational Tools</h2>
+          </div>
+          <a href="https://github.com/thekaplanlab" target="_blank" rel="noopener noreferrer" class="pub-link">GitHub Repository &rarr;</a>
+        </div>
+
+        <div class="platforms-grid">
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">CiliaHub &amp; CiliaAI</h3>
+                <span class="platform-meta">Ciliome Portal</span>
+              </div>
+              <p class="platform-desc">
+                Expert-curated catalog of gold-standard human ciliary genes integrating functional screens, expression atlases, and deterministic AI querying.
+              </p>
+            </div>
+            <a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer" class="platform-link">theciliahub.github.io &rarr;</a>
+          </article>
+
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">CilioGenics</h3>
+                <span class="platform-meta">NAR 2024</span>
+              </div>
+              <p class="platform-desc">
+                Integrated database for predicting novel ciliary genes using co-expression networks, protein interactions, evolutionary signatures, and single-cell RNA-seq.
+              </p>
+            </div>
+            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="platform-link">ciliogenics.com &rarr;</a>
+          </article>
+
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">ConVarT</h3>
+                <span class="platform-meta">NAR 2022</span>
+              </div>
+              <p class="platform-desc">
+                Cross-species orthologous variant search engine matching human missense variants to equivalent residues in <em>C. elegans</em>, mouse, and zebrafish.
+              </p>
+            </div>
+            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="platform-link">convart.org &rarr;</a>
+          </article>
+
+          <article class="platform-card">
+            <div>
+              <div class="platform-header">
+                <h3 class="platform-name">CiliaAtlas &amp; CiliaMiner</h3>
+                <span class="platform-meta">Disease &amp; Expression</span>
+              </div>
+              <p class="platform-desc">
+                Curated ciliopathy–gene associations, clinical classifications, and tissue expression resources for prioritizing rare disease candidates.
+              </p>
+            </div>
+            <div style="display: flex; gap: 20px;">
+              <a href="ciliaatlas.html" class="platform-link">CiliaAtlas &rarr;</a>
+              <a href="https://github.com/thekaplanlab/CiliaMiner" target="_blank" rel="noopener noreferrer" class="platform-link">CiliaMiner &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h2 class="footer-title">Kaplan Lab</h2>
+          <p style="margin: 0 0 8px 0;">
+            Rare Disease Laboratory, Department of Bioengineering<br />
+            Faculty of Life and Natural Sciences, Abdullah Gül University<br />
+            Kayseri, Türkiye
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Resources</h3>
+          <ul class="footer-links">
+            <li><a href="https://theciliahub.github.io/" target="_blank" rel="noopener noreferrer">CiliaHub / CiliaAI</a></li>
+            <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
+            <li><a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a></li>
+            <li><a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a></li>
+            <li><a href="plotting.html">Plotting Tools</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <h3 class="footer-heading">Navigation</h3>
+          <ul class="footer-links">
+            <li><a href="research.html">Research</a></li>
+            <li><a href="publications.html">Publications</a></li>
+            <li><a href="team.html">Team</a></li>
+            <li><a href="join.html">Join the Lab</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; 2026 Kaplan Lab · Abdullah Gül University</span>
+        <div class="footer-social">
+          <a href="https://x.com/KaplanOLab" target="_blank" rel="noopener noreferrer">X / @KaplanOLab</a>
+          <a href="https://orcid.org/0000-0002-8733-0920" target="_blank" rel="noopener noreferrer">ORCID</a>
+          <a href="https://github.com/thekaplanlab" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      "use strict";
+
+      // Automatic fallback path check for figure3.jpg (root -> images/ -> assets/)
+      const heroImg = document.getElementById("hero-cilia-img");
+      if (heroImg) {
+        const fallbackPaths = ["images/figure3.jpg", "assets/figure3.jpg", "img/figure3.jpg"];
+        let attempt = 0;
+        heroImg.addEventListener("error", function () {
+          if (attempt < fallbackPaths.length) {
+            heroImg.src = fallbackPaths[attempt];
+            attempt += 1;
+          }
+        });
+      }
+
+      // Mobile drawer
+      const mobileBtn = document.getElementById("mobile-menu-btn");
+      const mobileDrawer = document.getElementById("mobile-drawer");
+      const menuIcon = document.getElementById("menu-icon");
+
+      if (mobileBtn && mobileDrawer) {
+        mobileBtn.addEventListener("click", function () {
+          const isOpen = mobileDrawer.classList.toggle("open");
+          mobileBtn.setAttribute("aria-expanded", String(isOpen));
+          menuIcon.innerHTML = isOpen ? "&#10005;" : "&#9776;";
+          document.body.style.overflow = isOpen ? "hidden" : "";
+        });
+
+        mobileDrawer.querySelectorAll("a").forEach(function (link) {
+          link.addEventListener("click", function () {
+            mobileDrawer.classList.remove("open");
+            mobileBtn.setAttribute("aria-expanded", "false");
+            menuIcon.innerHTML = "&#9776;";
+            document.body.style.overflow = "";
+          });
+        });
+      }
+
+      // Desktop dropdown click support
+      const navItems = document.querySelectorAll(".nav-item");
+      navItems.forEach(function (item) {
+        const trigger = item.querySelector(".nav-trigger");
+        if (!trigger) return;
+        trigger.addEventListener("click", function (e) {
+          e.stopPropagation();
+          const isOpen = item.classList.contains("open");
+          navItems.forEach(function (other) {
+            other.classList.remove("open");
+          });
+          if (!isOpen) item.classList.add("open");
+        });
+      });
+
+      document.addEventListener("click", function () {
+        navItems.forEach(function (item) {
+          item.classList.remove("open");
+        });
+      });
+
+      // Publication filter
+      const filterButtons = document.querySelectorAll(".filter-btn");
+      const pubEntries = document.querySelectorAll(".pub-entry");
+
+      filterButtons.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          const selected = btn.getAttribute("data-filter");
+          filterButtons.forEach(function (b) {
+            b.classList.remove("active");
+          });
+          btn.classList.add("active");
+
+          pubEntries.forEach(function (entry) {
+            const cat = entry.getAttribute("data-category");
+            if (selected === "all" || cat === selected) {
+              entry.classList.remove("hidden");
+            } else {
+              entry.classList.add("hidden");
+            }
+          });
+        });
+      });
+    })();
+  </script>
 </body>
 </html>
