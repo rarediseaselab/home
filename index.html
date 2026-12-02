@@ -5,66 +5,28 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Kaplan Lab | Rare Disease &amp; Cilia Biology | Abdullah Gül University</title>
   <meta name="description" content="The Kaplan Lab at Abdullah Gül University investigates how cilia dysfunction drives human rare genetic diseases using C. elegans genetics, CRISPR/Cas9, and open bioinformatics." />
+  <link rel="icon" type="image/png" href="lablogo.png" />
+  <link rel="apple-touch-icon" href="lablogo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Kaplan Lab</span>
-        <span class="brand-sub">Abdullah Gül University</span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <div class="nav-item">
-          <a href="index.html" class="nav-link active">Home</a>
-        </div>
-
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Research &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="research.html" class="dropdown-link">Overview</a>
-            <a href="research.html#cilia-ciliopathies" class="dropdown-link">Cilia &amp; Ciliopathies</a>
-            <a href="research.html#disease-modeling" class="dropdown-link">Disease Modeling</a>
-            <a href="research.html#cilia-joining" class="dropdown-link">Cilia-Cilia Joining</a>
-            <a href="research.html#bioinformatics" class="dropdown-link">Bioinformatics</a>
-          </div>
-        </div>
-
-        <div class="nav-item">
-          <a href="publications.html" class="nav-link">Publications</a>
-        </div>
-
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Team &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="team.html" class="dropdown-link">Current Members</a>
-            <a href="team.html#former-members" class="dropdown-link">Former Members</a>
-            <a href="team.html#group-photos" class="dropdown-link">Lab Photos</a>
-            <a href="join.html" class="dropdown-link">Join the Lab</a>
-          </div>
-        </div>
-
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Resources &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="resources.html" class="dropdown-link">All Resources</a>
-            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliAI</a>
-            <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
-            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
-            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
-            <a href="plotting.html" class="dropdown-link">Plotting Tools</a>
-          </div>
-        </div>
-
-        <div class="nav-item">
-          <a href="contact.html" class="nav-link">Contact</a>
-        </div>
+      <a href="index.html" class="mobile-brand">Kaplan Lab</a>
+      <nav aria-label="Primary navigation">
+        <ul class="desktop-nav">
+          <li><a href="index.html" class="nav-link active">Home</a></li>
+          <li><a href="research.html" class="nav-link">Research</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="team.html" class="nav-link">Lab Members</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="join.html" class="nav-link">Join Us</a></li>
+          <li><a href="contact.html" class="nav-link">Contact Us</a></li>
+        </ul>
       </nav>
-
       <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
         <span id="menu-icon">&#9776;</span>
       </button>
@@ -72,45 +34,34 @@
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer">
-    <div class="mobile-nav-group">
-      <p class="mobile-nav-heading">Navigation</p>
-      <div class="mobile-nav-links">
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="team.html">Team</a>
-        <a href="join.html">Join the Lab</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </div>
-    <div class="mobile-nav-group" style="border-bottom: none;">
-      <p class="mobile-nav-heading">Resources</p>
-      <div class="mobile-nav-links">
-        <a href="resources.html">All Resources</a>
-        <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a>
-        <a href="ciliaatlas.html">CiliaAtlas</a>
-        <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a>
-        <a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a>
-        <a href="plotting.html">Plotting Tools</a>
-      </div>
+    <div class="mobile-nav-links">
+      <a href="index.html" class="active">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="team.html">Lab Members</a>
+      <a href="resources.html">Resources</a>
+      <a href="join.html">Join Us</a>
+      <a href="contact.html">Contact Us</a>
     </div>
   </div>
 
   <main>
     <section class="hero-banner">
-      <div class="container">
-        <h1 class="hero-title">Kaplan Lab</h1>
-        <p class="hero-tagline">At the interface of cilia biology, functional genetics, and rare human disease.</p>
-        <div class="hero-image-wrap">
-          <img src="figure3.png" alt="Kaplan Lab" />
-        </div>
+      <div class="hero-top">
+        <h1 class="hero-title">KAPLAN LAB</h1>
+      </div>
+      <div class="hero-media">
+        <img src="figure3.png" alt="Kaplan Lab" />
+      </div>
+      <div class="hero-bottom">
+        <p class="hero-tagline">At the interface of cilia biology, functional genetics, and rare human disease</p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
         <div class="mission-block">
-          <p class="section-label">Rare Disease Laboratory · Kayseri, Türkiye</p>
+          <p class="section-label">Rare Disease Laboratory · Abdullah Gül University</p>
           <h2 class="section-heading">Decoding how cilia dysfunction drives human genetic disease</h2>
           <p class="mission-text">
             Primary cilia are microtubule-based sensory organelles that coordinate key developmental and physiological signalling pathways. Defects in ciliary assembly, intraflagellar transport (IFT), or signalling cause ciliopathies, a heterogeneous group of rare genetic disorders affecting approximately 1 in 1,000 individuals worldwide.
@@ -153,21 +104,14 @@
       <div class="container">
         <div class="section-top-bar">
           <div>
-            <p class="section-label">28 Publications</p>
-            <h2 class="section-heading" style="margin-bottom: 0;">Publications</h2>
+            <p class="section-label">Selected Output</p>
+            <h2 class="section-heading" style="margin-bottom: 0;">Recent Publications</h2>
           </div>
-
-          <div class="filter-tabs" role="group" aria-label="Filter publications">
-            <button type="button" class="filter-btn active" data-filter="all">All</button>
-            <button type="button" class="filter-btn" data-filter="genetics">Human Genetics</button>
-            <button type="button" class="filter-btn" data-filter="cilia">Cilia Biology</button>
-            <button type="button" class="filter-btn" data-filter="bioinformatics">Bioinformatics</button>
-            <button type="button" class="filter-btn" data-filter="preprint">Preprints</button>
-          </div>
+          <a href="publications.html" class="pub-link">View All Publications &rarr;</a>
         </div>
 
         <div class="pub-list">
-          <article class="pub-entry" data-category="bioinformatics">
+          <article class="pub-entry">
             <div class="pub-year">2026</div>
             <div>
               <h3 class="pub-title">
@@ -184,7 +128,7 @@
             </div>
           </article>
 
-          <article class="pub-entry" data-category="genetics">
+          <article class="pub-entry">
             <div class="pub-year">2026</div>
             <div>
               <h3 class="pub-title">
@@ -192,7 +136,7 @@
                   A Middle East collaborative for undiagnosed diseases.
                 </a>
               </h3>
-              <p class="pub-authors">Alkhnbashi OS, Ali H, Al-Maawali A, Almontashiri NAM, Özbek U, Zaki MS, Ajlouny MA, Abu-Dayyeh I, Mahfouz RA, Baghfar AM, Gargary KH, Batarfi AM, Alahmad B, Alibrahim A, Marafi D, Alsharhan H, Sabah SA, <strong>Kaplan OI</strong>, Jasmi FA, Alfadhel M, Reversade B, Lashuel HA, Fakhro K, Alkuraya FS, Al-Mulla F, Alsheikh-Ali A, Abou Tayoun A.</p>
+              <p class="pub-authors">Alkhnbashi OS, Ali H, Al-Maawali A, &hellip; <strong>Kaplan OI</strong>, &hellip; Alkuraya FS, Al-Mulla F, Alsheikh-Ali A, Abou Tayoun A.</p>
               <p class="pub-journal">Nature Reviews Genetics. 2026 Dec;27(12):891-893.</p>
             </div>
             <div style="display: flex; gap: 14px; white-space: nowrap;">
@@ -201,7 +145,7 @@
             </div>
           </article>
 
-          <article class="pub-entry" data-category="cilia">
+          <article class="pub-entry">
             <div class="pub-year">2026</div>
             <div>
               <h3 class="pub-title">
@@ -217,21 +161,7 @@
             </div>
           </article>
 
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2026</div>
-            <div>
-              <h3 class="pub-title">
-                Mapping the Human Ciliome to Catalog Genes and Phenotypes of Ciliopathies.
-              </h3>
-              <p class="pub-authors">Cevik S, <strong>Kaplan OI</strong> et al.</p>
-              <p class="pub-journal">The FEBS Journal. 2026 (Accepted).</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <span class="pub-link" style="color: var(--text-muted);">In Press</span>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="genetics">
+          <article class="pub-entry">
             <div class="pub-year">2026</div>
             <div>
               <h3 class="pub-title">
@@ -239,7 +169,7 @@
                   Bi-allelic variants in <em>OLA1</em> cause a neurodevelopmental disorder with joint hypermobility.
                 </a>
               </h3>
-              <p class="pub-authors">AlAbdi L, Sezer A, Alzahrani F, Cevik S, Demir Z, Abdullah NL, Durukan Ö, Dallı E, Hashem MO, Abuyousef O, Aljamal B, Helaby R, Radwan M, Jaafar A, Alshidi T, Salem I, Hamid H, Alhaddad B, Bakur K, Taşdelen E, Kılıç M, Al-Owain M, Alhashem A, Bratland E, Paulsen J, Houge Douzgos G, Politi AR, Uguen K, Masson E, Audebert S, AlAnzi T, Arold ST, Ergin B, Ibrahim LA, <strong>Kaplan OI</strong>, Alkuraya FS.</p>
+              <p class="pub-authors">AlAbdi L, Sezer A, Alzahrani F, Cevik S, &hellip; <strong>Kaplan OI</strong>, Alkuraya FS.</p>
               <p class="pub-journal">American Journal of Human Genetics. 2026 Apr 2;113(4):754-766.</p>
             </div>
             <div style="display: flex; gap: 14px; white-space: nowrap;">
@@ -248,23 +178,7 @@
             </div>
           </article>
 
-          <article class="pub-entry" data-category="preprint">
-            <div class="pub-year">2026</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.21203/rs.3.rs-11608311/v1" target="_blank" rel="noopener noreferrer">
-                  A leading genetic cause of short stature in an Arab population.
-                </a>
-              </h3>
-              <p class="pub-authors">Preprint (November 2026).</p>
-              <p class="pub-journal">Research Square Preprint.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://doi.org/10.21203/rs.3.rs-11608311/v1" target="_blank" rel="noopener noreferrer" class="pub-link">Preprint &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="genetics">
+          <article class="pub-entry">
             <div class="pub-year">2025</div>
             <div>
               <h3 class="pub-title">
@@ -272,7 +186,7 @@
                   A homozygous frameshift variant in the <em>CILK1</em> gene causes cranioectodermal dysplasia.
                 </a>
               </h3>
-              <p class="pub-authors">Sezer A, Oner SS, Saat H, Turan MG, Gungor T, Cevik S, Erol A, Yenisert F, Catalbas K, Ozbakir DH, Kocagil S, Cilingir O, Ergun MA, <strong>Kaplan OI</strong>.</p>
+              <p class="pub-authors">Sezer A, Oner SS, Saat H, Turan MG, Gungor T, Cevik S, &hellip; <strong>Kaplan OI</strong>.</p>
               <p class="pub-journal">European Journal of Human Genetics. 2025 Oct;33(10):1240-1251.</p>
             </div>
             <div style="display: flex; gap: 14px; white-space: nowrap;">
@@ -280,363 +194,10 @@
               <a href="https://doi.org/10.1038/s41431-025-01902-0" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
             </div>
           </article>
+        </div>
 
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2025</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1016/j.isci.2025.111791" target="_blank" rel="noopener noreferrer">
-                  ARL13B regulates juxtaposed cilia-cilia elongation in BBSome dependent manner in <em>Caenorhabditis elegans</em>.
-                </a>
-              </h3>
-              <p class="pub-authors">Turan MG, Kantarci H, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">iScience. 2025 Jan 10;28(2):111791.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/39925426/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1016/j.isci.2025.111791" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="genetics">
-            <div class="pub-year">2024</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.26508/lsa.202402708" target="_blank" rel="noopener noreferrer">
-                  <em>CC2D1A</em> causes ciliopathy, intellectual disability, heterotaxy, renal dysplasia, and abnormal CSF flow.
-                </a>
-              </h3>
-              <p class="pub-authors">Kim AH, Sakin I, Viviano S, Tuncel G, Aguilera SM, Goles G, Jeffries L, Ji W, Lakhani SA, Kose CC, Silan F, Oner SS, <strong>Kaplan OI</strong>; MarmaRare Group; Ergoren MC, Mishra-Gorur K, Gunel M, Sag SO, Temel SG, Deniz E.</p>
-              <p class="pub-journal">Life Science Alliance. 2024 Aug 21;7(10):e202402708.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/39168639/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.26508/lsa.202402708" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2024</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" rel="noopener noreferrer">
-                  CilioGenics: an integrated method and database for predicting novel ciliary genes.
-                </a>
-              </h3>
-              <p class="pub-authors">Pir MS, Begar E, Yenisert F, Demirci HC, Korkmaz ME, Karaman A, Tsiropoulou S, Firat-Karalar EN, Blacque OE, Oner SS, Doluca O, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Nucleic Acids Research. 2024 Aug 12;52(14):8127-8145.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/38989623/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1093/nar/gkae554" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="genetics">
-            <div class="pub-year">2023</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/g3journal/jkad227" target="_blank" rel="noopener noreferrer">
-                  Matching variants for functional characterization of genetic variants.
-                </a>
-              </h3>
-              <p class="pub-authors">Cevik S, Zhao P, Zorluer A, Pir MS, Bian W, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">G3 (Bethesda). 2023 Dec 6;13(12):jkad227.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/37933433/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1093/g3journal/jkad227" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2023</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/database/baad047" target="_blank" rel="noopener noreferrer">
-                  CiliaMiner: an integrated database for ciliopathy genes and ciliopathies.
-                </a>
-              </h3>
-              <p class="pub-authors">Turan MG, Orhan ME, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Database (Oxford). 2023 Jul 26;2023:baad047.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/37542408/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1093/database/baad047" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2023</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.26508/lsa.202201844" target="_blank" rel="noopener noreferrer">
-                  WDR31 displays functional redundancy with GTPase-activating proteins (GAPs) ELMOD and RP2 in regulating IFT complex and recruiting the BBSome to cilium.
-                </a>
-              </h3>
-              <p class="pub-authors">Cevik S, Peng X, Beyer T, Pir MS, Yenisert F, Woerz F, Hoffmann F, Altunkaynak B, Pir B, Boldt K, Karaman A, Cakiroglu M, Oner SS, Cao Y, Ueffing M, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Life Science Alliance. 2023 May 19;6(8):e202201844.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/37208194/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.26508/lsa.202201844" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2023</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.55730/1300-0152.2642" target="_blank" rel="noopener noreferrer">
-                  RPI-1 (human DCDC2) displays functional redundancy with Nephronophthisis 4 in regulating cilia biogenesis in <em>C. elegans</em>.
-                </a>
-              </h3>
-              <p class="pub-authors"><strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Turkish Journal of Biology. 2022 Nov 21;47(1):74-83 (eCollection 2023).</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/37529113/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.55730/1300-0152.2642" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2022</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1002/cpz1.619" target="_blank" rel="noopener noreferrer">
-                  ConVarT: Search Engine for Missense Variants Between Humans and Other Organisms.
-                </a>
-              </h3>
-              <p class="pub-authors">Pir MS, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Current Protocols. 2022 Nov;2(11):e619.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/36413109/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1002/cpz1.619" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2022</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1016/j.xpro.2022.101498" target="_blank" rel="noopener noreferrer">
-                  Protocol for determining the average speed and frequency of kinesin and dynein-driven intraflagellar transport (IFT) in <em>C. elegans</em>.
-                </a>
-              </h3>
-              <p class="pub-authors">Turan MG, Kantarci H, Temtek SD, Cakici O, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">STAR Protocols. 2022 Sep 16;3(3):101498.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/35776634/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1016/j.xpro.2022.101498" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2022</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/nar/gkab939" target="_blank" rel="noopener noreferrer">
-                  ConVarT: a search engine for matching human genetic variants with variants from non-human species.
-                </a>
-              </h3>
-              <p class="pub-authors">Pir MS, Bilgin HI, Sayici A, Coşkun F, Torun FM, Zhao P, Kang Y, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Nucleic Acids Research. 2022 Jan 7;50(D1):D1172-D1178.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/34718716/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1093/nar/gkab939" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2021</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/bioadv/vbab009" target="_blank" rel="noopener noreferrer">
-                  MSABrowser: dynamic and fast visualization of sequence alignments, variations and annotations.
-                </a>
-              </h3>
-              <p class="pub-authors">Torun FM, Bilgin HI, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Bioinformatics Advances. 2021 Aug 7;1(1):vbab009.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/36700112/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1093/bioadv/vbab009" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2021</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.17912/micropub.biology.000406" target="_blank" rel="noopener noreferrer">
-                  The Joubert syndrome protein CEP41 is excluded from the distal segment of cilia in <em>C. elegans</em>.
-                </a>
-              </h3>
-              <p class="pub-authors">Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">microPublication Biology. 2021 Jun 7;2021:10.17912/micropub.biology.000406.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/34113804/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.17912/micropub.biology.000406" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2021</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.17912/micropub.biology.000367" target="_blank" rel="noopener noreferrer">
-                  Subcellular localization of the voltage-gated K+ channel EGL-36, a member of the KV3 subfamily, in the ciliated sensory neurons in <em>C. elegans</em>.
-                </a>
-              </h3>
-              <p class="pub-authors">Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">microPublication Biology. 2021 Mar 5;2021:10.17912/micropub.biology.000367.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/33688626/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.17912/micropub.biology.000367" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2018</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1038/s41598-018-26694-w" target="_blank" rel="noopener noreferrer">
-                  Environmental responsiveness of tubulin glutamylation in sensory cilia is regulated by the p38 MAPK pathway.
-                </a>
-              </h3>
-              <p class="pub-authors">Kimura Y, Tsutsumi K, Konno A, Ikegami K, Hameed S, Kaneko T, <strong>Kaplan OI</strong>, Teramoto T, Fujiwara M, Ishihara T, Blacque OE, Setou M.</p>
-              <p class="pub-journal">Scientific Reports. 2018 May 30;8(1):8392.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/29849065/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1038/s41598-018-26694-w" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="bioinformatics">
-            <div class="pub-year">2016</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1093/nar/gkw769" target="_blank" rel="noopener noreferrer">
-                  G-quadruplex prediction in <em>E. coli</em> genome reveals a conserved putative G-quadruplex-Hairpin-Duplex switch.
-                </a>
-              </h3>
-              <p class="pub-authors"><strong>Kaplan OI</strong>, Berber B, Hekim N, Doluca O.</p>
-              <p class="pub-journal">Nucleic Acids Research. 2016 Nov 2;44(19):9083-9095.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/27596596/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1093/nar/gkw769" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2013</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1371/journal.pgen.1003977" target="_blank" rel="noopener noreferrer">
-                  Active transport and diffusion barriers restrict Joubert Syndrome-associated ARL13B/ARL-13 to an Inv-like ciliary membrane subdomain.
-                </a>
-              </h3>
-              <p class="pub-authors">Cevik S, Sanders AA, Van Wijk E, Boldt K, Clarke L, van Reeuwijk J, Hori Y, Horn N, Hetterschijt L, Wdowicz A, Mullins A, Kida K, <strong>Kaplan OI</strong>, van Beersum SE, Man Wu K, Letteboer SJ, Mans DA, Katada T, Kontani K, Ueffing M, Roepman R, Kremer H, Blacque OE.</p>
-              <p class="pub-journal">PLoS Genetics. 2013;9(12):e1003977.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/24339792/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1371/journal.pgen.1003977" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2012</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1016/j.cub.2012.01.060" target="_blank" rel="noopener noreferrer">
-                  Endocytosis genes facilitate protein and membrane transport in <em>C. elegans</em> sensory cilia.
-                </a>
-              </h3>
-              <p class="pub-authors"><strong>Kaplan OI</strong>, Doroquez DB, Cevik S, Bowie RV, Clarke L, Sanders AA, Kida K, Rappoport JZ, Sengupta P, Blacque OE.</p>
-              <p class="pub-journal">Current Biology. 2012 Mar 20;22(6):451-460.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/22342749/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1016/j.cub.2012.01.060" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2010</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1242/jcs.073908" target="_blank" rel="noopener noreferrer">
-                  The AP-1 clathrin adaptor facilitates cilium formation and functions with RAB-8 in <em>C. elegans</em> ciliary membrane transport.
-                </a>
-              </h3>
-              <p class="pub-authors"><strong>Kaplan OI</strong>, Molla-Herman A, Cevik S, Ghossoub R, Kida K, Kimura Y, Jenkins P, Martens JR, Setou M, Benmerah A, Blacque OE.</p>
-              <p class="pub-journal">Journal of Cell Science. 2010 Nov 15;123(Pt 22):3966-3977.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/20980383/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1242/jcs.073908" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2010</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1074/jbc.C110.128280" target="_blank" rel="noopener noreferrer">
-                  Identification of tubulin deglutamylase among <em>Caenorhabditis elegans</em> and mammalian cytosolic carboxypeptidases (CCPs).
-                </a>
-              </h3>
-              <p class="pub-authors">Kimura Y, Kurabe N, Ikegami K, Tsutsumi K, Konishi Y, <strong>Kaplan OI</strong>, Kunitomo H, Iino Y, Blacque OE, Setou M.</p>
-              <p class="pub-journal">Journal of Biological Chemistry. 2010 Jul 23;285(30):22936-22941.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/20519502/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1074/jbc.C110.128280" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2010</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.1083/jcb.200908133" target="_blank" rel="noopener noreferrer">
-                  Joubert syndrome Arl13b functions at ciliary membranes and stabilizes protein transport in <em>Caenorhabditis elegans</em>.
-                </a>
-              </h3>
-              <p class="pub-authors">Cevik S, Hori Y, <strong>Kaplan OI</strong>, Kida K, Toivenon T, Foley-Fisher C, Cottell D, Katada T, Kontani K, Blacque OE.</p>
-              <p class="pub-journal">Journal of Cell Biology. 2010 Mar 22;188(6):953-969.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/20231383/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.1083/jcb.200908133" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
-
-          <article class="pub-entry" data-category="cilia">
-            <div class="pub-year">2008</div>
-            <div>
-              <h3 class="pub-title">
-                <a href="https://doi.org/10.2741/2871" target="_blank" rel="noopener noreferrer">
-                  Intraflagellar transport: from molecular characterisation to mechanism.
-                </a>
-              </h3>
-              <p class="pub-authors">Blacque OE, Cevik S, <strong>Kaplan OI</strong>.</p>
-              <p class="pub-journal">Frontiers in Bioscience. 2008 Jan 1;13:2633-2652. Review.</p>
-            </div>
-            <div style="display: flex; gap: 14px; white-space: nowrap;">
-              <a href="https://pubmed.ncbi.nlm.nih.gov/17981739/" target="_blank" rel="noopener noreferrer" class="pub-link">PubMed</a>
-              <a href="https://doi.org/10.2741/2871" target="_blank" rel="noopener noreferrer" class="pub-link">DOI &rarr;</a>
-            </div>
-          </article>
+        <div style="margin-top: 32px;">
+          <a href="publications.html" class="btn-minimal">View All Publications</a>
         </div>
       </div>
     </section>
@@ -648,7 +209,7 @@
             <p class="section-label">Open Science</p>
             <h2 class="section-heading" style="margin-bottom: 0;">Databases &amp; Computational Tools</h2>
           </div>
-          <a href="https://github.com/thekaplanlab" target="_blank" rel="noopener noreferrer" class="pub-link">GitHub Repository &rarr;</a>
+          <a href="resources.html" class="pub-link">All Resources &rarr;</a>
         </div>
 
         <div class="platforms-grid">
@@ -715,14 +276,16 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h2 class="footer-title">Kaplan Lab</h2>
+          <div class="footer-brand">
+            <img src="lablogo.png" alt="Kaplan Lab Logo" class="footer-logo" />
+            <h2 class="footer-title">Kaplan Lab</h2>
+          </div>
           <p style="margin: 0 0 8px 0;">
             Rare Disease Laboratory, Department of Bioengineering<br />
             Faculty of Life and Natural Sciences, Abdullah Gül University<br />
             Kayseri, Türkiye
           </p>
         </div>
-
         <div>
           <h3 class="footer-heading">Resources</h3>
           <ul class="footer-links">
@@ -734,19 +297,17 @@
             <li><a href="plotting.html">Plotting Tools</a></li>
           </ul>
         </div>
-
         <div>
           <h3 class="footer-heading">Navigation</h3>
           <ul class="footer-links">
             <li><a href="research.html">Research</a></li>
             <li><a href="publications.html">Publications</a></li>
-            <li><a href="team.html">Team</a></li>
-            <li><a href="join.html">Join the Lab</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="team.html">Lab Members</a></li>
+            <li><a href="join.html">Join Us</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
       </div>
-
       <div class="footer-bottom">
         <span>&copy; 2026 Kaplan Lab · Abdullah Gül University</span>
         <div class="footer-social">
