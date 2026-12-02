@@ -691,7 +691,7 @@ img {
   margin: 0 auto;
 }
 
-/* Team Cards & Portraits */
+/* Team Cards, Portraits & Alumni Publications */
 .member-card {
   border: 1px solid var(--border-light);
   padding: 24px 26px;
@@ -711,6 +711,9 @@ img {
   background: var(--bg-light);
   overflow: hidden;
   border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .member-photo-wrap img {
@@ -720,8 +723,17 @@ img {
   object-position: top center;
 }
 
+.worm-avatar {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
 .member-card-body {
   padding: 20px 22px 24px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
 
 .pi-card {
@@ -736,6 +748,29 @@ img {
   aspect-ratio: auto;
   border-bottom: none;
   border-right: 1px solid var(--border-light);
+}
+
+.alumni-card {
+  display: grid;
+  grid-template-columns: 185px 1fr;
+  padding: 0;
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background: var(--bg-white);
+}
+
+.alumni-card .member-photo-wrap {
+  height: 100%;
+  min-height: 210px;
+  aspect-ratio: auto;
+  border-bottom: none;
+  border-right: 1px solid var(--border-light);
+}
+
+.alumni-list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
 }
 
 .member-name {
@@ -768,6 +803,62 @@ img {
   display: flex;
   gap: 14px;
   flex-wrap: wrap;
+}
+
+.member-pubs {
+  margin-top: 16px;
+  padding-top: 14px;
+  border-top: 1px solid var(--border-light);
+}
+
+.member-pubs-label {
+  font-family: var(--font-display);
+  font-size: 0.7rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  margin: 0 0 10px 0;
+}
+
+.member-pubs-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.member-pubs-list li {
+  font-size: 0.84rem;
+  line-height: 1.55;
+  color: var(--text-secondary);
+  padding-left: 12px;
+  border-left: 2px solid var(--border-light);
+}
+
+.member-pubs-list li a {
+  color: var(--text-primary);
+  font-weight: 500;
+}
+
+.member-pubs-list li a:hover {
+  color: var(--accent);
+  text-decoration: underline;
+}
+
+.member-pub-meta {
+  display: block;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  margin-top: 2px;
+}
+
+.member-pub-meta a {
+  color: var(--accent);
+  font-weight: 600;
+  margin-left: 6px;
 }
 
 .group-photo-frame {
@@ -937,12 +1028,15 @@ img {
 }
 
 @media (max-width: 720px) {
-  .pi-card {
+  .pi-card,
+  .alumni-card {
     grid-template-columns: 1fr;
   }
 
-  .pi-card .member-photo-wrap {
+  .pi-card .member-photo-wrap,
+  .alumni-card .member-photo-wrap {
     aspect-ratio: 4 / 3;
+    min-height: auto;
     border-right: none;
     border-bottom: 1px solid var(--border-light);
   }
