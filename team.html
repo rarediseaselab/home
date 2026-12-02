@@ -3,57 +3,29 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Team | Kaplan Lab | Abdullah Gül University</title>
+  <title>Lab Members | Kaplan Lab | Abdullah Gül University</title>
   <meta name="description" content="Principal Investigators, researchers, students, and alumni of the Kaplan Lab at Abdullah Gül University." />
+  <link rel="icon" type="image/png" href="lablogo.png" />
+  <link rel="apple-touch-icon" href="lablogo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Kaplan Lab</span>
-        <span class="brand-sub">Abdullah Gül University</span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Research &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="research.html" class="dropdown-link">Overview</a>
-            <a href="research.html#cilia-ciliopathies" class="dropdown-link">Cilia &amp; Ciliopathies</a>
-            <a href="research.html#disease-modeling" class="dropdown-link">Disease Modeling</a>
-            <a href="research.html#cilia-joining" class="dropdown-link">Cilia-Cilia Joining</a>
-            <a href="research.html#bioinformatics" class="dropdown-link">Bioinformatics</a>
-          </div>
-        </div>
-        <div class="nav-item"><a href="publications.html" class="nav-link">Publications</a></div>
-        <div class="nav-item">
-          <button type="button" class="nav-trigger active" aria-expanded="false">Team &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="team.html" class="dropdown-link">Current Members</a>
-            <a href="team.html#former-members" class="dropdown-link">Former Members</a>
-            <a href="team.html#group-photos" class="dropdown-link">Lab Photos</a>
-            <a href="join.html" class="dropdown-link">Join the Lab</a>
-          </div>
-        </div>
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Resources &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="resources.html" class="dropdown-link">All Resources</a>
-            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliAI</a>
-            <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
-            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
-            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
-            <a href="plotting.html" class="dropdown-link">Plotting Tools</a>
-          </div>
-        </div>
-        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      <a href="index.html" class="mobile-brand">Kaplan Lab</a>
+      <nav aria-label="Primary navigation">
+        <ul class="desktop-nav">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="research.html" class="nav-link">Research</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="team.html" class="nav-link active">Lab Members</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link">Contact &amp; Join</a></li>
+        </ul>
       </nav>
-
       <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
         <span id="menu-icon">&#9776;</span>
       </button>
@@ -61,33 +33,21 @@
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer">
-    <div class="mobile-nav-group">
-      <p class="mobile-nav-heading">Navigation</p>
-      <div class="mobile-nav-links">
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="team.html">Team</a>
-        <a href="join.html">Join the Lab</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </div>
-    <div class="mobile-nav-group" style="border-bottom: none;">
-      <p class="mobile-nav-heading">Resources</p>
-      <div class="mobile-nav-links">
-        <a href="resources.html">All Resources</a>
-        <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a>
-        <a href="ciliaatlas.html">CiliaAtlas</a>
-        <a href="plotting.html">Plotting Tools</a>
-      </div>
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="team.html" class="active">Lab Members</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact &amp; Join</a>
     </div>
   </div>
 
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="page-header-label">People</p>
-        <h1 class="page-header-title">Our Team</h1>
+        <p class="page-header-label">Kaplan Lab</p>
+        <h1 class="page-header-title">Lab Members</h1>
         <p class="page-header-lead">
           An interdisciplinary group of geneticists, cell biologists, and bioinformaticians at Abdullah Gül University.
         </p>
@@ -135,7 +95,7 @@
 
     <section class="section section-alt">
       <div class="container">
-        <p class="section-label">Lab Members</p>
+        <p class="section-label">Team</p>
         <h2 class="section-heading">Researchers &amp; Students</h2>
 
         <div class="three-col-grid">
@@ -243,7 +203,10 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h2 class="footer-title">Kaplan Lab</h2>
+          <div class="footer-brand">
+            <img src="lablogo.png" alt="Kaplan Lab Logo" class="footer-logo" />
+            <h2 class="footer-title">Kaplan Lab</h2>
+          </div>
           <p style="margin: 0 0 8px 0;">
             Rare Disease Laboratory, Department of Bioengineering<br />
             Faculty of Life and Natural Sciences, Abdullah Gül University<br />
@@ -255,7 +218,6 @@
           <ul class="footer-links">
             <li><a href="resources.html">All Resources</a></li>
             <li><a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a></li>
-            <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
             <li><a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a></li>
             <li><a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a></li>
             <li><a href="plotting.html">Plotting Tools</a></li>
@@ -266,9 +228,9 @@
           <ul class="footer-links">
             <li><a href="research.html">Research</a></li>
             <li><a href="publications.html">Publications</a></li>
-            <li><a href="team.html">Team</a></li>
-            <li><a href="join.html">Join the Lab</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="team.html">Lab Members</a></li>
+            <li><a href="contact.html#join">Join the Lab</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
       </div>

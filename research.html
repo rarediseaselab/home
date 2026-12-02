@@ -4,56 +4,28 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Research | Kaplan Lab | Abdullah Gül University</title>
-  <meta name="description" content="Research directions in the Kaplan Lab: cilia biology, rare disease modeling in C. elegans, juxtaposed cilia-cilia elongation, and open bioinformatics." />
+  <meta name="description" content="Research in the Kaplan Lab: rare genetic disease modeling in C. elegans, cilia biology and intraflagellar transport, juxtaposed cilia-cilia elongation, and open bioinformatics tools." />
+  <link rel="icon" type="image/png" href="lablogo.png" />
+  <link rel="apple-touch-icon" href="lablogo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
   <header class="site-header">
     <div class="container nav-inner">
-      <a href="index.html" class="brand">
-        <span class="brand-title">Kaplan Lab</span>
-        <span class="brand-sub">Abdullah Gül University</span>
-      </a>
-
-      <nav class="desktop-nav" aria-label="Primary navigation">
-        <div class="nav-item"><a href="index.html" class="nav-link">Home</a></div>
-        <div class="nav-item">
-          <button type="button" class="nav-trigger active" aria-expanded="false">Research &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="research.html" class="dropdown-link">Overview</a>
-            <a href="research.html#cilia-ciliopathies" class="dropdown-link">Cilia &amp; Ciliopathies</a>
-            <a href="research.html#disease-modeling" class="dropdown-link">Disease Modeling</a>
-            <a href="research.html#cilia-joining" class="dropdown-link">Cilia-Cilia Joining</a>
-            <a href="research.html#bioinformatics" class="dropdown-link">Bioinformatics</a>
-          </div>
-        </div>
-        <div class="nav-item"><a href="publications.html" class="nav-link">Publications</a></div>
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Team &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="team.html" class="dropdown-link">Current Members</a>
-            <a href="team.html#former-members" class="dropdown-link">Former Members</a>
-            <a href="team.html#group-photos" class="dropdown-link">Lab Photos</a>
-            <a href="join.html" class="dropdown-link">Join the Lab</a>
-          </div>
-        </div>
-        <div class="nav-item">
-          <button type="button" class="nav-trigger" aria-expanded="false">Resources &#9662;</button>
-          <div class="dropdown-menu">
-            <a href="resources.html" class="dropdown-link">All Resources</a>
-            <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">CiliaHub / CiliAI</a>
-            <a href="ciliaatlas.html" class="dropdown-link">CiliaAtlas</a>
-            <a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" class="dropdown-link">CilioGenics</a>
-            <a href="https://convart.org" target="_blank" rel="noopener noreferrer" class="dropdown-link">ConVarT</a>
-            <a href="plotting.html" class="dropdown-link">Plotting Tools</a>
-          </div>
-        </div>
-        <div class="nav-item"><a href="contact.html" class="nav-link">Contact</a></div>
+      <a href="index.html" class="mobile-brand">Kaplan Lab</a>
+      <nav aria-label="Primary navigation">
+        <ul class="desktop-nav">
+          <li><a href="index.html" class="nav-link">Home</a></li>
+          <li><a href="research.html" class="nav-link active">Research</a></li>
+          <li><a href="publications.html" class="nav-link">Publications</a></li>
+          <li><a href="team.html" class="nav-link">Lab Members</a></li>
+          <li><a href="resources.html" class="nav-link">Resources</a></li>
+          <li><a href="contact.html" class="nav-link">Contact &amp; Join</a></li>
+        </ul>
       </nav>
-
       <button type="button" class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false">
         <span id="menu-icon">&#9776;</span>
       </button>
@@ -61,85 +33,97 @@
   </header>
 
   <div class="mobile-drawer" id="mobile-drawer">
-    <div class="mobile-nav-group">
-      <p class="mobile-nav-heading">Navigation</p>
-      <div class="mobile-nav-links">
-        <a href="index.html">Home</a>
-        <a href="research.html">Research</a>
-        <a href="publications.html">Publications</a>
-        <a href="team.html">Team</a>
-        <a href="join.html">Join the Lab</a>
-        <a href="contact.html">Contact</a>
-      </div>
-    </div>
-    <div class="mobile-nav-group" style="border-bottom: none;">
-      <p class="mobile-nav-heading">Resources</p>
-      <div class="mobile-nav-links">
-        <a href="resources.html">All Resources</a>
-        <a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a>
-        <a href="ciliaatlas.html">CiliaAtlas</a>
-        <a href="plotting.html">Plotting Tools</a>
-      </div>
+    <div class="mobile-nav-links">
+      <a href="index.html">Home</a>
+      <a href="research.html" class="active">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="team.html">Lab Members</a>
+      <a href="resources.html">Resources</a>
+      <a href="contact.html">Contact &amp; Join</a>
     </div>
   </div>
 
   <main>
     <section class="page-header">
       <div class="container">
-        <p class="page-header-label">Research Program</p>
-        <h1 class="page-header-title">From Genetic Variants to Cellular Mechanisms</h1>
+        <p class="page-header-label">Kaplan Lab</p>
+        <h1 class="page-header-title">Research</h1>
         <p class="page-header-lead">
-          We integrate <em>Caenorhabditis elegans</em> functional genomics, quantitative confocal microscopy, and computational biology to uncover how ciliary architecture and trafficking maintain tissue homeostasis.
+          Connecting clinical genomics to fundamental cell biology through <em>Caenorhabditis elegans</em> disease modeling, quantitative confocal microscopy, and open-access bioinformatics tools.
         </p>
       </div>
     </section>
 
     <section class="section">
       <div class="container">
-        <article class="research-topic" id="cilia-ciliopathies">
-          <div>
-            <p class="topic-num">01 / Organelle Biology</p>
-            <h2 class="topic-title">Cilia &amp; Ciliopathies</h2>
-          </div>
-          <div class="topic-body">
-            <p>
-              Primary cilia act as cellular antennae that receive and transduce mechanical and chemical signals. Their assembly and maintenance depend on intraflagellar transport (IFT) trains, transition zone gating complexes, and the BBSome coat complex.
-            </p>
-            <p>
-              Using live-cell imaging, FRAP, and spinning-disk confocal microscopy in <em>C. elegans</em>, we define how disruptions in these pathways lead to human ciliopathies such as Joubert syndrome, Bardet-Biedl syndrome, and cranioectodermal dysplasia.
-            </p>
-            <div class="topic-figure">
-              <img src="research1.jpeg" alt="Cilia and ciliopathy research" />
-            </div>
-          </div>
-        </article>
-
         <article class="research-topic" id="disease-modeling">
           <div>
-            <p class="topic-num">02 / Functional Genomics</p>
-            <h2 class="topic-title">Rare Disease Modeling</h2>
+            <p class="topic-num">01 / Functional Genomics</p>
+            <h2 class="topic-title">Rare Genetic Disease Modeling</h2>
+            <div class="topic-tags">
+              <span class="topic-tag">CRISPR/Cas9</span>
+              <span class="topic-tag">VUS Validation</span>
+              <span class="topic-tag">AID System</span>
+              <span class="topic-tag">C. elegans</span>
+            </div>
           </div>
           <div class="topic-body">
             <p>
-              Working closely with clinical geneticists internationally, we engineer patient-specific missense variants and auxin-inducible degron (AID) alleles in <em>C. elegans</em> using CRISPR/Cas9 to functionally resolve variants of uncertain significance (VUS).
+              Clinical whole-exome and whole-genome sequencing identify thousands of candidate genes and variants of uncertain significance (VUS) in patients with rare neurodevelopmental, skeletal, and syndromic disorders. Determining whether a missense variant is truly pathogenic requires direct functional evidence in a living organism.
             </p>
             <p>
-              Our recent studies have functionally characterized disease-associated variants in genes including <em>OLA1</em>, <em>CILK1</em>, <em>UNC5C</em>, <em>TMEM17</em>, <em>PATL1</em>, and <em>GHSR</em>.
+              In partnership with international clinical genetics consortia across Türkiye, the Middle East, and Europe, we engineer patient-specific knock-in mutations, null deletions, and tissue-specific Auxin-Inducible Degradation (AID) strains in <em>Caenorhabditis elegans</em>. We evaluate variant impact across ciliary architecture, neuronal morphology, body growth, sensory behavior, and protein trafficking.
             </p>
+            <ul class="topic-list">
+              <li><strong>Neurodevelopmental &amp; Hypermobility Disorders:</strong> Functionally validated biallelic <em>OLA1</em> variants in an autosomal recessive neurodevelopmental disorder with joint hypermobility (<em>AJHG</em>, 2026) and investigated <em>UNC5C</em>, <em>PATL1</em>, and <em>SEC24B</em> disease models.</li>
+              <li><strong>Ciliopathies &amp; Skeletal Syndromes:</strong> Established a homozygous frameshift mutation in <em>CILK1</em> as a cause of cranioectodermal dysplasia (<em>EJHG</em>, 2025; added to OMIM) and contributed functional validation of <em>CC2D1A</em> ciliopathy phenotypes (<em>Life Science Alliance</em>, 2024).</li>
+              <li><strong>Growth &amp; Signaling Variants:</strong> Modeling patient-derived variants in <em>GHSR</em> (<em>K03H6.5</em>), <em>TMEM17</em>, and <em>DNAJC16</em> using quantitative phenotyping and automated image analysis.</li>
+            </ul>
             <div class="topic-figure">
               <img src="CRISPR_figure.png" alt="CRISPR/Cas9 disease modeling workflow in C. elegans" />
             </div>
           </div>
         </article>
 
-        <article class="research-topic" id="cilia-joining">
+        <article class="research-topic" id="cilia-ciliopathies">
           <div>
-            <p class="topic-num">03 / Ciliary Morphogenesis</p>
-            <h2 class="topic-title">Juxtaposed Cilia-Cilia Elongation</h2>
+            <p class="topic-num">02 / Organelle Biology</p>
+            <h2 class="topic-title">Cilia Biogenesis, IFT &amp; Ciliary Gating</h2>
+            <div class="topic-tags">
+              <span class="topic-tag">IFT Motors</span>
+              <span class="topic-tag">BBSome</span>
+              <span class="topic-tag">Confocal &amp; FRAP</span>
+            </div>
           </div>
           <div class="topic-body">
             <p>
-              In <em>C. elegans</em> phasmid sensory neurons (PHA and PHB), two independent cilia emerge from separate basal bodies and align closely along their distal segments. Our work demonstrated that ARL13B regulates juxtaposed cilia-cilia elongation (JCE) in a BBSome-dependent manner.
+              Primary cilia function as specialized signaling compartments whose protein composition must be tightly controlled. Their assembly and maintenance rely on bidirectional intraflagellar transport (IFT) trains, transition zone diffusion barriers, and the BBSome complex.
+            </p>
+            <p>
+              Using live spinning-disk confocal imaging, kymograph analysis, and fluorescence recovery after photobleaching (FRAP) in <em>C. elegans</em> sensory neurons, we dissect how ciliary trafficking complexes maintain compartmentalization. Our work revealed that the BBSome actively restricts the entry of non-ciliary proteins into cilia (<em>Communications Biology</em>, 2026) and uncovered functional redundancy between WDR31 and GTPase-activating proteins ELMOD and RP2 in regulating IFT and BBSome recruitment (<em>Life Science Alliance</em>, 2023).
+            </p>
+            <div class="topic-figure">
+              <img src="research1.jpeg" alt="Cilia biogenesis and intraflagellar transport" />
+            </div>
+          </div>
+        </article>
+
+        <article class="research-topic" id="cilia-joining">
+          <div>
+            <p class="topic-num">03 / Ciliary Architecture</p>
+            <h2 class="topic-title">Ciliary Diversity &amp; Juxtaposed Elongation</h2>
+            <div class="topic-tags">
+              <span class="topic-tag">ARL13B</span>
+              <span class="topic-tag">PHA / PHB</span>
+              <span class="topic-tag">3D Microscopy</span>
+            </div>
+          </div>
+          <div class="topic-body">
+            <p>
+              Sensory cilia adopt remarkably specialized shapes tailored to their physiological roles, from rod-like amphid channel cilia to forked AWB, wing-shaped AWC, and arborized AWA cilia. In phasmid sensory neurons (PHA and PHB), two independent cilia emerge from separate basal bodies and align tightly along their distal segments.
+            </p>
+            <p>
+              We demonstrated that the Joubert syndrome GTPase ARL13B regulates juxtaposed cilia-cilia elongation (JCE) in a BBSome-dependent manner (<em>iScience</em>, 2025). Alongside fluorescence microscopy, we build automated Fiji/ImageJ and Python segmentation workflows to reconstruct neuronal and ciliary architecture across confocal and 3D FIB/SEM datasets.
             </p>
             <div class="topic-figure">
               <img src="research3.jpeg" alt="Juxtaposed cilia-cilia elongation" />
@@ -149,15 +133,31 @@
 
         <article class="research-topic" id="bioinformatics">
           <div>
-            <p class="topic-num">04 / Computational Biology</p>
-            <h2 class="topic-title">Open Bioinformatics Platforms</h2>
+            <p class="topic-num">04 / Computational Tools</p>
+            <h2 class="topic-title">Open Bioinformatics Databases &amp; Software</h2>
+            <div class="topic-tags">
+              <span class="topic-tag">CiliaHub</span>
+              <span class="topic-tag">CiliAI</span>
+              <span class="topic-tag">CilioGenics</span>
+              <span class="topic-tag">ConVarT</span>
+              <span class="topic-tag">CiliaMiner</span>
+            </div>
           </div>
           <div class="topic-body">
             <p>
-              We develop and maintain open-access web platforms and R/Python packages including <strong>CiliaHub</strong>, <strong>CiliAI</strong>, <strong>CilioGenics</strong>, <strong>ConVarT</strong>, and <strong>CiliaMiner</strong> to support rare disease gene discovery worldwide.
+              To empower clinical geneticists and cilia biologists worldwide, our laboratory builds and maintains a suite of freely accessible web portals, curated databases, and R/Python packages bridging human ciliopathies, comparative genomics, and variant interpretation.
+            </p>
+            <ul class="topic-list">
+              <li><strong>CiliaHub &amp; CiliAI (<a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">ciliahub.org</a>):</strong> An updated gold-standard catalog of over 2,500 curated ciliary genes integrating functional siRNA and CRISPR screens, single-cell expression atlases, spatial proteomics, ciliopathy phenotypes, and deterministic CiliAI natural-language querying (<em>Bioinformatics</em>, 2026).</li>
+              <li><strong>CilioGenics (<a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">ciliogenics.com</a>):</strong> Multi-modal computational prediction of novel ciliary genes combining co-expression networks, protein interactions, single-cell RNA-seq, and phylogenetic profiling (<em>Nucleic Acids Research</em>, 2024).</li>
+              <li><strong>ConVarT (<a href="https://convart.org" target="_blank" rel="noopener noreferrer" style="color: var(--accent);">convart.org</a>):</strong> Cross-species orthologous variant search engine matching human missense variants to equivalent residues in <em>C. elegans</em>, mouse, and zebrafish to accelerate functional VUS testing (<em>Nucleic Acids Research</em>, 2022; <em>Current Protocols</em>, 2022).</li>
+              <li><strong>CiliaMiner, MSABrowser &amp; msaVariant:</strong> Integrated ciliopathy-gene disease curation (<em>Database</em>, 2023), dynamic web-based multiple sequence alignment visualization (<em>Bioinformatics Advances</em>, 2021), and R/Bioconductor packages for variant mapping.</li>
+            </ul>
+            <p style="margin-top: 18px;">
+              <a href="resources.html" class="btn-minimal">Explore All Lab Tools &amp; Protocols</a>
             </p>
             <div class="topic-figure">
-              <img src="research4.jpeg" alt="Bioinformatics platforms" />
+              <img src="research4.jpeg" alt="Kaplan Lab bioinformatics platforms" />
             </div>
           </div>
         </article>
@@ -169,7 +169,10 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <h2 class="footer-title">Kaplan Lab</h2>
+          <div class="footer-brand">
+            <img src="lablogo.png" alt="Kaplan Lab Logo" class="footer-logo" />
+            <h2 class="footer-title">Kaplan Lab</h2>
+          </div>
           <p style="margin: 0 0 8px 0;">
             Rare Disease Laboratory, Department of Bioengineering<br />
             Faculty of Life and Natural Sciences, Abdullah Gül University<br />
@@ -181,7 +184,6 @@
           <ul class="footer-links">
             <li><a href="resources.html">All Resources</a></li>
             <li><a href="https://ciliahub.org" target="_blank" rel="noopener noreferrer">CiliaHub / CiliAI</a></li>
-            <li><a href="ciliaatlas.html">CiliaAtlas</a></li>
             <li><a href="https://ciliogenics.com" target="_blank" rel="noopener noreferrer">CilioGenics</a></li>
             <li><a href="https://convart.org" target="_blank" rel="noopener noreferrer">ConVarT</a></li>
             <li><a href="plotting.html">Plotting Tools</a></li>
@@ -192,9 +194,9 @@
           <ul class="footer-links">
             <li><a href="research.html">Research</a></li>
             <li><a href="publications.html">Publications</a></li>
-            <li><a href="team.html">Team</a></li>
-            <li><a href="join.html">Join the Lab</a></li>
-            <li><a href="contact.html">Contact</a></li>
+            <li><a href="team.html">Lab Members</a></li>
+            <li><a href="contact.html#join">Join the Lab</a></li>
+            <li><a href="contact.html">Contact Us</a></li>
           </ul>
         </div>
       </div>

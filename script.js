@@ -1,7 +1,6 @@
 (function () {
   "use strict";
 
-  // Mobile drawer toggle
   const mobileBtn = document.getElementById("mobile-menu-btn");
   const mobileDrawer = document.getElementById("mobile-drawer");
   const menuIcon = document.getElementById("menu-icon");
@@ -24,7 +23,6 @@
     });
   }
 
-  // Publication category filter
   const filterButtons = document.querySelectorAll(".filter-btn");
   const pubEntries = document.querySelectorAll(".pub-entry");
 
